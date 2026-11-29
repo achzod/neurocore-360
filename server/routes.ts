@@ -1177,7 +1177,9 @@ export async function registerRoutes(
         let human = true;
         const token = String(body.recaptchaToken || "").trim();
         if (!token) {
-          human = false;
+          // Jeton absent (script reCAPTCHA bloque ou trop lent) : on garde le
+          // prospect, les filtres anti-robots ci-dessous restent appliques.
+          console.warn("[WhatsAppLead] recaptcha absent, lead garde (non verifie)");
         } else {
           try {
             const verify = await fetch("https://www.google.com/recaptcha/api/siteverify", {
