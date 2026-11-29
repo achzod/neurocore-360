@@ -27,6 +27,7 @@ import {
 } from "./config";
 import { buildGuideAdminSaleEmail, buildGuideDeliveryEmail } from "./emails";
 import * as store from "./store";
+import { expectedGuidePeptidesAmount, GuidePromoError, quoteGuidePeptidesPromotion } from "./promotions";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const SESSION_RE = /^cs_(test|live)_[A-Za-z0-9]+$/;
@@ -88,9 +89,10 @@ export async function fulfillGuidePeptidesCheckoutSession(
   }
   const amount = Number(session.amount_total ?? 0);
   const currency = String(session.currency || "eur").toLowerCase();
-  if (amount !== GUIDE_PEPTIDES_AMOUNT_CENTS || currency !== "eur") {
+  const expectedAmount = expectedGuidePeptidesAmount(session.metadata);
+  if (amount !== expectedAmount || currency !== "eur") {
     // Le client a payé : il reçoit son guide, l'admin est prévenu de l'écart (prix Stripe mal configuré, etc.).
-    await notifyAdminIncident("Guide Peptides écart de montant", `Session ${session.id} : ${amount} ${currency}, attendu ${GUIDE_PEPTIDES_AMOUNT_CENTS} eur.`);
+    await notifyAdminIncident("Guide Peptides écart de montant", `Session ${session.id} : ${amount} ${currency}, attendu ${expectedAmount} eur.`);
   }
   const orderNumber = guidePeptidesOrderNumber(session.id);
   const { created } = await store.recordGuidePurchase({
@@ -102,6 +104,12 @@ export async function fulfillGuidePeptidesCheckoutSession(
     currency,
   });
   if (created) {
+    const paidPromoCode = session.metadata?.promoCode;
+    if (paidPromoCode && amount === expectedAmount) {
+      await import("../storage").then(({ storage }) => storage.incrementPromoCodeUse(paidPromoCode)).catch(() => {
+        console.warn("[GuidePeptides] promo usage counter unavailable for paid purchase", session.id);
+      });
+    }
     const base = getGuidePeptidesBaseUrl();
     const mail = buildGuideDeliveryEmail({
       downloadUrl: guidePeptidesDownloadUrl(base, email, session.id),
@@ -139,8 +147,13 @@ export function registerGuidePeptidesRoutes(app: Express) {
       if (req.body?.consent !== true) {
         return res.status(400).json({ error: "CONSENT_REQUIRED", message: "Coche la case pour recevoir ton guide tout de suite après le paiement." });
       }
+      const quote = await quoteGuidePeptidesPromotion(req.body?.promoCode, async (code, product) => {
+        const { storage } = await import("../storage");
+        return storage.validatePromoCode(code, product);
+      });
       const base = getGuidePeptidesBaseUrl();
       const metadata = {
+        ...(quote.code ? { promoCode: quote.code, discountPercent: String(quote.discountPercent), expectedAmountCents: String(quote.amountCents), baseAmountCents: String(GUIDE_PEPTIDES_AMOUNT_CENTS) } : {}),
         planType: GUIDE_PEPTIDES_PLAN_TYPE,
         email,
         digitalDeliveryConsent: GUIDE_PEPTIDES_CONSENT_VERSION,
@@ -150,7 +163,7 @@ export function registerGuidePeptidesRoutes(app: Express) {
         await stripeClient(),
         {
           mode: "payment",
-          line_items: [buildGuidePeptidesLineItem()],
+          line_items: [buildGuidePeptidesLineItem(process.env, quote.amountCents)],
           customer_email: email,
           success_url: `${base}${GUIDE_PEPTIDES_THANKS_PATH}?session_id={CHECKOUT_SESSION_ID}`,
           cancel_url: `${base}${GUIDE_PEPTIDES_OFFER_PATH}?cancelled=true#commander`,
@@ -161,8 +174,9 @@ export function registerGuidePeptidesRoutes(app: Express) {
         `GUIDE_PEPTIDES:${email}`,
         "standard",
       );
-      res.json({ url: session.url });
+      res.json({ url: session.url, amountCents: quote.amountCents, promoCode: quote.code });
     } catch (error: any) {
+      if (error instanceof GuidePromoError) return res.status(400).json({ error: "PROMO_INVALID", message: error.message });
       console.error("[GuidePeptides] checkout error:", error?.message || error);
       res.status(500).json({ error: "CHECKOUT_FAILED", message: "Le paiement n'a pas pu démarrer. Réessaie dans un instant." });
     }

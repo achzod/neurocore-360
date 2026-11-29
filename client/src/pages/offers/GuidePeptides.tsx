@@ -199,6 +199,12 @@ export default function GuidePeptides() {
   const [consent, setConsent] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [promoCode, setPromoCode] = useState(() => typeof window !== "undefined" ? (new URLSearchParams(window.location.search).get("promo") || "").slice(0, 64) : "");
+  const [promoLoading, setPromoLoading] = useState(false);
+  const [promoError, setPromoError] = useState<string | null>(null);
+  const [appliedPromo, setAppliedPromo] = useState<{ code: string; discount: number } | null>(null);
+  const finalAmountCents = appliedPromo ? Math.round(9900 * (100 - appliedPromo.discount) / 100) : 9900;
+  const checkoutPrice = new Intl.NumberFormat("fr-FR", { style: "currency", currency: "EUR", minimumFractionDigits: finalAmountCents === 9900 ? 0 : 2 }).format(finalAmountCents / 100);
   const [resendEmail, setResendEmail] = useState("");
   const [resendState, setResendState] = useState<"idle" | "loading" | "done">("idle");
   const [showSticky, setShowSticky] = useState(false);
@@ -219,6 +225,34 @@ export default function GuidePeptides() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  const applyPromo = async (): Promise<boolean> => {
+    const code = promoCode.trim().toUpperCase();
+    setPromoError(null);
+    setAppliedPromo(null);
+    if (!code) return true;
+    setPromoLoading(true);
+    try {
+      const res = await fetch("/api/promo-codes/validate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ code, auditType: "GUIDE_PEPTIDES" }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.valid || !Number.isFinite(data.discount) || data.discount <= 0 || data.discount >= 100) throw new Error(data.error || "Ce code promo ne s’applique pas au guide.");
+      setAppliedPromo({ code, discount: data.discount });
+      return true;
+    } catch (e: any) {
+      setPromoError(e?.message || "Impossible de vérifier le code. Réessaie avant de payer.");
+      return false;
+    } finally {
+      setPromoLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    if (promoCode.trim()) void applyPromo();
+  }, []);
+
   const startCheckout = async () => {
     setError(null);
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.trim())) {
@@ -232,10 +266,14 @@ export default function GuidePeptides() {
     }
     setLoading(true);
     try {
+      if (promoCode.trim() && appliedPromo?.code !== promoCode.trim().toUpperCase() && !(await applyPromo())) {
+        setLoading(false);
+        return;
+      }
       const res = await fetch("/api/guide-peptides/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: email.trim(), consent: true }),
+        body: JSON.stringify({ email: email.trim(), consent: true, promoCode: promoCode.trim() || undefined }),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || !data.url) throw new Error(data.message || "Le paiement n'a pas pu démarrer.");
@@ -441,8 +479,9 @@ export default function GuidePeptides() {
             <div className="flex items-baseline justify-between gap-4">
               <h2 className="gp-anton text-3xl sm:text-4xl">Peptides, le guide de référence</h2>
             </div>
-            <div className="mt-3 flex items-baseline gap-3">
-              <span className="gp-anton text-6xl">{PRICE}</span>
+            <div className="mt-3 flex flex-wrap items-baseline gap-3">
+              <span className="gp-anton text-6xl" data-testid="gp-final-price">{checkoutPrice}</span>
+              {appliedPromo && <span className="text-xl line-through" style={{ color: GP.muted }}>{PRICE}</span>}
               <span className="text-sm" style={{ color: GP.muted }}>TTC, paiement unique</span>
             </div>
             <ul className="mt-6 space-y-2.5 text-[15px]">
@@ -471,6 +510,15 @@ export default function GuidePeptides() {
               style={{ borderColor: GP.ink, backgroundColor: GP.cream }}
               data-testid="gp-email"
             />
+            <label htmlFor="gp-promo" className="mt-5 block text-sm font-semibold">Code promo (facultatif)</label>
+            <div className="mt-2 flex flex-col gap-2 sm:flex-row">
+              <input id="gp-promo" data-testid="gp-promo" type="text" autoComplete="off" maxLength={64} value={promoCode} disabled={loading || promoLoading} onChange={(e) => { setPromoCode(e.target.value); setAppliedPromo(null); setPromoError(null); }} placeholder="Ton code promo" className="min-w-0 flex-1 rounded-md border-2 px-4 py-3 text-base outline-none disabled:opacity-70" style={{ borderColor: GP.ink, backgroundColor: GP.cream }} />
+              <button type="button" data-testid="gp-apply-promo" disabled={loading || promoLoading || !promoCode.trim()} onClick={() => void applyPromo()} className="shrink-0 rounded-md px-5 py-3 text-sm font-semibold disabled:opacity-60" style={{ backgroundColor: GP.ink, color: GP.yellow }}>{promoLoading ? "Vérification" : "Appliquer"}</button>
+            </div>
+            <div aria-live="polite">
+              {appliedPromo && <p className="mt-2 text-sm font-semibold" data-testid="gp-promo-success" style={{ color: "#216438" }}>{appliedPromo.code} appliqué : {appliedPromo.discount} % de réduction. Total : {checkoutPrice}.</p>}
+              {promoError && <p className="mt-2 text-sm font-semibold" role="alert" style={{ color: "#a93226" }}>{promoError}</p>}
+            </div>
             <label className="mt-4 flex cursor-pointer items-start gap-3 text-[13px] leading-relaxed" style={{ color: GP.muted }}>
               <input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} className="mt-1 h-4 w-4 shrink-0 accent-black" data-testid="gp-consent" />
               <span>
@@ -484,13 +532,13 @@ export default function GuidePeptides() {
             <button
               type="button"
               onClick={startCheckout}
-              disabled={loading}
+              disabled={loading || promoLoading}
               data-testid="gp-checkout"
               className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-md px-7 py-4 text-base font-semibold transition-transform active:scale-[0.98] disabled:opacity-70"
               style={{ backgroundColor: GP.yellow, color: GP.ink, boxShadow: `0 0 0 2px ${GP.ink}, 4px 4px 0 2px ${GP.ink}` }}
             >
               {loading ? <Loader2 className="h-5 w-5 animate-spin" /> : null}
-              {loading ? "Redirection vers le paiement" : CTA_LABEL}
+              {loading ? "Redirection vers le paiement" : `Je veux le guide · ${checkoutPrice}`}
             </button>
             <p className="mt-4 flex items-center justify-center gap-2 text-xs" style={{ color: GP.muted }}>
               <Lock className="h-3.5 w-3.5" /> Paiement sécurisé par Stripe. Aucun compte à créer.

@@ -30,16 +30,18 @@ export const ACHZOD_COACHING_URL = "https://www.achzodcoaching.com";
  */
 export function buildGuidePeptidesLineItem(
   env: NodeJS.ProcessEnv = process.env,
+  amountCents = GUIDE_PEPTIDES_AMOUNT_CENTS,
 ): Stripe.Checkout.SessionCreateParams.LineItem {
+  if (!Number.isInteger(amountCents) || amountCents < 1 || amountCents > GUIDE_PEPTIDES_AMOUNT_CENTS) throw new Error("GUIDE_PEPTIDES_AMOUNT_INVALID");
   const configured = String(env.STRIPE_PRICE_GUIDE_PEPTIDES || "").trim();
-  if (/^price_[A-Za-z0-9]+$/.test(configured)) {
+  if (amountCents === GUIDE_PEPTIDES_AMOUNT_CENTS && /^price_[A-Za-z0-9]+$/.test(configured)) {
     return { quantity: 1, price: configured };
   }
   return {
     quantity: 1,
     price_data: {
       currency: "eur",
-      unit_amount: GUIDE_PEPTIDES_AMOUNT_CENTS,
+      unit_amount: amountCents,
       product_data: {
         name: GUIDE_PEPTIDES_PRODUCT_NAME,
         description: "Peptides, le guide de référence par AchZod. Ebook PDF de 194 pages, lien de téléchargement par email.",
