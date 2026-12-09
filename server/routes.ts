@@ -190,6 +190,7 @@ import {
 } from "./checkoutRecoveryStore";
 import { sendCheckoutRecoveryEmail } from "./emailService";
 import { queueSendPulseListSync } from "./sendpulseListSync";
+import { isValidWebflowOrderToken, parseWebflowOrderBuyer } from "./webflowOrderWebhook";
 import {
   scrapeArticleFromUrl,
   translateArticleToFrench,
@@ -16135,6 +16136,50 @@ export async function registerRoutes(
   // Serialize SendPulse events so campaign bursts cannot exhaust the shared DB
   // pool. The provider is acknowledged immediately; processing continues here.
   let sendPulseWebhookQueue: Promise<void> = Promise.resolve();
+
+  // ==================== WEBFLOW WEBHOOK - nouvelle commande coaching ====================
+  // Webflow (site achzodcoaching.com, « Ecomm new order », API V2) appelle cette
+  // route à chaque commande, avec ?token=... dans l'URL. Seul effet : ajouter
+  // l'acheteur à SendPulse « My emails » (source webflow_achat_<offre>), en
+  // tâche de fond. Aucune commande créée, aucun mail, aucun paiement.
+  app.post("/api/webhooks/coaching-order", (req, res) => {
+    const expected = process.env.WEBFLOW_ORDER_WEBHOOK_TOKEN;
+    if (!String(expected || "").trim()) {
+      res.status(503).json({ success: false, error: "webhook non configuré" });
+      return;
+    }
+    const provided = req.query.token || req.headers["x-webhook-token"];
+    if (!isValidWebflowOrderToken(provided, expected)) {
+      res.status(401).json({ success: false, error: "jeton invalide" });
+      return;
+    }
+    let buyer = null;
+    try {
+      buyer = parseWebflowOrderBuyer(req.body);
+    } catch {
+      buyer = null;
+    }
+    res.status(200).json({ success: true, queued: Boolean(buyer) });
+    if (buyer) {
+      console.log(`[WebflowOrderWebhook] commande ${buyer.orderId || "?"} → ${buyer.source}`);
+      queueSendPulseListSync({ email: buyer.email, firstName: buyer.firstName, source: buyer.source });
+    }
+  });
+
+  // Ajout à « My emails » demandé par le serveur de paiement Klarna/PayPal
+  // (achzod-klarna-checkout) après un paiement confirmé. Clé admin requise.
+  // Liste de suppression Apex respectée. Aucun autre effet.
+  app.post("/api/admin/contacts/my-emails-sync", (req, res) => {
+    if (!requireAdminAuth(req, res)) return;
+    const email = String(req.body?.email || "").trim();
+    const source = String(req.body?.source || "").trim();
+    if (!email || !source) {
+      res.status(400).json({ success: false, error: "email et source requis" });
+      return;
+    }
+    res.json({ success: true, queued: true });
+    queueSendPulseListSync({ email, firstName: req.body?.firstName, source });
+  });
 
   // ==================== SENDPULSE WEBHOOK - Track CTA clicks ====================
   app.post("/api/webhooks/sendpulse", async (req, res) => {
