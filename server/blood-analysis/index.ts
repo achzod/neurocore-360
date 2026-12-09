@@ -1627,6 +1627,18 @@ const addComputedMarkers = (markers: BloodMarkerInput[]): BloodMarkerInput[] => 
       map.set("homa_ir", { markerId: "homa_ir", value: homa });
     }
   }
+  // 2026-12-10 (Aymeric P., TRT): l'hématocrite manquait alors que GR et VGM
+  // étaient là ; le rapport écrivait « hématocrite non renseigné » face à une
+  // hémoglobine à 18,2 g/dL. Les automates le calculent ainsi : Ht (%) =
+  // GR (T/L) x VGM (fL) / 10. Ajouté seulement s'il est absent et plausible.
+  if (!map.has("hematocrite")) {
+    const rbc = map.get("globules_rouges");
+    const mcv = map.get("vgm");
+    if (rbc && mcv && Number.isFinite(rbc.value) && Number.isFinite(mcv.value)) {
+      const hct = roundValue((rbc.value * mcv.value) / 10, 1);
+      if (hct >= 20 && hct <= 75) map.set("hematocrite", { markerId: "hematocrite", value: hct, unit: "%" } as BloodMarkerInput);
+    }
+  }
   return Array.from(map.values());
 };
 

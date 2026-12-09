@@ -46,3 +46,26 @@ test("filet final: articles doublés réparés", async () => {
   assert.equal(repairDoubledArticles("tes Les triglycérides"), "tes triglycérides");
   assert.equal(repairDoubledArticles("Les triglycérides sont à 121 mg/dL. Le HDL est bas."), "Les triglycérides sont à 121 mg/dL. Le HDL est bas.");
 });
+
+test("pas de double définition quand le modèle définit déjà le marqueur en apposition", async () => {
+  const { injectFirstMentionDefinitions } = await import("./parallel-html-generator");
+  const creat = { markerId: "creatinine", name: "Créatinine", value: 1.41, unit: "mg/dL", status: "suboptimal" } as any;
+  const apposition = injectFirstMentionDefinitions({ synthese: "Ta créatinine, un déchet musculaire utilisé pour calculer l'eGFR, est à 1,41 mg/dL." }, [creat]);
+  assert.doesNotMatch(apposition.synthese, /\(ce marqueur/);
+  const plain = injectFirstMentionDefinitions({ synthese: "Ta créatinine est à 1,41 mg/dL." }, [creat]);
+  assert.match(plain.synthese, /créatinine \(ce marqueur/);
+});
+
+test("hématocrite calculé depuis GR x VGM quand il manque", async () => {
+  const { analyzeBloodwork } = await import("./index");
+  const res = await analyzeBloodwork(
+    [
+      { markerId: "globules_rouges", value: 5.82, unit: "T/L" },
+      { markerId: "vgm", value: 96, unit: "fL" },
+      { markerId: "hemoglobine", value: 18.2, unit: "g/dL" },
+    ] as any,
+    { gender: "homme", age: "45" } as any,
+  );
+  const hct = res.markers.find((m: any) => m.markerId === "hematocrite");
+  assert.equal(hct?.value, 55.9);
+});

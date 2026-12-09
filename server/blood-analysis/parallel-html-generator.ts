@@ -167,6 +167,9 @@ const SECTION_TITLES: Record<string, string> = {
 const DEFINITION_HINT_REGEX =
   /\b(?:ce\s+marqueur\s+mesure|(?:qui|il|elle)\s+(?:mesure|refl[eè]te|estime)|mesure\s+(?:la|le|les|ton|ta|tes|un|une))\b/i;
 
+const APPOSITIVE_DEFINITION_REGEX =
+  /^\s*(?:\(|,\s*(?:ou\s|qui\s|un\s|une\s|l['’]|le\s|la\s|les\s|ce\s|cette\s|hormone|enzyme|marqueur|proteine|dechet|indicateur|reflet|principal|transporteur|vitamine|mineral|oligo))/i;
+
 const MARKER_DEFINITION_BY_KEY: Record<string, string> = {
   hdl: "ce marqueur mesure ton cholestérol protecteur qui ramène l'excès de lipides vers le foie",
   ldl: "ce marqueur mesure le cholestérol transporté vers les tissus, utile pour estimer la charge athérogène",
@@ -247,7 +250,12 @@ const FRENCH_TEXT_REPLACEMENTS: Array<[RegExp, string]> = [
 const applyFrenchAccentCorrections = (value: string): string => {
   let next = String(value || "");
   for (const [pattern, replacement] of FRENCH_TEXT_REPLACEMENTS) {
-    next = next.replace(pattern, replacement);
+    // Garde la majuscule d'origine (« ### Entrainement » devenait « ### entraînement »).
+    next = next.replace(pattern, (match) =>
+      match.charAt(0) !== match.charAt(0).toLowerCase()
+        ? replacement.charAt(0).toUpperCase() + replacement.slice(1)
+        : replacement,
+    );
   }
   return next;
 };
@@ -385,7 +393,7 @@ function getDefinitionForMarker(marker: MarkerAnalysis): string | null {
   return null;
 }
 
-function injectFirstMentionDefinitions(
+export function injectFirstMentionDefinitions(
   sectionsMap: Record<string, string>,
   markers: MarkerAnalysis[],
 ): Record<string, string> {
@@ -417,7 +425,16 @@ function injectFirstMentionDefinitions(
 
       const afterStart = match.index + match[0].length;
       const afterWindow = normalizeGuard(text.slice(afterStart, Math.min(text.length, afterStart + 180)));
-      if (DEFINITION_HINT_REGEX.test(afterWindow)) {
+      // Le modèle définit souvent déjà le marqueur en apposition (« Ta
+      // créatinine, un déchet musculaire utilisé… », « L'eGFR, ou débit de
+      // filtration… ») : ne pas insérer une seconde définition entre
+      // parenthèses (doublon relevé sur le rapport d'Aymeric P. 2026-12-10).
+      const beforeWindow = normalizeGuard(text.slice(Math.max(0, match.index - 60), match.index));
+      if (
+        DEFINITION_HINT_REGEX.test(afterWindow) ||
+        APPOSITIVE_DEFINITION_REGEX.test(afterWindow) ||
+        /\(\s*$/.test(beforeWindow)
+      ) {
         definedMarkers.add(markerKey);
         continue;
       }
