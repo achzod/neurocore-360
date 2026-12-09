@@ -14,6 +14,10 @@
  * - désactivé si SENDPULSE_LIST_SYNC_ENABLED=0 ou si aucun identifiant
  *   SendPulse n'est configuré.
  *
+ * - un contact déjà présent dans le carnet n'est jamais ré-ajouté (cela
+ *   relancerait l'automatisation « Free Ebook ») : seules ses variables
+ *   sont mises à jour (`onlyIfNew` est conservé pour compatibilité, sans effet).
+ *
  * Variables du carnet : `Name` (prénom) et `source`
  * (apex_discovery, apex_prepeptides, apex_whatsapp_lead, apex_compte,
  * apex_achat_<offre>...).
@@ -31,6 +35,7 @@ export interface SendPulseListSyncDeps {
 
 export type SendPulseListSyncResult =
   | { status: "added" }
+  | { status: "updated" }
   | { status: "skipped"; reason: string }
   | { status: "error"; reason: string };
 
@@ -122,20 +127,44 @@ export async function syncContactToMyEmails(
     if (suppressed) return { status: "skipped", reason: "suppressed" };
     const bearer = await getBearer(fetchImpl, env, now, timeoutMs);
     if (!bearer) return { status: "skipped", reason: "no_credentials" };
-    if (input.onlyIfNew) {
-      // Contact déjà dans le carnet (abonné ou désinscrit) : on n'y touche pas.
-      // Ré-ajouter un contact existant relance l'automatisation SendPulse
-      // « Free Ebook » du carnet, qui peut lui renvoyer un mail (vu le 2026-12-09).
-      const lookup = await fetchImpl(
-        `https://api.sendpulse.com/addressbooks/${encodeURIComponent(bookId)}/emails/${encodeURIComponent(email)}`,
-        { headers: { Authorization: `Bearer ${bearer}` }, signal: AbortSignal.timeout(timeoutMs) },
-      );
-      if (lookup.status === 200) return { status: "skipped", reason: "already_in_list" };
-      if (lookup.status !== 404) return { status: "error", reason: `lookup_http_${lookup.status}` };
-    }
     const variables: Record<string, string> = { source: cleanSourceTag(input.source) };
     const firstName = cleanFirstName(input.firstName);
     if (firstName) variables.Name = firstName;
+    // Toujours vérifier d'abord si le contact est déjà dans le carnet (quel que
+    // soit son statut : actif, nouveau, désinscrit...). Ré-ajouter un contact
+    // existant (POST /emails) relance l'automatisation SendPulse « Free Ebook »
+    // (9553), qui lui renvoie le mail de l'ebook (vu le 2026-12-09 à 15:39 avec
+    // une synchro Pré-Peptides). Un contact présent n'est donc jamais ré-ajouté :
+    // on met seulement à jour ses variables via /emails/variable, qui ne
+    // déclenche pas l'événement d'ajout au carnet.
+    const lookup = await fetchImpl(
+      `https://api.sendpulse.com/addressbooks/${encodeURIComponent(bookId)}/emails/${encodeURIComponent(email)}`,
+      { headers: { Authorization: `Bearer ${bearer}` }, signal: AbortSignal.timeout(timeoutMs) },
+    );
+    if (lookup.status === 401) cachedToken = null;
+    if (lookup.status === 200) {
+      const existing = (await lookup.json().catch(() => ({}))) as { variables?: Array<{ name?: string; value?: unknown }> };
+      const existingVars = Array.isArray(existing?.variables) ? existing.variables : [];
+      const hasName = existingVars.some((v) => String(v?.name || "").toLowerCase() === "name" && String(v?.value ?? "").trim());
+      const updates = [{ name: "source", value: variables.source }];
+      // Le prénom déjà connu n'est jamais écrasé ; on le complète seulement s'il manque.
+      if (variables.Name && !hasName) updates.push({ name: "Name", value: variables.Name });
+      const update = await fetchImpl(
+        `https://api.sendpulse.com/addressbooks/${encodeURIComponent(bookId)}/emails/variable`,
+        {
+          method: "POST",
+          headers: { Authorization: `Bearer ${bearer}`, "Content-Type": "application/json" },
+          body: JSON.stringify({ email, variables: updates }),
+          signal: AbortSignal.timeout(timeoutMs),
+        },
+      );
+      if (!update.ok) return { status: "error", reason: `update_http_${update.status}` };
+      const updateData = (await update.json().catch(() => ({}))) as { result?: boolean };
+      if (updateData.result !== true) return { status: "error", reason: "update_result_false" };
+      return { status: "updated" };
+    }
+    // Lecture impossible (panne, quota...) : dans le doute, aucun ajout.
+    if (lookup.status !== 404) return { status: "error", reason: `lookup_http_${lookup.status}` };
     const response = await fetchImpl(`https://api.sendpulse.com/addressbooks/${encodeURIComponent(bookId)}/emails`, {
       method: "POST",
       headers: { Authorization: `Bearer ${bearer}`, "Content-Type": "application/json" },
@@ -165,6 +194,8 @@ export function queueSendPulseListSync(input: { email: unknown; firstName?: unkn
           console.error(`[SendPulseListSync] ${input.source} @${domain} échec: ${result.reason}`);
         } else if (result.status === "added") {
           console.log(`[SendPulseListSync] ${input.source} @${domain} ajouté à My emails`);
+        } else if (result.status === "updated") {
+          console.log(`[SendPulseListSync] ${input.source} @${domain} déjà dans My emails : variables mises à jour, pas de ré-ajout`);
         } else if (result.reason !== "invalid_email") {
           console.log(`[SendPulseListSync] ${input.source} @${domain} ignoré: ${result.reason}`);
         }
