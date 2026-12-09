@@ -886,6 +886,28 @@ export const normalizeMarkerValue = (markerId: string, value: number, unit?: str
     return roundValue(value * 6.538, 1);
   }
 
+  // Acide urique: target mg/dL. French labs print mg/L (e.g. "44 mg/L") and/or
+  // µmol/L (e.g. "262 µmol/L"). Neither was converted, so 44 mg/L was stored
+  // as 44 mg/dL (Aymeric P. 2026-12-09). 1 mg/dL = 59.48 µmol/L = 10 mg/L.
+  if (markerId === "acide_urique") {
+    if (sourceUnit === "µmol/L") return roundValue(value / 59.48, 1);
+    if (sourceUnit === "mmol/L") return roundValue((value * 1000) / 59.48, 1);
+    if (sourceUnit === "mg/L") return roundValue(value / 10, 1);
+    // A uric acid above ~20 mg/dL does not exist in an ambulatory adult. A large
+    // number labelled mg/dL (or unlabelled) is µmol/L, or mg/L / a French
+    // decimal comma lost ("4,4" read as 44).
+    if (value >= 100) return roundValue(value / 59.48, 1);
+    if (value > 20) return roundValue(value / 10, 1);
+  }
+
+  // Capacité totale de fixation du fer (CTF / TIBC): target µg/dL. French labs
+  // print µmol/L (45-80); 58 µmol/L was stored as 58 µg/dL (same report).
+  if (markerId === "tibc") {
+    if (sourceUnit === "µmol/L") return roundValue(value * 5.585, 0);
+    if (sourceUnit === "mg/L") return roundValue(value * 10, 0);
+    if (sourceUnit !== "µg/dL" && value > 0 && value < 120) return roundValue(value * 5.585, 0);
+  }
+
   // Magnesium (RBC or serum): target is mg/dL
   if (markerId === "magnesium_rbc" || markerId === "magnesium" || markerId === "magnesium_serum") {
     if (sourceUnit === "mmol/L") return roundValue(value * 2.43, 1); // 1 mmol/L = 2.43 mg/dL
@@ -1009,7 +1031,7 @@ const extractValueAfterLabel = (line: string, match: RegExpMatchArray): number |
 };
 
 const UNIT_REGEX =
-  /(mmol\/l|nmol\/l|mg\/dl|mg\/l|g\/dl|g\/l|t\/l|ng\/ml|ng\/l|pg\/ml|ng\/dl|pmol\/l|umol\/l|µmol\/l|mui\/ml|µui\/ml|μui\/ml|mui\/l|ui\/l|u\/l|ml\/min|fl|pg|%)/i;
+  /(mmol\/l|nmol\/l|mg\/dl|mg\/l|g\/dl|g\/l|t\/l|ng\/ml|ng\/l|pg\/ml|ng\/dl|pmol\/l|umol\/l|µmol\/l|μmol\/l|µg\/dl|μg\/dl|ug\/dl|mui\/ml|µui\/ml|μui\/ml|mui\/l|ui\/l|u\/l|ml\/min|fl|pg|%)/i;
 
 const SKIP_LINE_REGEX =
   /(objectif|recommand|valeur|référence|reference|cible|score|esc|risque|guide|interpret|evaluation|page|\bhas\b|consid[ée]r[ée]|est\s+normal|en\s*faveur|17\s*alpha|hydroxy[-\s]?prog[ée]st[ée]rone|transmis\s+au|envoy[ée]s?\s+au|examen[s]?\s+transmis|pr[ée]l[èe]vement\s*:|valid[ée]\s*(le|par)|seuil\s*de\s*d[ée]tection)/i;
