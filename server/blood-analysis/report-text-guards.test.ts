@@ -69,3 +69,11 @@ test("hématocrite calculé depuis GR x VGM quand il manque", async () => {
   const hct = res.markers.find((m: any) => m.markerId === "hematocrite");
   assert.equal(hct?.value, 55.9);
 });
+
+test("« anti-inflammatoires non stéroïdiens » n'est plus coupé en « anti-inflammatoires non »", async () => {
+  const mod: any = await import("./parallel-html-generator");
+  const sanitize = mod.sanitizeNarrativeTone;
+  const out = sanitize({ synthese: "Évite l’usage non nécessaire d’anti-inflammatoires non stéroïdiens, et des stéroïdes." });
+  assert.doesNotMatch(out.synthese, /anti-inflammatoires non[,. ]/);
+  assert.match(out.synthese, /AINS/);
+});

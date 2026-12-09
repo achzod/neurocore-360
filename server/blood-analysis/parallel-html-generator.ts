@@ -168,7 +168,7 @@ const DEFINITION_HINT_REGEX =
   /\b(?:ce\s+marqueur\s+mesure|(?:qui|il|elle)\s+(?:mesure|refl[eè]te|estime)|mesure\s+(?:la|le|les|ton|ta|tes|un|une))\b/i;
 
 const APPOSITIVE_DEFINITION_REGEX =
-  /^\s*(?:\(|,\s*(?:ou\s|qui\s|un\s|une\s|l['’]|le\s|la\s|les\s|ce\s|cette\s|hormone|enzyme|marqueur|proteine|dechet|indicateur|reflet|principal|transporteur|vitamine|mineral|oligo))/i;
+  /^\s*(?:\(|,\s*(?:ou\s|qui\s|un\s|une\s|l['’]|le\s|la\s|les\s|ce\s|cette\s|hormone|enzyme|marqueur|proteine|dechet|indicateur|reflet|principal|transporteur|vitamine|mineral|oligo|fraction|signal|estimation|metabolite|intermediaire|cellule|globule|electrolyte|graisse|lipide|forme|mesure|precurseur|reserve))/i;
 
 const MARKER_DEFINITION_BY_KEY: Record<string, string> = {
   hdl: "ce marqueur mesure ton cholestérol protecteur qui ramène l'excès de lipides vers le foie",
@@ -321,7 +321,7 @@ function findWholeTermMatch(text: string, pattern: RegExp): RegExpExecArray | nu
   return null;
 }
 
-function sanitizeNarrativeTone(sectionsMap: Record<string, string>): Record<string, string> {
+export function sanitizeNarrativeTone(sectionsMap: Record<string, string>): Record<string, string> {
   const replacements: Array<[RegExp, string]> = [
     [/\bil\s+presente\b/gi, "tu presentes"],
     [/\ble client\b/gi, "tu"],
@@ -332,6 +332,12 @@ function sanitizeNarrativeTone(sectionsMap: Record<string, string>): Record<stri
     [/\bvos\b/gi, "tes"],
     [/\bta\s+niacine\b/gi, "la niacine"],
     [/\bton\s+alt,\s*ce\s+marqueur\s+mesure[^,]+,\s*reste\b/gi, "ton ALT reste"],
+    // 2026-12-10: le filtre anti-« stéroïdes » ci-dessous coupait « anti-
+    // inflammatoires non stéroïdiens » en « anti-inflammatoires non » (phrase
+    // cassée, rapport Aymeric P.). Termes médicaux légitimes protégés d'abord.
+    [/anti[-\s]?inflammatoires?\s+non[-\s]st[eé]ro[iï]dien(?:ne|nes|s)?/gi, "anti-inflammatoires de type AINS (ibuprofène, kétoprofène…)"],
+    [/\bAINS\s*\(\s*anti[-\s]?inflammatoires?\s+non\s*\)/gi, "AINS"],
+    [/cortico[-\s]?st[eé]ro[iï](?:des?|diens?|diennes?)/gi, "corticoïdes"],
     [/st[eé]ro[iï]dogen[eè]se/gi, "synthese hormonale"],
     [/\bst[eé]ro[iï]des?\b/gi, ""],
     [/hormones?\s+st[eé]ro[iï]diennes?/gi, "hormones"],
