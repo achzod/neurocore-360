@@ -1430,7 +1430,12 @@ export function registerBloodTestsRoutes(app: Express): void {
       let aiRegenerated = false;
       if (regenerate) {
         const { analyzeBloodwork, generateAIBloodAnalysis } = await import("../blood-analysis/index.js");
-        const profile = bt.patientProfile && typeof bt.patientProfile === "object" ? bt.patientProfile as any : {};
+        const storedProfile = bt.patientProfile && typeof bt.patientProfile === "object" ? bt.patientProfile as any : {};
+        // The stored profile keeps only dob: without an explicit age the AI
+        // writes "âge non renseigné" and the profile-contradiction gate rejects
+        // the regenerated report (Aymeric P. 2026-12-10).
+        const ageFromDob = typeof storedProfile.dob === "string" ? getAgeFromDob(storedProfile.dob) : undefined;
+        const profile = { ...storedProfile, ...(storedProfile.age == null && ageFromDob != null ? { age: ageFromDob } : {}) };
         const markerInputs = (markers as any[]).map((m) => ({
           markerId: m?.code || m?.markerId,
           name: m?.name,
