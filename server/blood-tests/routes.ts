@@ -2558,7 +2558,7 @@ export function registerBloodTestsRoutes(app: Express): void {
         "Content-Disposition",
         `attachment; filename=Blood_Analysis_${id}.pdf`
       );
-      res.send(pdfBuffer);
+      res.send(Buffer.from(pdfBuffer));
     } catch (error) {
       console.error("[Blood Export] PDF error:", error);
       res.status(500).json({ error: "Erreur generation PDF" });

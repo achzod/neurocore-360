@@ -170,6 +170,9 @@ const DEFINITION_HINT_REGEX =
 const APPOSITIVE_DEFINITION_REGEX =
   /^\s*(?:\(|,\s*(?:ou\s|qui\s|un\s|une\s|l['’]|le\s|la\s|les\s|ce\s|cette\s|hormone|enzyme|marqueur|proteine|dechet|indicateur|reflet|principal|transporteur|vitamine|mineral|oligo|fraction|signal|estimation|metabolite|intermediaire|cellule|globule|electrolyte|graisse|lipide|forme|mesure|precurseur|reserve))/i;
 
+const SENTENCE_DEFINITION_REGEX =
+  /(?:,\s*(?:un|une|le|la|l['’]|les|des|ce|cette|ou|indice|hormone|enzyme|marqueur|fraction|signal|estimation|metabolite|intermediaire|electrolyte|vitamine|proteine|dechet|reflet|forme)\s)|\b(?:qui|mesure|represente|reflete|estime|correspond|designe|traduit|quantifie|evalue)\b/;
+
 const MARKER_DEFINITION_BY_KEY: Record<string, string> = {
   hdl: "ce marqueur mesure ton cholestérol protecteur qui ramène l'excès de lipides vers le foie",
   ldl: "ce marqueur mesure le cholestérol transporté vers les tissus, utile pour estimer la charge athérogène",
@@ -436,6 +439,18 @@ export function injectFirstMentionDefinitions(
       // filtration… ») : ne pas insérer une seconde définition entre
       // parenthèses (doublon relevé sur le rapport d'Aymeric P. 2026-12-10).
       const beforeWindow = normalizeGuard(text.slice(Math.max(0, match.index - 60), match.index));
+      // Le modèle définit aussi souvent après la valeur (« Tes triglycérides à
+      // 121 mg/dL, les graisses circulantes… », « T3 libre à 3,9 pg/mL qui
+      // représente… ») : si le reste de la phrase contient déjà une
+      // définition, on n'insère rien.
+      const sentenceEnd = text.slice(afterStart).search(/[.!?](?:\s|$)/);
+      const sentenceRest = normalizeGuard(
+        text.slice(afterStart, afterStart + (sentenceEnd === -1 ? 240 : Math.min(sentenceEnd, 240))),
+      );
+      if (SENTENCE_DEFINITION_REGEX.test(sentenceRest)) {
+        definedMarkers.add(markerKey);
+        continue;
+      }
       if (
         DEFINITION_HINT_REGEX.test(afterWindow) ||
         APPOSITIVE_DEFINITION_REGEX.test(afterWindow) ||

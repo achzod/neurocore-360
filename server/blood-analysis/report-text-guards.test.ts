@@ -77,3 +77,10 @@ test("« anti-inflammatoires non stéroïdiens » n'est plus coupé en « anti-i
   assert.doesNotMatch(out.synthese, /anti-inflammatoires non[,. ]/);
   assert.match(out.synthese, /AINS/);
 });
+
+test("pas de définition injectée quand la phrase définit déjà le marqueur après la valeur", async () => {
+  const { injectFirstMentionDefinitions } = await import("./parallel-html-generator");
+  const tg = { markerId: "triglycerides", name: "Triglycérides", value: 121, unit: "mg/dL", status: "suboptimal" } as any;
+  const out = injectFirstMentionDefinitions({ synthese: "Tes triglycérides à 121 mg/dL, les graisses circulantes utilisées comme réserve, restent au-dessus de la cible." }, [tg]);
+  assert.doesNotMatch(out.synthese, /\(ce marqueur/);
+});
