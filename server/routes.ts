@@ -189,6 +189,7 @@ import {
   rowToRecoveryOrder,
 } from "./checkoutRecoveryStore";
 import { sendCheckoutRecoveryEmail } from "./emailService";
+import { queueSendPulseListSync } from "./sendpulseListSync";
 import {
   scrapeArticleFromUrl,
   translateArticleToFrench,
@@ -1259,6 +1260,9 @@ export async function registerRoutes(
       );
 
       res.json({ success: true, captured: true, hasContact: Boolean(email || phone), excludedFromFollowup: hasCoaching });
+      if (email) {
+        queueSendPulseListSync({ email, firstName: body.firstName || body.prenom || body.name, source: "apex_whatsapp_lead" });
+      }
 
       const leadId = inserted.rows[0]?.id;
       if (leadId) {
@@ -4220,6 +4224,7 @@ export async function registerRoutes(
       let user = await storage.getUserByEmail(normalizedEmail);
       if (!user) {
         user = await storage.createUser({ email: normalizedEmail });
+        queueSendPulseListSync({ email: normalizedEmail, source: "apex_compte" });
       }
 
       const token = await storage.createMagicToken(normalizedEmail);
@@ -4318,6 +4323,7 @@ export async function registerRoutes(
       if (!user) {
         const defaultCredits = Number(process.env.DEFAULT_BLOOD_CREDITS ?? "0");
         user = await storage.createUser({ email: normalizedEmail, credits: defaultCredits });
+        queueSendPulseListSync({ email: normalizedEmail, source: "apex_compte" });
       }
 
       const jwtToken = signAuthToken({ userId: user.id, email: user.email });
@@ -12357,6 +12363,7 @@ export async function registerRoutes(
         email,
         responses,
       });
+      queueSendPulseListSync({ email, firstName: (responses as any)?.prenom, source: "apex_discovery" });
 
       try {
         if (!isDiscoveryTransactionalAutomationEligible(audit)) {
@@ -13267,6 +13274,20 @@ export async function registerRoutes(
           // Checkout completion is not proof of payment for delayed methods.
           // The later async success event fulfills those orders instead.
           if (!isStripeCheckoutPaid(session)) break;
+          {
+            // Client payé → liste SendPulse « My emails » (fire-and-forget).
+            const offer = isFormcheckCheckoutSession(session)
+              ? "formcheck"
+              : isGuidePeptidesCheckoutSession(session)
+                ? "guide_peptides"
+                : String(session?.metadata?.planType || session?.metadata?.productType || "commande");
+            const fullName = String(session?.customer_details?.name || "").trim();
+            queueSendPulseListSync({
+              email: session?.customer_details?.email || session?.customer_email || session?.metadata?.email,
+              firstName: session?.metadata?.firstName || session?.metadata?.prenom || fullName.split(/\s+/)[0] || "",
+              source: `apex_achat_${offer}`,
+            });
+          }
           // FormCheck V2 : crédits d'analyse par email, hors table orders.
           if (isFormcheckCheckoutSession(session)) {
             await fulfillFormcheckCheckoutSession(session);
@@ -16573,6 +16594,7 @@ export async function registerRoutes(
           previewHistory: pendingHistory,
         },
       });
+      queueSendPulseListSync({ email: input.email, firstName: input.firstName, source: "apex_prepeptides" });
       phase = "response";
       const checkoutToken = createPeptidesPreviewCheckoutToken(progress.id);
       const checkoutUrl = `/peptides-engine?tier=solo&utm_source=peptides_preview&utm_medium=result&utm_campaign=pre_peptides_engine#preview_token=${encodeURIComponent(checkoutToken)}`;
