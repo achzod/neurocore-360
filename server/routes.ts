@@ -257,6 +257,17 @@ function sendCTAEmail(
   );
 }
 
+// A paid Peptides Engine order still waiting for its report: recent (30 days)
+// and without peptidesReportId. Older delivered orders never block a new purchase.
+const PEPTIDES_PENDING_WINDOW_MS = 30 * 24 * 60 * 60 * 1000;
+function isPendingPaidPeptidesOrder(o: any): boolean {
+  if (!o || o.productType !== "PEPTIDES_ENGINE" || !isActivePaidOrderStatus(o.status)) return false;
+  if (String((o.metadata as any)?.peptidesReportId || "").trim()) return false;
+  const created = Date.parse(String(o.createdAt || o.created_at || ""));
+  if (!Number.isFinite(created)) return true;
+  return Date.now() - created < PEPTIDES_PENDING_WINDOW_MS;
+}
+
 export async function registerRoutes(
   httpServer: Server,
   app: Express
@@ -5629,7 +5640,10 @@ export async function registerRoutes(
       // PEPTIDES_ENGINE: if already paid, skip checkout and trigger generation in background
       if (planType === "PEPTIDES_ENGINE" && email) {
         const existingOrders = await storage.getOrdersByEmail(email);
-        const paidPeptides = existingOrders.find((o: any) => o.productType === "PEPTIDES_ENGINE" && isActivePaidOrderStatus(o.status));
+        // Only short-circuit when a paid order is still WAITING for its report
+        // (recent, no peptidesReportId). A returning client whose previous
+        // protocol was already delivered must be able to buy a new one.
+        const paidPeptides = existingOrders.find((o: any) => isPendingPaidPeptidesOrder(o));
         if (paidPeptides) {
           console.log(`[Checkout] Peptides Engine already paid for ${email} , saving responses and generating in background`);
           // Save responses to server
@@ -6920,7 +6934,7 @@ export async function registerRoutes(
       // PEPTIDES_ENGINE: if already paid, DO NOT create another PayPal order
       if (planType === "PEPTIDES_ENGINE" && email) {
         const existingOrders = await storage.getOrdersByEmail(email);
-        const paidPeptides = existingOrders.find((o: any) => o.productType === "PEPTIDES_ENGINE" && isActivePaidOrderStatus(o.status));
+        const paidPeptides = existingOrders.find((o: any) => isPendingPaidPeptidesOrder(o));
         if (paidPeptides) {
           console.log(`[PayPal] Peptides Engine already paid for ${email} , blocking re-payment`);
           if (responses && Object.keys(responses).length >= 3) {
@@ -17209,7 +17223,7 @@ export async function registerRoutes(
         // not turn those terminal duplicates into a fresh MISSING_REPORT on
         // every cycle. Keep them held/manual and record the owning artifact.
         if (!meta?.peptidesReportId) {
-          const sibling = await storage.hasAnyPeptidesReportForEmail(email).catch(() => ({ exists: false } as any));
+          const sibling = await storage.hasAnyPeptidesReportForEmail(email, { nearDate: (order as any)?.createdAt }).catch(() => ({ exists: false } as any));
           if (sibling.exists && String(sibling.existingOrderId || "") !== String(order.id)) {
             const [siblingOrder, siblingReport] = await Promise.all([
               storage.getOrder(String(sibling.existingOrderId || "")).catch(() => undefined),
@@ -17693,7 +17707,7 @@ export async function registerRoutes(
         // SAFETY #1b (CROSS-ORDER): if the client has another paid Peptides order that
         // already has a reportId, skip this one entirely. Prevents duplicate generation
         // when Stripe creates two orders from a double-click (alexm2220 incident).
-        const cross = await storage.hasAnyPeptidesReportForEmail(email).catch(() => ({ exists: false } as any));
+        const cross = await storage.hasAnyPeptidesReportForEmail(email, { nearDate: (order as any)?.createdAt }).catch(() => ({ exists: false } as any));
         if (cross.exists) {
           console.warn(`[AutoGen] ⏭️ Cross-order duplicate detected for ${email}: existing report ${cross.existingReportId} on order ${cross.existingOrderId}. This order (${order.id}) skipped , consider refunding.`);
           continue;

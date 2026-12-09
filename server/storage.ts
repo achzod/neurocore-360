@@ -67,6 +67,8 @@ pool.on("error", (err) => {
 
 const DEFAULT_USER_CREDITS = Number(process.env.DEFAULT_BLOOD_CREDITS ?? "0");
 
+const PEPTIDES_DUPLICATE_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
+
 export function orderMetadataPatchChanges(
   metadata: Record<string, unknown> | null | undefined,
   patch: Record<string, string | number | boolean>,
@@ -453,7 +455,7 @@ export interface IStorage {
   /** Cross-order protection: true if ANY paid Peptides order for this email already has a reportId.
    *  Catches duplicate-payment case (2 orders same email) ,  without this, each order wins its own
    *  CAS and generates a separate report (alexm2220 incident 2026-03-30). */
-  hasAnyPeptidesReportForEmail(email: string): Promise<{ exists: boolean; existingOrderId?: string; existingReportId?: string }>;
+  hasAnyPeptidesReportForEmail(email: string, opts?: { nearDate?: Date | string | null }): Promise<{ exists: boolean; existingOrderId?: string; existingReportId?: string }>;
   /** Atomic CAS: transition audit to GENERATING iff current status allows. Prevents two concurrent generators. */
   claimAuditForGeneration(auditId: string): Promise<boolean>;
   /** Atomic CAS: transition audit to SENDING iff reportSentAt IS NULL and status in (READY,SCHEDULED). Prevents two concurrent senders. */
@@ -2095,12 +2097,17 @@ export class MemStorage implements IStorage {
     return true;
   }
 
-  async hasAnyPeptidesReportForEmail(email: string): Promise<{ exists: boolean; existingOrderId?: string; existingReportId?: string }> {
+  async hasAnyPeptidesReportForEmail(email: string, opts?: { nearDate?: Date | string | null }): Promise<{ exists: boolean; existingOrderId?: string; existingReportId?: string }> {
     const norm = email.trim().toLowerCase();
+    const near = opts?.nearDate ? Date.parse(String(opts.nearDate instanceof Date ? opts.nearDate.toISOString() : opts.nearDate)) : NaN;
     for (const order of this.memOrders.values()) {
       if (order.productType !== "PEPTIDES_ENGINE") continue;
       if (!["paid", "partial_refund"].includes(String(order.status))) continue;
       if (order.email.trim().toLowerCase() !== norm) continue;
+      if (Number.isFinite(near)) {
+        const c = Date.parse(String((order as any).createdAt || ""));
+        if (Number.isFinite(c) && Math.abs(c - near) > PEPTIDES_DUPLICATE_WINDOW_MS) continue;
+      }
       const rid = (order.metadata as any)?.peptidesReportId;
       if (rid) return { exists: true, existingOrderId: order.id, existingReportId: rid };
     }
@@ -5763,8 +5770,13 @@ export class PgStorage implements IStorage {
   // catch this at send time, but the dedup query depends on the tracking row being present
   // and non-failed ,  a SendPulse outage or a purged tracking table opens the same hole.
   // Checking at generation-time, before the 60s AI call, is cheap and closes it permanently.
-  async hasAnyPeptidesReportForEmail(email: string): Promise<{ exists: boolean; existingOrderId?: string; existingReportId?: string }> {
+  async hasAnyPeptidesReportForEmail(email: string, opts?: { nearDate?: Date | string | null }): Promise<{ exists: boolean; existingOrderId?: string; existingReportId?: string }> {
     await this.ensureOrdersTableCreated();
+    // Duplicate payments (double click, 2 orders) happen within minutes. A
+    // returning client buying a new protocol weeks later is NOT a duplicate:
+    // when nearDate is given, only sibling orders within 7 days count.
+    const nearMs = opts?.nearDate ? Date.parse(String(opts.nearDate instanceof Date ? opts.nearDate.toISOString() : opts.nearDate)) : NaN;
+    const near = Number.isFinite(nearMs) ? new Date(nearMs).toISOString() : null;
     const result = await pool.query(
       `SELECT id, metadata->>'peptidesReportId' AS report_id
          FROM orders
@@ -5773,9 +5785,10 @@ export class PgStorage implements IStorage {
           AND LOWER(email) = LOWER($1)
           AND metadata->>'peptidesReportId' IS NOT NULL
           AND metadata->>'peptidesReportId' <> ''
+          AND ($2::timestamptz IS NULL OR created_at BETWEEN $2::timestamptz - INTERVAL '7 days' AND $2::timestamptz + INTERVAL '7 days')
         ORDER BY created_at ASC
         LIMIT 1`,
-      [email]
+      [email, near]
     );
     if ((result.rowCount ?? 0) === 0) return { exists: false };
     return {
