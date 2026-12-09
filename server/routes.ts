@@ -16162,7 +16162,7 @@ export async function registerRoutes(
     res.status(200).json({ success: true, queued: Boolean(buyer) });
     if (buyer) {
       console.log(`[WebflowOrderWebhook] commande ${buyer.orderId || "?"} → ${buyer.source}`);
-      queueSendPulseListSync({ email: buyer.email, firstName: buyer.firstName, source: buyer.source });
+      queueSendPulseListSync({ email: buyer.email, firstName: buyer.firstName, source: buyer.source, onlyIfNew: true });
     }
   });
 
@@ -16178,7 +16178,7 @@ export async function registerRoutes(
       return;
     }
     res.json({ success: true, queued: true });
-    queueSendPulseListSync({ email, firstName: req.body?.firstName, source });
+    queueSendPulseListSync({ email, firstName: req.body?.firstName, source, onlyIfNew: true });
   });
 
   // ==================== SENDPULSE WEBHOOK - Track CTA clicks ====================

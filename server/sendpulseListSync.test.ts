@@ -97,3 +97,19 @@ test("helpers", () => {
   assert.equal(normalizeListEmail("peptides-preview::a@b.fr"), null);
   assert.equal(normalizeListEmail("pas un mail"), null);
 });
+
+test("onlyIfNew : contact déjà présent → aucun ajout ; absent → ajout ; erreur de lecture → aucun ajout", async () => {
+  const env = { SENDPULSE_API_KEY: "k" };
+  const isSuppressed = async () => false;
+  const run = async (lookupStatus: number) => {
+    resetSendPulseListSyncTokenCache();
+    const { impl, calls } = fakeFetch((url) =>
+      url.includes("/emails/") ? { status: lookupStatus, body: {} } : { status: 200, body: { result: true } },
+    );
+    const result = await syncContactToMyEmails({ email: "a@b.fr", source: "webflow_achat_x", onlyIfNew: true }, { fetchImpl: impl, env, isSuppressed });
+    return { result, posts: calls.filter((c) => c.init?.method === "POST").length };
+  };
+  assert.deepEqual(await run(200), { result: { status: "skipped", reason: "already_in_list" }, posts: 0 });
+  assert.deepEqual(await run(404), { result: { status: "added" }, posts: 1 });
+  assert.deepEqual(await run(500), { result: { status: "error", reason: "lookup_http_500" }, posts: 0 });
+});

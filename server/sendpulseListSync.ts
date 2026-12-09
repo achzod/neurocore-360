@@ -105,7 +105,7 @@ async function defaultIsSuppressed(email: string): Promise<boolean> {
 }
 
 export async function syncContactToMyEmails(
-  input: { email: unknown; firstName?: unknown; source: string },
+  input: { email: unknown; firstName?: unknown; source: string; onlyIfNew?: boolean },
   deps: SendPulseListSyncDeps = {},
 ): Promise<SendPulseListSyncResult> {
   const env = deps.env ?? process.env;
@@ -122,6 +122,17 @@ export async function syncContactToMyEmails(
     if (suppressed) return { status: "skipped", reason: "suppressed" };
     const bearer = await getBearer(fetchImpl, env, now, timeoutMs);
     if (!bearer) return { status: "skipped", reason: "no_credentials" };
+    if (input.onlyIfNew) {
+      // Contact déjà dans le carnet (abonné ou désinscrit) : on n'y touche pas.
+      // Ré-ajouter un contact existant relance l'automatisation SendPulse
+      // « Free Ebook » du carnet, qui peut lui renvoyer un mail (vu le 2026-12-09).
+      const lookup = await fetchImpl(
+        `https://api.sendpulse.com/addressbooks/${encodeURIComponent(bookId)}/emails/${encodeURIComponent(email)}`,
+        { headers: { Authorization: `Bearer ${bearer}` }, signal: AbortSignal.timeout(timeoutMs) },
+      );
+      if (lookup.status === 200) return { status: "skipped", reason: "already_in_list" };
+      if (lookup.status !== 404) return { status: "error", reason: `lookup_http_${lookup.status}` };
+    }
     const variables: Record<string, string> = { source: cleanSourceTag(input.source) };
     const firstName = cleanFirstName(input.firstName);
     if (firstName) variables.Name = firstName;
@@ -145,7 +156,7 @@ export async function syncContactToMyEmails(
  * Point d'entrée des routes : ne bloque jamais, ne lève jamais.
  * Journalise sans l'adresse complète (domaine seulement).
  */
-export function queueSendPulseListSync(input: { email: unknown; firstName?: unknown; source: string }): void {
+export function queueSendPulseListSync(input: { email: unknown; firstName?: unknown; source: string; onlyIfNew?: boolean }): void {
   try {
     void syncContactToMyEmails(input)
       .then((result) => {
