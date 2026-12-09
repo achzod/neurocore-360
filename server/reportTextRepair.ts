@@ -211,6 +211,32 @@ function repairSentenceStarts(value: string): string {
   );
 }
 
+// 2026-12-10 (Aymeric P.): une insertion de nom de marqueur avec son article
+// (« Les triglycérides ») au milieu d'une phrase donnait « l'amélioration des
+// Les triglycérides ». Filet final: article/préposition suivi d'un article
+// capitalisé au milieu d'une phrase -> forme contractée correcte.
+export function repairDoubledArticles(value: string): string {
+  const fixes: Array<[RegExp, string]> = [
+    [/\b([Dd])es\s+(?:Les|Des)\s+/g, "$1es "],
+    [/\b([Dd])e\s+Les\s+/g, "$1es "],
+    [/\b([Dd])u\s+(?:Le|Du)\s+/g, "$1u "],
+    [/\b([Dd])e\s+Le\s+/g, "$1u "],
+    [/\b([Aa])ux\s+(?:Les|Aux)\s+/g, "$1ux "],
+    [/\b([Aa])u\s+(?:Le|Au)\s+/g, "$1u "],
+    [/\b(les|des|aux|tes|ses|mes|ces)\s+Les\s+/g, "$1 "],
+    [/\b(le|la|du|ton|ta|son|sa|ce|cette)\s+(?:Le|La)\s+/g, "$1 "],
+    [/\b(de|à)\s+La\s+/g, "$1 la "],
+    [/\b(de|des|du|le|la|les|ton|ta|tes)\s+L['’]/g, "$1 l’"],
+  ];
+  let text = value;
+  for (const [pattern, replacement] of fixes) {
+    text = text.replace(pattern, replacement);
+  }
+  text = text.replace(/(^|[^\p{L}])à\s+Les\s+/gu, "$1aux ").replace(/(^|[^\p{L}])À\s+Les\s+/gu, "$1Aux ");
+  text = text.replace(/(^|[^\p{L}])à\s+Le\s+/gu, "$1au ").replace(/(^|[^\p{L}])À\s+Le\s+/gu, "$1Au ");
+  return text;
+}
+
 export function repairReportTextForDelivery(
   value: string,
   responses: Record<string, unknown> = {},
@@ -235,7 +261,7 @@ export function repairReportTextForDelivery(
     .replace(/\best fondamental pour\b/gi, "agit directement sur");
 
   text = repairKnownAgeContext(text, responses);
-  text = repairSentenceStarts(deduplicateParentheticalMarkerDefinitions(text));
+  text = repairSentenceStarts(deduplicateParentheticalMarkerDefinitions(repairDoubledArticles(text)));
 
   if (PROTEIN_QUANTITY.test(text) && !PROTEIN_PER_KG.test(text)) {
     const weight = extractWeightKg(responses);

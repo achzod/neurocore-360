@@ -1,3 +1,4 @@
+import { saveBloodSourceFile, listBloodSourceFiles, getBloodSourceFile } from "./sourceFiles";
 import { maskEmailForLog } from "../logRedaction";
 import type { Express, Request, Response, NextFunction } from "express";
 import fs from "fs";
@@ -765,6 +766,15 @@ export function registerBloodTestsRoutes(app: Express): void {
         globalLevel: null,
         createdAt: new Date(),
       });
+      await saveBloodSourceFile({
+        bloodTestId: baseRecord.id,
+        userId: user.id,
+        email: storedProfile.email,
+        fileName: req.file.originalname,
+        mimeType: req.file.mimetype,
+        buffer: req.file.buffer,
+        pdfText,
+      });
 
       // Respond immediately
       res.json({ success: true, bloodTestId: baseRecord.id, status: "processing" });
@@ -902,6 +912,34 @@ export function registerBloodTestsRoutes(app: Express): void {
       res.json({ success: true, bloodTest: results[0] });
     } catch (error: any) {
       console.error("[Admin] Blood test dump error:", error);
+      res.status(500).json({ error: error.message });
+    }
+  });
+
+  // Source PDFs kept since 2026-12-10 (see ./sourceFiles.ts).
+  app.get("/api/admin/blood-tests/:id/source-files", async (req, res) => {
+    if (!requireAdmin(req, res)) return;
+    try {
+      const files = await listBloodSourceFiles({ bloodTestId: req.params.id, bloodReportId: req.params.id });
+      res.json({ success: true, files });
+    } catch (error: any) {
+      res.status(500).json({ error: error.message });
+    }
+  });
+
+  app.get("/api/admin/blood-source-files/:fileId", async (req, res) => {
+    if (!requireAdmin(req, res)) return;
+    try {
+      const file = await getBloodSourceFile(req.params.fileId);
+      if (!file) { res.status(404).json({ error: "Source file not found" }); return; }
+      if (String(req.query.format || "") === "text") {
+        res.type("text/plain; charset=utf-8").send(String(file.pdf_text || ""));
+        return;
+      }
+      res.setHeader("Content-Type", file.mime_type || "application/pdf");
+      res.setHeader("Content-Disposition", `attachment; filename="bilan-${String(file.blood_test_id || file.blood_report_id || file.id)}.pdf"; filename*=UTF-8''${encodeURIComponent(String(file.file_name || "bilan.pdf"))}`);
+      res.send(file.data);
+    } catch (error: any) {
       res.status(500).json({ error: error.message });
     }
   });
@@ -1916,6 +1954,15 @@ export function registerBloodTestsRoutes(app: Express): void {
         globalScore: null,
         globalLevel: null,
         createdAt: new Date(),
+      });
+      await saveBloodSourceFile({
+        bloodTestId: baseRecord.id,
+        userId: user.id,
+        email: user.email,
+        fileName: req.file.originalname,
+        mimeType: req.file.mimetype,
+        buffer: req.file.buffer,
+        pdfText,
       });
 
       const pdfProfile = extractPatientInfoFromPdfText(pdfText);

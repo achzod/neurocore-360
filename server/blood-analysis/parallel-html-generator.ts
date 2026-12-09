@@ -438,28 +438,23 @@ function injectFirstMentionDefinitions(
   return out;
 }
 
-function limitRepeatedStatMentions(
+export function limitRepeatedStatMentions(
   sectionsMap: Record<string, string>,
   markers: MarkerAnalysis[],
   maxSectionsPerStat = 3,
 ): Record<string, string> {
+  // 2026-12-10 (Aymeric P.): l'ancienne version remplaçait « nom + jusqu'à
+  // 120 caractères + valeur » par une phrase toute faite (« Les triglycérides,
+  // ce marqueur mesure…, restent hors cible »), au milieu d'une phrase. Cela
+  // donnait « l'amélioration des Les triglycérides, … » et affirmait « hors
+  // cible » quel que soit le statut. Désormais on retire seulement la valeur
+  // chiffrée collée au nom (« triglycérides à 121 mg/dL » -> « triglycérides »)
+  // dans les sections au-delà de la limite : la phrase reste grammaticale.
   const out: Record<string, string> = { ...sectionsMap };
   const keyTargets = [
-    {
-      markerId: "hdl",
-      names: ["hdl"],
-      replacement: "HDL, ce marqueur mesure ton cholestérol protecteur, reste hors cible",
-    },
-    {
-      markerId: "triglycerides",
-      names: ["triglycerides", "triglycérides"],
-      replacement: "Les triglycérides, ce marqueur mesure les graisses circulantes, restent hors cible",
-    },
-    {
-      markerId: "alt",
-      names: ["alt"],
-      replacement: "ALT, ce marqueur mesure une enzyme hépatique, reste hors cible",
-    },
+    { markerId: "hdl", names: ["hdl"] },
+    { markerId: "triglycerides", names: ["triglycerides", "triglycérides"] },
+    { markerId: "alt", names: ["alt"] },
   ];
 
   const guards = keyTargets
@@ -469,28 +464,30 @@ function limitRepeatedStatMentions(
       const rawValue = Number(marker.value);
       const valuePattern = escapeRegExp(String(rawValue)).replace("\\.", "[.,]");
       const labelPattern = target.names.map((name) => accentInsensitivePattern(name)).join("|");
+      const unit = "(?:\\s*(?:mg\\/dL|mg\\/L|g\\/L|mmol\\/L|U\\/L|UI\\/L))?";
+      const inline = `(?:\\s*,)?\\s*(?::\\s*|=\\s*|(?:(?:est|sont|reste|restent|se\\s+situe(?:nt)?)\\s+)?(?:à|a|de)\\s+)?${valuePattern}\\b${unit}`;
+      const paren = `\\s*\\(\\s*${valuePattern}\\b${unit}\\s*\\)`;
+      const tail = `(?:${paren}|${inline})`;
       return {
         key: target.markerId,
-        detect: new RegExp(`\\b(?:${labelPattern})\\b[\\s\\S]{0,120}?\\b${valuePattern}\\b`, "i"),
-        replace: new RegExp(`\\b(?:${labelPattern})\\b[\\s\\S]{0,120}?\\b${valuePattern}\\b\\s*(?:[a-zA-Z%/]+)?`, "gi"),
-        replacement: target.replacement,
+        detect: new RegExp(`\\b(?:${labelPattern})\\b${tail}`, "i"),
+        replace: new RegExp(`\\b(${labelPattern})\\b${tail}`, "gi"),
       };
     })
     .filter(Boolean) as Array<{
     key: string;
     detect: RegExp;
     replace: RegExp;
-    replacement: string;
   }>;
 
   for (const guard of guards) {
     const matchedSections = SECTION_ORDER.filter((sectionKey) =>
-      guard.detect.test(normalizeGuard(out[sectionKey] || "")),
+      guard.detect.test(String(out[sectionKey] || "")),
     );
     if (matchedSections.length <= maxSectionsPerStat) continue;
 
     for (const sectionKey of matchedSections.slice(maxSectionsPerStat)) {
-      out[sectionKey] = String(out[sectionKey] || "").replace(guard.replace, guard.replacement);
+      out[sectionKey] = String(out[sectionKey] || "").replace(guard.replace, "$1");
     }
   }
 
@@ -999,6 +996,67 @@ async function streamApiCall(
 // BATCH GENERATION ENGINE
 // ============================================
 
+
+// ============================================
+// PROFIL / QUESTIONNAIRE -> CONTEXTE PROMPT
+// ============================================
+// 2026-12-10 (Aymeric P.): les batchs ne recevaient ni les médicaments (TRT)
+// ni, pour 2 batchs sur 3, les compléments (zinc, créatine) ni les conditions
+// de prélèvement. Le rapport écrivait donc « non documenté » pour des données
+// renseignées dans le questionnaire. Ce bloc est injecté dans les 3 batchs.
+const SUPPLEMENT_LABELS: Record<string, string> = {
+  creatine: "créatine",
+  biotine: "biotine",
+  vitamine_d: "vitamine D",
+  omega_3: "oméga-3",
+  nac: "NAC",
+  magnesium: "magnésium",
+  zinc: "zinc",
+};
+
+const SUPPLEMENT_IMPACTS: Record<string, string> = {
+  creatine: "la créatine augmente la créatinine sérique sans atteinte rénale et fait baisser le DFG/eGFR calculé : en tenir compte avant de parler de rein",
+  biotine: "la biotine fausse certains dosages immunologiques (TSH, T4/T3, testostérone, ferritine…) : à arrêter 48-72 h avant la prise de sang",
+  zinc: "un zinc élevé est attendu sous supplémentation : l'expliquer par le complément, ne pas le présenter comme une anomalie inexpliquée",
+  vitamine_d: "la vitamine D mesurée reflète la supplémentation en cours",
+  magnesium: "le magnésium sérique reflète en partie la supplémentation en cours",
+};
+
+function isTrtLike(medications: string): boolean {
+  return /\b(trt|testost[ée]rone|androtardyl|nebido|enanthate|cypionate|sustanon|androgel|testogel|propionate)\b/i.test(medications);
+}
+
+export function buildProfileContextBlock(profile: Partial<UserProfile> & Record<string, unknown>): string {
+  const lines: string[] = [];
+  const meds = String(profile.medications || "").trim();
+  const supps = Array.isArray(profile.supplementsUsed) ? profile.supplementsUsed.map((s) => String(s || "").trim()).filter(Boolean) : [];
+  if (profile.age) lines.push(`Âge: ${profile.age} ans`);
+  if (profile.poids) lines.push(`Poids: ${profile.poids} kg`);
+  if (profile.taille) lines.push(`Taille: ${profile.taille} cm`);
+  if (profile.objectives) lines.push(`Objectifs déclarés: ${profile.objectives}`);
+  lines.push(`Traitements / médicaments déclarés: ${meds || "aucun déclaré"}`);
+  lines.push(`Compléments déclarés: ${supps.length ? supps.map((s) => SUPPLEMENT_LABELS[s] || s).join(", ") : "aucun déclaré"}`);
+  if (profile.fastingHours != null) lines.push(`Jeûne avant prélèvement: ${profile.fastingHours} h`);
+  if (profile.drawTime) lines.push(`Moment du prélèvement: ${profile.drawTime}`);
+  if (profile.lastTraining) lines.push(`Dernier entraînement avant prélèvement: ${profile.lastTraining}`);
+  if (profile.alcoholLast72h) lines.push(`Alcool dans les 72 h: ${profile.alcoholLast72h}`);
+  if (profile.nutritionPhase) lines.push(`Phase nutritionnelle: ${profile.nutritionPhase}`);
+  if (profile.infectionRecent) lines.push(`Infection récente: ${profile.infectionRecent}`);
+  if (profile.sleepHours != null) lines.push(`Sommeil: ${profile.sleepHours} h/nuit`);
+  if (profile.stressLevel != null) lines.push(`Stress: ${profile.stressLevel}/10`);
+
+  const rules: string[] = [
+    "Ces informations viennent du questionnaire du client : elles sont DOCUMENTÉES. N'écris jamais « non documenté », « non renseigné » ou « inconnu » pour un traitement, un complément ou une condition de prélèvement listé ici, et ne demande pas au client s'il en prend.",
+  ];
+  if (meds && isTrtLike(meds)) {
+    rules.push("Le client est sous TRT (testostérone exogène) : la testostérone mesurée reflète le traitement et le moment de l'injection, LH/FSH sont attendues basses, l'hémoglobine/hématocrite et l'estradiol sont à lire sous cet angle. Ne recommande jamais de « stimuler la production naturelle » de testostérone ni de booster de testostérone.");
+  }
+  for (const s of supps) {
+    if (SUPPLEMENT_IMPACTS[s]) rules.push(SUPPLEMENT_IMPACTS[s].charAt(0).toUpperCase() + SUPPLEMENT_IMPACTS[s].slice(1) + ".");
+  }
+  return `PROFIL ET QUESTIONNAIRE CLIENT (données déclarées):\n${lines.map((l) => `- ${l}`).join("\n")}\nRÈGLES PROFIL:\n${rules.map((r) => `- ${r}`).join("\n")}`;
+}
+
 interface BatchContext {
   profile: UserProfile;
   markersTable: string;
@@ -1011,6 +1069,7 @@ interface BatchContext {
   minDeepDiveMarkers: number;
   summaryText: string;
   supplementsExpertDirectives: string;
+  profileContext: string;
 }
 
 function buildBatch1Prompt(ctx: BatchContext): string {
@@ -1043,6 +1102,7 @@ CONTEXTE:
 Client: ${ctx.profile.prenom || "le client"} (${ctx.profile.gender} ${ctx.profile.age || ""})
 Objectifs: ${ctx.profile.objectives || "Performance et sante"}
 Lifestyle: ${ctx.lifestyleLine}
+${ctx.profileContext}
 
 MARQUEURS:
 ${ctx.markersTable}
@@ -1087,6 +1147,7 @@ function buildBatch2Prompt(ctx: BatchContext): string {
 CONTEXTE:
 Client: ${ctx.profile.prenom || "le client"} (${ctx.profile.gender} ${ctx.profile.age || ""})
 Lifestyle: ${ctx.lifestyleLine}
+${ctx.profileContext}
 
 MARQUEURS:
 ${ctx.markersTable}
@@ -1148,6 +1209,7 @@ function buildBatch3Prompt(ctx: BatchContext): string {
 CONTEXTE:
 Client: ${ctx.profile.prenom || "le client"} (${ctx.profile.gender} ${ctx.profile.age || ""})
 Lifestyle: ${ctx.lifestyleLine}
+${ctx.profileContext}
 Supplements deja utilises: ${ctx.profile.supplementsUsed?.join(", ") || "Non renseigne"}
 
 MARQUEURS:
@@ -2023,6 +2085,7 @@ export async function generateParallelHtmlReport(
     minDeepDiveMarkers,
     summaryText,
     supplementsExpertDirectives: buildSupplementsExpertDirectives(analysisResult.markers),
+    profileContext: buildProfileContextBlock(userProfile as any),
   };
 
   const sourcesContext = [ctx.knowledgeContext, ctx.deepDiveContext].filter(Boolean).join("\n\n");

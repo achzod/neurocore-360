@@ -1052,6 +1052,16 @@ export function registerBloodAnalysisRoutes(app: Express): void {
         analysis: analysisResult,
         aiReport: aiAnalysis,
       });
+      if (pdfBase64) {
+        const { saveBloodSourceFile } = await import("../blood-tests/sourceFiles.js");
+        await saveBloodSourceFile({
+          bloodReportId: (reportRecord as any)?.id,
+          email: recipientEmail,
+          fileName: pdfName || "bilan.pdf",
+          mimeType: "application/pdf",
+          buffer: Buffer.from(String(pdfBase64).includes(",") ? String(pdfBase64).split(",")[1] : String(pdfBase64), "base64"),
+        });
+      }
 
       // Envoyer notification admin immédiatement à la création
       const clientName = (profileWithAge as any)?.prenom || (profileWithAge as any)?.name || recipientEmail.split('@')[0];

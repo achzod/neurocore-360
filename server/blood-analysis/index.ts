@@ -782,6 +782,10 @@ const normalizeUnit = (unit?: string): string | undefined => {
     "pg/ml": "pg/mL",
     "ng/dl": "ng/dL",
     "ug/dl": "µg/dL",
+    "g/dl": "g/dL",
+    "ug/l": "µg/L",
+    "l/l": "L/L",
+    "meq/l": "mmol/L",
     "mui/l": "mIU/L",
     "mui/ml": "µIU/mL",
     "uui/ml": "µIU/mL",
@@ -939,6 +943,65 @@ export const normalizeMarkerValue = (markerId: string, value: number, unit?: str
     if (sourceUnit === "mg/L") return roundValue(value / 10, 2);
     if (sourceUnit === "mg/dL") return roundValue(value, 2);
     return Number.NaN;
+  }
+
+  // 2026-12-10 (audit Aymeric P.): unités françaises courantes encore non
+  // converties. Chaque branche ne convertit que sur une unité source
+  // explicite différente de l'unité cible, donc un second passage avec
+  // l'unité cible (analyzeBloodwork) ne reconvertit jamais.
+  if (markerId === "non_hdl") {
+    if (sourceUnit === "mmol/L") return Math.round(value * lipidMmolToMg);
+    if (sourceUnit === "g/L") return Math.round(value * 100);
+    if (sourceUnit === "mg/L") return Math.round(value / 10);
+  }
+  if (markerId === "calcium") {
+    // 1 mmol/L = 4.008 mg/dL ; labos FR: 2,35 mmol/L ou 94 mg/L
+    if (sourceUnit === "mmol/L") return roundValue(value * 4.008, 1);
+    if (sourceUnit === "mg/L") return roundValue(value / 10, 1);
+    if (!sourceUnit && value > 1.5 && value < 3.5) return roundValue(value * 4.008, 1);
+    if (!sourceUnit && value > 60 && value < 130) return roundValue(value / 10, 1);
+  }
+  if (markerId === "phosphore") {
+    // 1 mmol/L = 3.097 mg/dL ; labos FR: 1,05 mmol/L ou 33 mg/L
+    if (sourceUnit === "mmol/L") return roundValue(value * 3.097, 1);
+    if (sourceUnit === "mg/L") return roundValue(value / 10, 1);
+  }
+  if (markerId === "fer_serique") {
+    if (sourceUnit === "mg/L") return roundValue(value * 100, 1);
+  }
+  if (markerId === "zinc") {
+    if (sourceUnit === "mg/L") return roundValue(value * 100, 1);
+  }
+  if (markerId === "transferrine") {
+    if (sourceUnit === "mg/dL") return roundValue(value / 100, 2);
+    if (sourceUnit === "mg/L") return roundValue(value / 1000, 2);
+    if (sourceUnit === "µmol/L") return roundValue(value * 0.0796, 2);
+  }
+  if (markerId === "hemoglobine" || markerId === "ccmh") {
+    // cible g/dL ; certains labos impriment g/L (152 g/L) ou mmol/L (Hb)
+    if (sourceUnit === "g/L") return roundValue(value / 10, 1);
+    if (markerId === "hemoglobine" && sourceUnit === "mmol/L") return roundValue(value * 1.611, 1);
+  }
+  if (markerId === "hematocrite") {
+    // cible % ; fraction L/L (0,45) chez certains labos
+    if (value > 0 && value < 1) return roundValue(value * 100, 1);
+  }
+  if (markerId === "proteines_totales" || markerId === "albumine") {
+    // cible g/L ; g/dL (7,2 / 4,4) chez les labos anglo-saxons
+    if (sourceUnit === "g/dL") return roundValue(value * 10, 1);
+    if (markerId === "albumine" && sourceUnit === "µmol/L") return roundValue(value * 0.0665, 1);
+  }
+  if (markerId === "crp_us") {
+    if (sourceUnit === "mg/dL") return roundValue(value * 10, 2);
+  }
+  if (markerId === "dhea" && sourceUnit === "nmol/L") {
+    return roundValue(value / 3.467, 2);
+  }
+  if (markerId === "vitamine_b6" && sourceUnit === "nmol/L") {
+    return roundValue(value / 4.046, 1);
+  }
+  if (markerId === "fructosamine" && sourceUnit === "mmol/L") {
+    return roundValue(value * 1000, 0);
   }
 
   if (markerId === "triglycerides") {
