@@ -42585,6 +42585,1323 @@ Après l'orgasme, ce qui sort de l'ordinaire a presque toujours une explication.
 30. Hollander AB, Pastuszak AW, Hsieh TC, et al. Cabergoline in the treatment of male orgasmic disorder: a retrospective pilot analysis. *Sex Med.* 2016;4(1):e28-e33. [doi:10.1016/j.esxm.2015.09.001](https://doi.org/10.1016/j.esxm.2015.09.001)
 `,
   },
+  {
+    id: "172",
+    slug: "fertilite-masculine-avant-conception",
+    title: "Fertilité masculine : préparer son corps 3 mois avant de concevoir (et pourquoi le père compte autant)",
+    seoTitle: "Fertilité masculine : se préparer 3 mois avant de concevoir",
+    excerpt: "Un spermatozoïde met plus de deux mois à se fabriquer. Ce que l'homme fait dans les 3 mois avant la conception se retrouve dans le spermogramme, et peut-être un peu plus loin. Voici quoi corriger, dans quel ordre, et ce que disent vraiment les études.",
+    metaDescription: "Fertilité masculine avant de concevoir : spermatogenèse, poids, alcool, tabac, chaleur, testostérone, anabolisants, bilan utile et plan sur 3 mois.",
+    category: "hormones",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "18 min",
+    image: "/images/blog/fertilite-masculine-avant-conception/fertilite-masculine-avant-conception-hero.webp",
+    content: `# Fertilité masculine : préparer son corps 3 mois avant de concevoir (et pourquoi le père compte autant)
+
+![Le poing d'un homme adulte contre le petit poing d'un nouveau-né, sur une couverture blanche](/images/blog/fertilite-masculine-avant-conception/fertilite-masculine-avant-conception-hero.webp)
+
+Quand un couple décide d'avoir un enfant, tout le monde se tourne vers la femme : acide folique, arrêt de l'alcool, rendez-vous chez le gynéco. L'homme, lui, continue comme avant : bières du week-end, sauna après la séance, cure « pour la sèche », 5 heures de sommeil. Tant que ça fonctionne au lit, on suppose que tout va bien.
+
+C'est faux sur deux points. D'abord, dans à peu près la moitié des couples infertiles, l'homme est en cause en totalité ou en partie [4]. Ensuite, le spermatozoïde qui fécondera l'ovule n'existe pas encore aujourd'hui : il est en cours de fabrication, et ce que vous faites dans les semaines qui viennent va décider de sa qualité.
+
+Je reprends tout dans l'ordre : la durée de fabrication d'un spermatozoïde, ce qui l'abîme vraiment, la testostérone et les anabolisants, l'âge du père, l'épigénétique paternelle, le bilan utile et un plan sur 3 mois.
+
+> **L'essentiel en 30 secondes**
+>
+> - Un spermatozoïde met **environ 64 à 74 jours** à être fabriqué puis éjaculé : ce que vous changez aujourd'hui se voit dans le sperme **2 à 3 mois plus tard** [1][2].
+> - L'obésité est associée à un risque d'oligospermie ou d'azoospermie **1,28 fois plus élevé**, et **2 fois plus élevé** en obésité morbide [6].
+> - Fumer est associé à **9,7 millions de spermatozoïdes en moins par mL** en moyenne [10]. Au-delà de 40 verres d'alcool par semaine, la concentration baisse de **33 %** [9].
+> - Sous testostérone, **88 % des hommes** suivis dans une clinique d'infertilité étaient **sans aucun spermatozoïde** dans le sperme [16]. Après des anabolisants, la production de sperme met en moyenne **14 mois** à revenir [19].
+> - Chaque année d'âge du père ajoute **environ 2 mutations nouvelles** transmises à l'enfant [20].
+> - Les compléments « fertilité » (antioxydants, zinc + acide folique) n'ont **pas amélioré le sperme ni les naissances** dans les deux plus gros essais contrôlés [29][30].
+
+## Spermatogenèse : pourquoi il faut s'y prendre 3 mois avant
+
+La spermatogenèse, c'est la chaîne de fabrication des spermatozoïdes. Une cellule souche (la spermatogonie) se multiplie, passe par la méiose (le patrimoine génétique est divisé par deux), puis mûrit longuement jusqu'à devenir un spermatozoïde avec une tête compacte et un flagelle, avant un passage de stockage dans l'épididyme.
+
+Combien de temps dure tout ça ? Le chiffre classique, environ 74 jours, vient des travaux d'histologie d'Yves Clermont dans les années 1960-1970 [1]. Une mesure plus directe a été faite en 2006 : 11 hommes ont bu de l'eau marquée avec un isotope pendant 3 semaines, puis les chercheurs ont regardé quand les premiers spermatozoïdes « marqués » apparaissaient dans le sperme. Réponse : après **64 jours en moyenne**, avec des écarts de 42 à 76 jours selon les hommes [2].
+
+Pensez à une usine avec un long tapis roulant : si vous changez la matière première ce matin, ce qui sort en bout de chaîne cette semaine ne change pas. Votre éjaculat d'aujourd'hui, c'est la production lancée il y a deux mois et demi.
+
+![Schéma : la fabrication d'un spermatozoïde prend environ 64 à 74 jours, d'où une préparation sur 3 mois avant la conception](/images/blog/fertilite-masculine-avant-conception/fertilite-masculine-avant-conception-schema-1.webp)
+
+Ce que ça change pour vous :
+
+- **Le bon horizon, c'est 3 mois.** C'est ce qui couvre un cycle complet de fabrication, avec une marge.
+- **L'inverse est vrai aussi.** Une grosse fièvre, une cure de produits, un mois de sauna : l'effet peut tomber dans le spermogramme deux mois plus tard, quand vous ne faites plus le lien.
+- **Après un changement, recontrôler avant 10 à 12 semaines ne sert pas à grand-chose.**
+
+## Ce que dit un spermogramme et les valeurs de référence
+
+Le spermogramme est l'examen de base. Les recommandations américaines (AUA/ASRM) le placent au cœur de l'évaluation, et un premier résultat anormal doit être refait, idéalement au moins un mois plus tard, car les chiffres varient beaucoup d'un prélèvement à l'autre [4].
+
+Les seuils de l'OMS viennent d'hommes dont la compagne était tombée enceinte en 12 mois ou moins : 95 % d'entre eux étaient au-dessus [3].
+
+| Paramètre | Limite basse de référence (OMS 2010) | Ce que ça mesure |
+|---|---|---|
+| Volume | 1,5 mL | Le liquide de l'éjaculat |
+| Concentration | 15 millions/mL | La densité de spermatozoïdes |
+| Nombre total | 39 millions par éjaculat | Concentration × volume, souvent plus parlant |
+| Mobilité progressive | 32 % | Les spermatozoïdes qui avancent vraiment |
+| Mobilité totale | 40 % | Progressifs + ceux qui bougent sur place |
+| Formes normales | 4 % | La morphologie, jugée avec des critères très stricts |
+| Vitalité | 58 % de vivants | Utile quand la mobilité est très basse |
+
+Un chiffre juste sous la limite ne veut pas dire stérile, et un chiffre au-dessus ne garantit rien : ce sont des repères statistiques [3]. Et un « 0 » (azoospermie) n'a pas toujours la même cause : un canal bouché et une production arrêtée par des hormones ne se gèrent pas pareil [4].
+
+## Les facteurs de mode de vie qui pèsent sur la fertilité masculine
+
+### Le poids et la graisse abdominale
+
+Dans une méta-analyse de 21 études et 13 077 hommes, le risque d'avoir peu ou pas de spermatozoïdes (oligospermie ou azoospermie) était multiplié par 1,11 en surpoids, 1,28 en obésité et 2,04 en obésité morbide, par rapport au poids normal [6].
+
+Pourquoi ? Le tissu gras contient de l'aromatase, qui transforme la testostérone en œstradiol. Plus d'œstrogènes, c'est un frein sur l'hypophyse, donc moins de LH et de FSH, donc moins de testostérone et de spermatozoïdes.
+
+La bonne nouvelle : dans une petite étude danoise, 43 hommes avec un IMC au-dessus de 33 ont perdu 15 % de leur poids en 14 semaines (médiane). Le nombre total de spermatozoïdes, le volume, la testostérone et la SHBG ont augmenté [7]. Petite étude sans groupe contrôle, mais cohérente avec tout le reste.
+
+Ce que ça change pour vous : en surpoids, une sèche propre dans les 3 mois qui précèdent est probablement votre levier le plus puissant. Déficit modéré, protéines suffisantes, musculation maintenue, pas une diète de famine qui écrase la testostérone.
+
+### L'alcool
+
+Dans une méta-analyse de 15 études et 16 395 hommes, l'alcool baissait le volume et la morphologie surtout chez les buveurs quotidiens, alors qu'une consommation occasionnelle modérée semblait sans effet [8]. Chez 1 221 jeunes Danois, la baisse apparaissait dès 5 verres par semaine en habitude, et au-delà de 40, la concentration était 33 % plus basse qu'à 1 à 5 verres [9]. C'est l'habitude qui comptait, pas la soirée isolée [9].
+
+Ce que ça change pour vous : pendant les 3 mois de préparation, je vise moins de 5 verres par semaine, idéalement presque rien.
+
+### Le tabac
+
+Sur 20 études et 5 865 hommes, les fumeurs avaient en moyenne 9,7 millions de spermatozoïdes en moins par mL, une mobilité plus basse de 3,5 points et une morphologie plus basse de 1,4 point, avec un effet plus marqué chez les gros fumeurs [10].
+
+Ce que ça change pour vous : si vous fumez, c'est le premier chantier, avec l'aide de votre médecin si besoin.
+
+### La chaleur : sauna, hammam, bains chauds
+
+Les testicules sont hors du corps pour une raison : la spermatogenèse a besoin d'être au frais. Dans une étude italienne, 10 hommes au sperme normal ont fait deux saunas de 15 minutes à 80-90 °C par semaine pendant 3 mois. Résultat : nombre et mobilité des spermatozoïdes en forte baisse, ADN moins bien compacté, hormones inchangées. Tout était revenu à la normale 6 mois après l'arrêt [11].
+
+Ce que ça change pour vous : pendant les 3 mois, je mets sauna, hammam et bains très chauds en pause. Et ne faites pas votre spermogramme de contrôle juste après une période de chaleur intense.
+
+### Le sommeil
+
+Chez 953 jeunes Danois, ceux qui avaient le plus de troubles du sommeil avaient une concentration de spermatozoïdes 29 % plus basse que ceux qui dormaient bien [12]. C'est un lien, pas une preuve de cause, mais le sommeil conditionne aussi la testostérone, l'appétit et la récupération.
+
+Ce que ça change pour vous : horaires réguliers et 7 heures minimum. Si vous ronflez fort et êtes épuisé au réveil, parlez d'apnée du sommeil à votre médecin.
+
+### L'alimentation
+
+Une grande revue des études d'observation retrouve le même profil : poisson, volaille, légumes, fruits, céréales et oméga-3 vont avec un meilleur sperme, charcuterie, sodas et sucreries avec un moins bon [28]. Ce sont des associations, pas des essais. Mais c'est l'alimentation que je mets déjà en place pour la composition corporelle, donc aucun conflit.
+
+## Les médicaments qui peuvent baisser la fertilité masculine
+
+Selon une revue du CECOS de Marseille, les médicaments dont l'effet négatif est le mieux prouvé sont la testostérone, les anabolisants, la sulfasalazine, l'acétate de cyprotérone, les opioïdes, le tramadol, les analogues de la GnRH et les sartans. L'effet est le plus souvent réversible à l'arrêt, et pour quelques traitements lourds, une congélation de sperme doit être proposée avant [13].
+
+Un cas fréquent chez les pratiquants : le **finastéride**, contre la chute de cheveux. Dans une clinique d'infertilité de Toronto, 27 hommes en prenaient depuis près de 5 ans en moyenne. Après l'arrêt, leur nombre de spermatozoïdes a été multiplié par 11,6 en moyenne [14]. Il s'agit d'hommes déjà suivis pour infertilité, donc pas de panique pour tous les autres, mais avec un spermogramme limite, c'est une piste à discuter.
+
+Ce que ça change pour vous : faites la liste complète de ce que vous prenez, ordonnances et hors ordonnance, et montrez-la à votre médecin avant d'essayer. Ne stoppez jamais un traitement de vous-même.
+
+## Testostérone et anabolisants : le vrai sujet pour les pratiquants
+
+### Pourquoi la testostérone exogène coupe la production de sperme
+
+La production de spermatozoïdes dépend de deux choses : la FSH, envoyée par l'hypophyse, et une concentration de testostérone **à l'intérieur du testicule** très supérieure à celle du sang. Cette testostérone intratesticulaire est fabriquée sur place, sous l'effet de la LH.
+
+Quand vous apportez de la testostérone de l'extérieur, le cerveau voit un taux sanguin élevé et coupe la LH et la FSH. Les muscles reçoivent beaucoup d'hormone, mais le testicule n'est plus stimulé : sa testostérone interne s'effondre et la production de sperme s'arrête. Taux sanguin haut, usine à l'arrêt, testicules qui rétrécissent.
+
+L'effet est tellement fiable que la testostérone a été testée comme **contraceptif masculin** dans une trentaine d'essais [15]. Dans la vraie vie, chez les hommes vus dans une clinique d'infertilité canadienne qui prenaient de la testostérone, 88,4 % étaient en azoospermie, autrement dit zéro spermatozoïde dans le sperme [16]. Point frappant : 12 % d'entre eux s'étaient vu prescrire de la testostérone **pour traiter leur infertilité**, ce qui est l'inverse de ce qu'il faut faire [16]. Les recommandations AUA/ASRM le disent clairement : chez un homme qui veut un enfant maintenant ou plus tard, la testostérone seule ne doit pas être prescrite [5].
+
+### Combien de temps pour récupérer après l'arrêt
+
+Dans les essais de contraception hormonale (1 549 hommes en bonne santé), il fallait en médiane 3,4 mois après l'arrêt pour remonter à 20 millions/mL. La probabilité d'y être revenu était de 67 % à 6 mois, 90 % à 12 mois et 100 % à 24 mois, plus lentement après les traitements longs [15]. Chez les hommes sous testostérone suivis pour infertilité, deux tiers seulement avaient retrouvé des spermatozoïdes 6 mois après l'arrêt [16].
+
+Avec les anabolisants, doses et durées n'ont rien à voir avec un traitement médical. Dans une étude australienne, chez les anciens utilisateurs, la LH revenait en 10,7 mois en moyenne et la production de spermatozoïdes en **14,1 mois**, d'autant plus lentement que la consommation avait duré longtemps. Les auteurs parlent de 6 à 18 mois, avec un volume testiculaire qui restait un peu réduit [19].
+
+Une méta-analyse confirme que la LH et la FSH reviennent en 13 à 24 semaines après l'arrêt, mais que la testostérone reste plus basse qu'avant la prise 16 semaines après [17]. Et chez d'anciens utilisateurs danois, 2 ans et demi après l'arrêt en moyenne, 27 % avaient encore une testostérone sous la limite basse du labo [18].
+
+### Ce que ça change pour vous
+
+- **Si vous êtes sous TRT prescrite et que vous voulez un enfant**, n'arrêtez pas brutalement de vous-même et ne bricolez pas de protocole trouvé en ligne. Parlez-en à votre médecin, idéalement un andrologue, avant d'essayer. Il existe des options médicales pour relancer l'axe (hCG, modulateurs des récepteurs aux œstrogènes, inhibiteurs de l'aromatase), que les recommandations citent pour certains hommes [5]. Le choix et le suivi, c'est son travail.
+- **Si vous avez pris ou prenez des anabolisants**, comptez large : 6 à 18 mois de récupération, parfois plus selon la durée [19]. Spermogramme et bilan hormonal avant de vous lancer, et honnêteté totale avec le médecin sur ce que vous avez pris.
+- **Si vous hésitez à commencer une TRT** et voulez des enfants dans les années qui viennent, posez la question avant la première injection.
+
+## L'âge du père : une horloge qui existe aussi chez l'homme
+
+L'homme fabrique des spermatozoïdes toute sa vie, mais chaque division de ses cellules souches peut introduire une erreur de copie. Plus il vieillit, plus elles se sont divisées.
+
+En séquençant 78 trios père-mère-enfant, une équipe islandaise a montré que le nombre de mutations nouvelles de l'enfant augmentait d'**environ 2 par année d'âge du père**, et que l'âge du père expliquait presque toute la variation de ce nombre [20].
+
+Sur plus de 40 millions de naissances américaines, les pères de 45 ans et plus, comparés à ceux de 25 à 34 ans, avaient un risque de prématurité 14 % plus élevé (après ajustement sur l'âge de la mère), et leur compagne 34 % de risque en plus de diabète gestationnel [21].
+
+Ce que ça change pour vous : ces risques restent faibles en valeur absolue, mais c'est un argument pour ne pas repousser indéfiniment, et pour soigner tout ce qui, lui, est modifiable.
+
+## Épigénétique paternelle : ce qu'on sait chez l'humain et ce qui vient de l'animal
+
+L'épigénétique, ce sont les « annotations » posées sur l'ADN (méthylation, petits ARN) qui changent l'expression des gènes sans changer la séquence. L'idée que le spermatozoïde transporte une trace du mode de vie du père fait beaucoup parler. Il faut séparer ce qui est démontré chez l'animal de ce qu'on observe chez l'humain.
+
+### Chez l'animal : des effets démontrés, en conditions contrôlées
+
+- **Souris.** Des pères nourris avec une alimentation pauvre en protéines ont eu des petits dont le foie exprimait plus de gènes de fabrication des graisses et du cholestérol, avec des modifications modestes (autour de 20 %) de la méthylation de l'ADN [23].
+- **Rats.** Des pères nourris avec un régime riche en graisses, devenus gras et intolérants au glucose, ont eu des filles qui ont développé tôt un défaut de sécrétion d'insuline, avec 642 gènes du pancréas exprimés différemment [24]. C'était la première démonstration chez un mammifère d'une transmission non génétique d'un trouble métabolique du père à l'enfant [24].
+
+Ces expériences sont propres, car on contrôle tout. Mais un rongeur n'est pas un humain, et les régimes testés sont souvent extrêmes.
+
+### Chez l'humain : des signaux, pas encore des preuves de cause
+
+- **Le sperme garde la trace du poids.** Le sperme d'hommes obèses et celui d'hommes minces différaient nettement par leur méthylation et leurs petits ARN. Après une chirurgie bariatrique, la perte de poids remodelait la méthylation du sperme, notamment sur des gènes du contrôle de l'appétit [25]. Le mode de vie modifie donc l'épigénome du spermatozoïde. Ce que ça change chez l'enfant reste inconnu.
+- **Des données sur plusieurs générations.** À Överkalix (Suède), la nourriture disponible pendant l'enfance du grand-père paternel était liée à la mortalité de ses petits-fils. En Angleterre, les pères qui avaient fumé avant 11 ans avaient des fils avec un IMC plus élevé à 9 ans [26]. Ce sont des associations, pas des preuves de cause.
+- **La synthèse.** Une revue publiée dans *The Lancet* conclut que la période autour de la conception, pour les deux parents, influence la santé à long terme de l'enfant, et appelle à préparer la grossesse avant la conception, côté mère comme côté père [22].
+
+Ce que ça change pour vous : pas besoin d'attendre une preuve définitive chez l'humain, puisque ce qui est recommandé est déjà justifié par l'effet direct sur le sperme. L'épigénétique est un argument de plus, pas une raison de culpabiliser.
+
+## Et la mère ? Le rôle de ses hormones, en bref
+
+Tout ne se joue pas côté homme, évidemment. Chez la femme, la thyroïde est l'exemple le plus parlant : l'American Thyroid Association a des recommandations dédiées à la période avant la conception et à la grossesse, notamment pour ajuster le traitement des femmes déjà soignées pour une hypothyroïdie [27]. Le poids, la glycémie et l'alimentation de la mère autour de la conception comptent aussi [22]. Un bilan pour chacun, avec un médecin pour chacun.
+
+## Quel bilan faire avant d'essayer d'avoir un enfant
+
+| Examen | Pour qui | Ce qu'il apporte |
+|---|---|---|
+| **Spermogramme** | Tout homme qui veut un bilan, surtout après produits, chirurgie testiculaire, varicocèle ou si ça ne marche pas après 12 mois | La vraie photo de la production. À refaire si anormal, idéalement à au moins un mois d'écart [3][4] |
+| **FSH** | Si spermogramme anormal, libido basse, troubles de l'érection, petits testicules [4] | Une FSH haute oriente vers un testicule qui produit mal. Une FSH basse vers un frein venu du cerveau (dont les produits) |
+| **LH** | Avec la FSH | Basse avec une testostérone basse : axe freiné. Haute avec une testostérone basse : testicule fatigué |
+| **Testostérone totale** (le matin) | Mêmes indications que la FSH [4] | À doser le matin, car elle baisse au fil de la journée [4] |
+| **Prolactine** | Si testostérone basse ou libido en berne | Une prolactine haute peut freiner tout l'axe |
+| **SHBG, œstradiol** | Surpoids, testostérone limite | Aide à comprendre une testostérone basse liée à la graisse |
+| **TSH, glycémie, bilan lipidique** | Bilan de santé général | La santé métabolique pèse sur le sperme |
+
+Un point pratique : si vous êtes sous testostérone ou sous produits au moment du bilan, la LH et la FSH seront effondrées et la testostérone élevée. Le chiffre n'a de sens que si le médecin sait ce que vous prenez.
+
+> **Faites lire votre bilan sanguin**
+>
+> Avant d'essayer d'avoir un enfant, une FSH, une LH, une testostérone, une prolactine et un œstradiol lus ensemble disent beaucoup sur l'état de votre axe hormonal, surtout si vous avez pris de la testostérone ou des produits. J'analyse l'ensemble de vos marqueurs et je vous dis ce qu'il faut corriger en priorité, et ce qu'il faut montrer à votre médecin.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+## Les compléments « fertilité » : ce que disent les vrais essais
+
+Antioxydants, zinc, sélénium, acide folique, carnitine : deux grands essais contre placebo ont testé ces promesses sérieusement.
+
+- **L'essai MOXI** : 174 hommes avec un sperme altéré ont pris soit un mélange antioxydant (vitamines C et E, sélénium, carnitine, zinc, acide folique, lycopène), soit un placebo. Après 3 mois, aucune amélioration de la concentration, de la mobilité, de la morphologie ou de la fragmentation de l'ADN. Les naissances à 6 mois : 15 % sous antioxydants contre 24 % sous placebo, une différence non significative [29].
+- **L'essai FAZST** : 2 370 couples suivis en centre de fertilité, l'homme prenant zinc + acide folique ou placebo pendant 6 mois. Aucune différence de naissances (34 % contre 35 %), pas d'amélioration du sperme, et même un peu plus de fragmentation de l'ADN dans le groupe complémenté, avec plus de troubles digestifs [30].
+
+Ce que ça change pour vous : corriger une vraie carence, oui. Remplacer le travail sur le poids, l'alcool, le tabac et la chaleur par une boîte de gélules, non.
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+## Plan d'action : préparer sa fertilité masculine sur 3 mois
+
+Voici l'ordre que je suivrais. Le but : que les spermatozoïdes produits pendant ces 3 mois soient fabriqués dans les meilleures conditions possibles.
+
+| Période | Priorités | Objectif concret |
+|---|---|---|
+| **Semaine 0** | Bilan et inventaire | Spermogramme si indiqué, bilan sanguin, liste de tout ce que vous prenez à montrer au médecin |
+| **Semaines 1 à 4** | Arrêts et base | Tabac arrêté, alcool sous 5 verres par semaine, sauna et bains chauds en pause, horaires de sommeil fixés |
+| **Semaines 1 à 12** | Composition corporelle | Si surpoids : sèche modérée, protéines suffisantes, musculation maintenue, sans viser une sèche extrême |
+| **Semaines 4 à 12** | Consolidation | Alimentation riche en poisson, légumes, fruits, céréales, pauvre en charcuterie et sucreries. Sommeil d'au moins 7 heures |
+| **Semaine 12 environ** | Contrôle | Nouveau spermogramme si le premier était anormal, puis essais |
+
+Trois règles pour l'appliquer :
+
+- **Sous TRT, sous anabolisants ou avec un spermogramme très bas**, voyez un andrologue ou un urologue spécialisé avant d'essayer, et prévoyez plus de 3 mois.
+- **En sèche, visez une perte lente**, autour de 0,5 à 0,75 % du poids par semaine, plutôt qu'une diète brutale qui écrase la testostérone.
+- **Sans problème connu, n'attendez pas 3 mois pour essayer** : le plan améliore vos chances au fil des semaines.
+
+## FAQ : fertilité masculine avant de concevoir
+
+### Combien de temps avant de concevoir l'homme doit-il se préparer ?
+
+Environ 3 mois. La fabrication d'un spermatozoïde jusqu'à l'éjaculation prend autour de 64 à 74 jours [1][2]. Les changements faits aujourd'hui ne se voient donc dans le sperme qu'au bout de 2 à 3 mois.
+
+### La testostérone rend-elle stérile ?
+
+Le plus souvent pas définitivement, mais elle coupe la production de spermatozoïdes chez la grande majorité des hommes : 88 % étaient en azoospermie dans une clinique d'infertilité [16]. La récupération prend en général de quelques mois à 2 ans [15]. Sous TRT, parlez-en à votre médecin avant d'essayer.
+
+### Combien de temps pour récupérer sa fertilité après des stéroïdes ?
+
+Dans l'étude la plus détaillée, la production de spermatozoïdes revenait en moyenne en 14 mois après l'arrêt, et plus lentement quand la consommation avait duré longtemps [19]. La fourchette globale allait de 6 à 18 mois. Un spermogramme et un bilan hormonal permettent de savoir où vous en êtes.
+
+### Le sauna est-il mauvais pour les spermatozoïdes ?
+
+Oui. Deux séances par semaine pendant 3 mois ont nettement fait baisser le nombre et la mobilité des spermatozoïdes chez des hommes en bonne santé [11]. L'effet était réversible : tout était revenu à la normale 6 mois après l'arrêt [11].
+
+### L'âge du père a-t-il un impact sur le bébé ?
+
+Oui, modestement. Chaque année d'âge du père ajoute environ 2 mutations nouvelles transmises à l'enfant [20], et les pères de 45 ans et plus ont un risque de prématurité 14 % plus élevé que ceux de 25 à 34 ans [21]. Le risque reste faible en valeur absolue.
+
+### Quels compléments prendre pour améliorer son sperme ?
+
+Les deux plus gros essais contrôlés n'ont trouvé aucun bénéfice des antioxydants ni du zinc avec acide folique, ni sur le sperme ni sur les naissances [29][30]. Corriger une carence démontrée a du sens, le reste a peu d'intérêt.
+
+## Mon verdict
+
+L'homme a une fenêtre de 3 mois où ce qu'il fait compte vraiment : perdre la graisse en trop, arrêter de fumer, réduire l'alcool, couper le sauna, dormir. Rien de spectaculaire, mais c'est ce qui a des preuves. Le vrai point d'alerte, ce sont la testostérone et les produits : un sujet médical qui peut demander plus d'un an. Si c'est votre cas, faites le bilan maintenant et voyez un médecin avant d'essayer.
+
+> **Travailler avec moi**
+>
+> Si vous voulez préparer une conception sérieusement, je vous accompagne sur la sèche, l'entraînement, l'alimentation et le sommeil pendant ces 3 mois, avec votre bilan comme point de départ. Et si un sujet médical se présente, on garde votre médecin dans la boucle.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## À lire aussi
+
+- [Testostérone : ce qui la fait vraiment monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser)
+- [TRT chez l'homme : ce qu'il faut savoir avant de commencer](/blog/trt-homme-ce-qu-il-faut-savoir)
+- [Prolactine élevée chez l'homme : causes et solutions](/blog/prolactine-elevee-homme-comment-baisser)
+- [Volume de sperme et orgasme sec : causes et solutions](/blog/volume-sperme-orgasme-sec)
+
+## Références
+
+1. Clermont Y. Kinetics of spermatogenesis in mammals: seminiferous epithelium cycle and spermatogonial renewal. *Physiol Rev.* 1972;52(1):198-236. [doi:10.1152/physrev.1972.52.1.198](https://doi.org/10.1152/physrev.1972.52.1.198)
+2. Misell LM, Holochwost D, Boban D, et al. A stable isotope-mass spectrometric method for measuring human spermatogenesis kinetics in vivo. *J Urol.* 2006;175(1):242-246. [doi:10.1016/S0022-5347(05)00053-4](https://doi.org/10.1016/S0022-5347(05)00053-4)
+3. Cooper TG, Noonan E, von Eckardstein S, et al. World Health Organization reference values for human semen characteristics. *Hum Reprod Update.* 2010;16(3):231-245. [doi:10.1093/humupd/dmp048](https://doi.org/10.1093/humupd/dmp048)
+4. Schlegel PN, Sigman M, Collura B, et al. Diagnosis and treatment of infertility in men: AUA/ASRM guideline part I. *J Urol.* 2021;205(1):36-43. [doi:10.1097/JU.0000000000001521](https://doi.org/10.1097/JU.0000000000001521)
+5. Schlegel PN, Sigman M, Collura B, et al. Diagnosis and treatment of infertility in men: AUA/ASRM guideline part II. *J Urol.* 2021;205(1):44-51. [doi:10.1097/JU.0000000000001520](https://doi.org/10.1097/JU.0000000000001520)
+6. Sermondade N, Faure C, Fezeu L, et al. BMI in relation to sperm count: an updated systematic review and collaborative meta-analysis. *Hum Reprod Update.* 2013;19(3):221-231. [doi:10.1093/humupd/dms050](https://doi.org/10.1093/humupd/dms050)
+7. Håkonsen LB, Thulstrup AM, Aggerholm AS, et al. Does weight loss improve semen quality and reproductive hormones? Results from a cohort of severely obese men. *Reprod Health.* 2011;8:24. [doi:10.1186/1742-4755-8-24](https://doi.org/10.1186/1742-4755-8-24)
+8. Ricci E, Al Beitawi S, Cipriani S, et al. Semen quality and alcohol intake: a systematic review and meta-analysis. *Reprod Biomed Online.* 2017;34(1):38-47. [doi:10.1016/j.rbmo.2016.09.012](https://doi.org/10.1016/j.rbmo.2016.09.012)
+9. Jensen TK, Gottschau M, Madsen JO, et al. Habitual alcohol consumption associated with reduced semen quality and changes in reproductive hormones; a cross-sectional study among 1221 young Danish men. *BMJ Open.* 2014;4(9):e005462. [doi:10.1136/bmjopen-2014-005462](https://doi.org/10.1136/bmjopen-2014-005462)
+10. Sharma R, Harlev A, Agarwal A, Esteves SC. Cigarette smoking and semen quality: a new meta-analysis examining the effect of the 2010 World Health Organization laboratory methods for the examination of human semen. *Eur Urol.* 2016;70(4):635-645. [doi:10.1016/j.eururo.2016.04.010](https://doi.org/10.1016/j.eururo.2016.04.010)
+11. Garolla A, Torino M, Sartini B, et al. Seminal and molecular evidence that sauna exposure affects human spermatogenesis. *Hum Reprod.* 2013;28(4):877-885. [doi:10.1093/humrep/det020](https://doi.org/10.1093/humrep/det020)
+12. Jensen TK, Andersson AM, Skakkebæk NE, et al. Association of sleep disturbances with reduced semen quality: a cross-sectional study among 953 healthy young Danish men. *Am J Epidemiol.* 2013;177(10):1027-1037. [doi:10.1093/aje/kws420](https://doi.org/10.1093/aje/kws420)
+13. Semet M, Paci M, Saïas-Magnan J, et al. The impact of drugs on male fertility: a review. *Andrology.* 2017;5(4):640-663. [doi:10.1111/andr.12366](https://doi.org/10.1111/andr.12366)
+14. Samplaski MK, Lo K, Grober E, Jarvi K. Finasteride use in the male infertility population: effects on semen and hormone parameters. *Fertil Steril.* 2013;100(6):1542-1546. [doi:10.1016/j.fertnstert.2013.07.2000](https://doi.org/10.1016/j.fertnstert.2013.07.2000)
+15. Liu PY, Swerdloff RS, Christenson PD, et al. Rate, extent, and modifiers of spermatogenic recovery after hormonal male contraception: an integrated analysis. *Lancet.* 2006;367(9520):1412-1420. [doi:10.1016/S0140-6736(06)68614-5](https://doi.org/10.1016/S0140-6736(06)68614-5)
+16. Samplaski MK, Loai Y, Wong K, et al. Testosterone use in the male infertility population: prescribing patterns and effects on semen and hormonal parameters. *Fertil Steril.* 2014;101(1):64-69. [doi:10.1016/j.fertnstert.2013.09.003](https://doi.org/10.1016/j.fertnstert.2013.09.003)
+17. Christou MA, Christou PA, Markozannes G, et al. Effects of anabolic androgenic steroids on the reproductive system of athletes and recreational users: a systematic review and meta-analysis. *Sports Med.* 2017;47(9):1869-1883. [doi:10.1007/s40279-017-0709-z](https://doi.org/10.1007/s40279-017-0709-z)
+18. Rasmussen JJ, Selmer C, Østergren PB, et al. Former abusers of anabolic androgenic steroids exhibit decreased testosterone levels and hypogonadal symptoms years after cessation: a case-control study. *PLoS One.* 2016;11(8):e0161208. [doi:10.1371/journal.pone.0161208](https://doi.org/10.1371/journal.pone.0161208)
+19. Shankara-Narayana N, Yu C, Savkovic S, et al. Rate and extent of recovery from reproductive and cardiac dysfunction due to androgen abuse in men. *J Clin Endocrinol Metab.* 2020;105(6):1827-1839. [doi:10.1210/clinem/dgz324](https://doi.org/10.1210/clinem/dgz324)
+20. Kong A, Frigge ML, Masson G, et al. Rate of de novo mutations and the importance of father's age to disease risk. *Nature.* 2012;488(7412):471-475. [doi:10.1038/nature11396](https://doi.org/10.1038/nature11396)
+21. Khandwala YS, Baker VL, Shaw GM, et al. Association of paternal age with perinatal outcomes between 2007 and 2016 in the United States: population based cohort study. *BMJ.* 2018;363:k4372. [doi:10.1136/bmj.k4372](https://doi.org/10.1136/bmj.k4372)
+22. Fleming TP, Watkins AJ, Velazquez MA, et al. Origins of lifetime health around the time of conception: causes and consequences. *Lancet.* 2018;391(10132):1842-1852. [doi:10.1016/S0140-6736(18)30312-X](https://doi.org/10.1016/S0140-6736(18)30312-X)
+23. Carone BR, Fauquier L, Habib N, et al. Paternally induced transgenerational environmental reprogramming of metabolic gene expression in mammals. *Cell.* 2010;143(7):1084-1096. [doi:10.1016/j.cell.2010.12.008](https://doi.org/10.1016/j.cell.2010.12.008)
+24. Ng SF, Lin RC, Laybutt DR, et al. Chronic high-fat diet in fathers programs β-cell dysfunction in female rat offspring. *Nature.* 2010;467(7318):963-966. [doi:10.1038/nature09491](https://doi.org/10.1038/nature09491)
+25. Donkin I, Versteyhe S, Ingerslev LR, et al. Obesity and bariatric surgery drive epigenetic variation of spermatozoa in humans. *Cell Metab.* 2016;23(2):369-378. [doi:10.1016/j.cmet.2015.11.004](https://doi.org/10.1016/j.cmet.2015.11.004)
+26. Pembrey ME, Bygren LO, Kaati G, et al. Sex-specific, male-line transgenerational responses in humans. *Eur J Hum Genet.* 2006;14(2):159-166. [doi:10.1038/sj.ejhg.5201538](https://doi.org/10.1038/sj.ejhg.5201538)
+27. Alexander EK, Pearce EN, Brent GA, et al. 2017 Guidelines of the American Thyroid Association for the diagnosis and management of thyroid disease during pregnancy and the postpartum. *Thyroid.* 2017;27(3):315-389. [doi:10.1089/thy.2016.0457](https://doi.org/10.1089/thy.2016.0457)
+28. Salas-Huetos A, Bulló M, Salas-Salvadó J. Dietary patterns, foods and nutrients in male fertility parameters and fecundability: a systematic review of observational studies. *Hum Reprod Update.* 2017;23(4):371-389. [doi:10.1093/humupd/dmx006](https://doi.org/10.1093/humupd/dmx006)
+29. Steiner AZ, Hansen KR, Barnhart KT, et al. The effect of antioxidants on male factor infertility: the Males, Antioxidants, and Infertility (MOXI) randomized clinical trial. *Fertil Steril.* 2020;113(3):552-560.e3. [doi:10.1016/j.fertnstert.2019.11.008](https://doi.org/10.1016/j.fertnstert.2019.11.008)
+30. Schisterman EF, Sjaarda LA, Clemons T, et al. Effect of folic acid and zinc supplementation in men on semen quality and live birth among couples undergoing infertility treatment: a randomized clinical trial. *JAMA.* 2020;323(1):35-48. [doi:10.1001/jama.2019.18714](https://doi.org/10.1001/jama.2019.18714)
+`,
+  },
+  {
+    id: "173",
+    slug: "pheromones-attraction-science",
+    title: "Phéromones humaines : ce que la science montre vraiment sur l'odeur et l'attirance",
+    seoTitle: "Phéromones humaines : ce que dit vraiment la science",
+    excerpt: "Les parfums « aux phéromones » promettent de vous rendre irrésistible. La science est beaucoup moins enthousiaste. Voici ce que l'odeur corporelle dit vraiment de vous, ce qui n'a jamais été prouvé, et ce qui change réellement votre odeur.",
+    metaDescription: "Phéromones humaines : organe voméronasal, androstadiénone, HLA, cycle, testostérone. Ce qui tient, ce qui a raté, et ce qui change vraiment votre odeur.",
+    category: "hormones",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "16 min",
+    image: "/images/blog/pheromones-attraction-science/pheromones-attraction-science-hero.webp",
+    content: `# Phéromones humaines : ce que la science montre vraiment sur l'odeur et l'attirance
+
+![Un homme et une femme qui s'enlacent en plein air, visage contre l'épaule, pour illustrer le rôle de l'odeur corporelle et des phéromones humaines dans l'attirance](/images/blog/pheromones-attraction-science/pheromones-attraction-science-hero.webp)
+
+Un jour, un client m'a envoyé une capture d'écran : un flacon à 60 euros, « enrichi en phéromones », avec la promesse d'« activer l'attirance instinctive des femmes ». Sa question était simple : « Ça marche, ou je me fais avoir ? »
+
+Réponse courte : vous vous faites avoir. Réponse longue : c'est plus intéressant que ça. Car l'odeur corporelle compte vraiment dans l'attirance. Elle transporte des informations sur votre santé, vos hormones, ce que vous mangez, et peut-être une partie de votre génétique. Le problème, c'est que les molécules vendues comme « phéromones humaines » n'ont jamais été validées, et que l'organe censé les capter ne fonctionne probablement pas chez l'adulte.
+
+Ici, je fais le tri : organe voméronasal, molécules vedettes, HLA, cycle, testostérone, réplications ratées, parfums, puis ce qui change réellement votre odeur. Avec un peu d'humour, mais des études à chaque étape.
+
+> **L'essentiel en 30 secondes**
+>
+> - Aucune des quatre molécules stéroïdes présentées comme phéromones humaines n'a de preuve solide. Le biologiste d'Oxford Tristram Wyatt parle de « décennies perdues » [1].
+> - L'organe voméronasal adulte ne contient ni neurones sensoriels ni nerf vers le cerveau, d'après l'examen de **1 842 patients** et des analyses de tissus [2].
+> - Dans une étude en double aveugle sur **94 personnes**, l'androstadiénone et l'estratétraénol n'ont changé ni l'attirance ressentie face à des visages, ni le jugement sur leur fidélité [8].
+> - La préférence pour l'odeur d'un partenaire au HLA (génétique immunitaire) différent ne se confirme pas de façon régulière : une méta-analyse de **30 études** ne retrouve pas de tendance claire chez l'humain [12].
+> - L'odeur, elle, bouge vraiment : deux semaines sans viande rouge ont rendu l'odeur de **17 hommes** plus agréable aux yeux des femmes qui la notaient [25], et le rasage suivi d'une douche réduit l'odeur des aisselles de **57 %** sur le moment [24].
+
+## Une phéromone, c'est quoi exactement ?
+
+Une phéromone est un signal chimique émis par un individu, qui déclenche chez un autre individu de la même espèce une réponse précise et prévisible : un comportement (s'accoupler, attaquer, téter) ou un changement physiologique (une hormone qui monte).
+
+L'exemple classique : chez le cochon, l'androsténone de la salive du verrat fait prendre à la truie la posture d'accouplement.
+
+Le point clé, c'est la méthode. Pour prouver qu'une molécule est une phéromone, il faut :
+
+1. observer une réponse claire déclenchée par l'odeur,
+2. isoler et identifier la ou les molécules responsables,
+3. les synthétiser,
+4. montrer que la version synthétique reproduit la réponse, dans des tests contrôlés [1].
+
+Chez l'humain, personne n'a fait ce parcours complet pour les molécules dont on parle dans les magazines. On a sauté directement à l'étape 4, avec des molécules choisies sans bonne raison de départ.
+
+## L'organe voméronasal : le récepteur qui ne répond plus
+
+Chez beaucoup de mammifères (souris, chats, chevaux), les phéromones sont captées par l'organe voméronasal, à la base de la cloison nasale. Le chat qui renifle puis retrousse la lèvre, bouche entrouverte, envoie ces molécules vers cet organe.
+
+Chez l'humain, on trouve parfois une petite fossette à cet endroit. Une équipe française l'a cherchée à l'endoscope chez **1 842 patients** : elle était visible des deux côtés chez environ **13 %** d'entre eux, d'un seul côté chez **26 %**, et apparaissait ou disparaissait d'un examen à l'autre [2]. Mais surtout, l'analyse des tissus n'a montré ni neurones sensoriels, ni faisceau nerveux vers le cerveau. Conclusion des auteurs : chez l'adulte, ce n'est pas un organe sensoriel [2].
+
+La génétique va dans le même sens. Les gènes indispensables au fonctionnement de cet organe chez les autres mammifères (le canal TRP2 et les récepteurs V1R) ont commencé à se dégrader chez les ancêtres des grands singes et de l'humain il y a environ **23 millions d'années**, et l'inactivation de ces gènes se poursuit encore aujourd'hui chez l'humain [3]. Les auteurs relient cette perte à une vision des couleurs plus fine : chez ces primates, les signaux sexuels sont en partie passés par les yeux [3].
+
+Ce que ça change pour vous : si des phéromones humaines existent, elles passent par l'odorat classique, pas par un « sixième sens » caché. Leur effet se mélange donc à tout le reste : déodorant, lessive, dîner de la veille.
+
+## Les trois molécules vedettes : androstadiénone, androsténone, estratétraénol
+
+### D'où elles viennent
+
+Ce sont des stéroïdes, cousins chimiques de la testostérone et des œstrogènes.
+
+- **L'androsténone** dérive de la testostérone. On la trouve dans la sueur des aisselles, surtout chez l'homme.
+- **L'androstadiénone** est sa proche parente, présente elle aussi dans la sueur masculine.
+- **L'estratétraénol** a été repéré dans l'urine de femmes enceintes. Il est vendu comme « phéromone féminine ».
+
+Le problème : aucune étude n'a d'abord montré qu'un extrait de sueur déclenchait une réaction, avant d'isoler ces molécules. Wyatt le résume : sans bonne raison de départ de tester ces molécules, les résultats positifs doivent être lus avec scepticisme, car ils ont de fortes chances d'être des faux positifs [1].
+
+### Tout le monde ne les sent pas pareil
+
+Détail savoureux : l'androsténone, la molécule qu'on retrouve dans pas mal de parfums « aux phéromones », est perçue de façon totalement différente selon les gens. Certains la trouvent écœurante (« sueur, urine »), d'autres sucrée ou florale, et d'autres ne la sentent pas du tout. Une partie de cette différence s'explique par un seul gène, celui du récepteur olfactif OR7D4 [4]. Les personnes porteuses d'une variante moins active la sentent moins et la trouvent moins désagréable [4].
+
+Concrètement : vous pouvez vous asperger d'un produit qui sent l'urine pour une partie des gens que vous croisez. Belle stratégie de séduction.
+
+### Ce que les études positives ont montré
+
+- Respirer de l'androstadiénone pure a maintenu un taux de cortisol salivaire plus élevé chez des femmes que la substance contrôle [5].
+- Lors de soirées de speed dating, des femmes exposées à l'androstadiénone ont trouvé les hommes plus attirants, mais dans **deux études sur trois** seulement [6].
+- Une étude chinoise de 2014 a montré que l'androstadiénone faisait percevoir des silhouettes qui marchent comme plus masculines aux femmes hétérosexuelles, et que l'estratétraénol les faisait percevoir plus féminines aux hommes hétérosexuels [7].
+
+Un effet sur le cortisol ou sur une perception subtile n'est pas un effet sur l'attirance réelle.
+
+### Ce que les réplications ont montré
+
+C'est là que l'histoire se gâte. En 2017, une équipe australienne a testé les deux molécules vedettes en double aveugle, c'est-à-dire sans que les participants ni les chercheurs sachent qui recevait quoi [8].
+
+- **46 participants** devaient dire si des visages volontairement ambigus étaient masculins ou féminins. Ni l'androstadiénone ni l'estratétraénol n'ont changé leurs réponses [8].
+- **94 participants** devaient noter l'attirance et la probabilité d'infidélité de visages du sexe opposé. Aucun effet non plus [8].
+
+Conclusion des auteurs : si des phéromones sexuelles humaines existent, il est peu probable que ce soient ces deux-là [8].
+
+La revue de Wyatt pointe les défauts récurrents de ce champ de recherche : petits échantillons, effets surestimés, biais de publication et manque de réplication [1].
+
+![Schéma du niveau de preuve sur les phéromones humaines : l'information portée par l'odeur corporelle est solide, l'effet de l'hygiène et de l'alimentation est modeste mais réel, la préférence HLA est mitigée, l'androstadiénone et l'estratétraénol ont une preuve très faible, l'organe voméronasal adulte et les parfums aux phéromones ne sont pas démontrés](/images/blog/pheromones-attraction-science/pheromones-attraction-science-schema-1.webp)
+
+## L'arnaque des parfums « aux phéromones »
+
+### Le marketing s'appuie sur une étude… de la fondatrice
+
+La référence la plus souvent citée par les vendeurs est une étude de 1998 : **38 hommes** ont ajouté pendant six semaines à leur après-rasage soit une « phéromone » synthétique, soit un placebo, et ont noté leurs rapports sexuels, leurs rendez-vous et leurs bisous [9]. Davantage d'hommes du groupe « phéromone » ont vu augmenter leurs rapports sexuels et les nuits passées avec une partenaire. Les auteurs écrivaient eux-mêmes que ces données devaient être répliquées [9].
+
+Deux détails changent tout. D'abord, la composition exacte de la « phéromone » n'a jamais été rendue publique. Ensuite, la première autrice, Winnifred Cutler, a fondé l'Athena Institute, qui vend ce produit (Athena Pheromone 10X) depuis 1995. Ce n'est pas une preuve de fraude, mais c'est une étude sur un produit menée par la personne qui le commercialise, avec une recette secrète et 38 participants.
+
+### Ce que vous achetez vraiment
+
+Un parfum « aux phéromones », c'est un parfum plus une molécule que beaucoup de gens ne sentent pas ou trouvent désagréable [4], vendu plus cher avec une promesse qu'aucune étude indépendante n'a confirmée [1][8]. Si vous vous sentez plus confiant en le portant, c'est un effet réel… mais c'est le vôtre, pas celui de la molécule. Un bon parfum que vous aimez ferait le même travail.
+
+## L'odeur corporelle et le HLA : l'expérience du T-shirt
+
+Même si les « phéromones » en flacon ne marchent pas, votre odeur naturelle est loin d'être neutre.
+
+### Le HLA, c'est quoi ?
+
+Le HLA (ou CMH, complexe majeur d'histocompatibilité) est un ensemble de gènes qui aident votre système immunitaire à reconnaître les intrus. C'est la partie la plus variable du génome humain.
+
+La théorie : un enfant qui hérite de deux jeux de HLA très différents aurait une immunité plus polyvalente. Choisir à l'odeur un partenaire au HLA différent serait donc un avantage. Chez la souris, ça marche.
+
+### L'étude qui a tout lancé
+
+En 1995, à l'université de Berne, des étudiants ont porté un T-shirt pendant deux nuits de suite. Le lendemain, des étudiantes ont noté l'odeur de six T-shirts. Elles ont trouvé plus agréables les odeurs d'hommes au HLA différent du leur. Chez les femmes sous pilule, la préférence s'inversait [10].
+
+L'effet pilule a ensuite été testé de manière plus rigoureuse : des femmes ont été suivies avant et après le début de la pilule. Leur préférence glissait vers les hommes au HLA plus proche du leur, ce qui n'était pas le cas du groupe témoin [11]. Mais dans cette même étude, la préférence de base pour un HLA différent n'apparaissait pas en phase folliculaire, et elle dépendait du statut de couple [11].
+
+### Ce que disent les études plus larges
+
+- Une méta-analyse de **58 effets** issus de **30 études** chez sept espèces de primates conclut que les humains tendent à préférer des partenaires au HLA plus *diversifié*, mais qu'il n'y a pas de tendance claire pour un HLA *différent* du sien [12].
+- Une revue de 2020 par trois spécialistes du domaine décrit des résultats contradictoires, des échantillons souvent petits et des méthodes très variables d'une étude à l'autre [13].
+- À l'inverse, une étude allemande sur **508 personnes** en couple, avec un typage HLA de haute résolution, a trouvé que la différence de HLA était liée à la satisfaction sexuelle et au désir d'avoir un enfant [14].
+- Côté hommes, une étude suisse a recueilli l'odeur de femmes au pic de fertilité, moment où l'effet devrait être le plus fort. Les hommes savaient très bien dire quelles odeurs ils préféraient, mais leurs préférences n'avaient aucun lien avec le HLA [15].
+
+Mon résumé : votre génétique immunitaire influence probablement un peu votre odeur. Qu'elle pèse vraiment dans le choix d'un partenaire, face au visage, à la voix ou à l'humour, reste à démontrer.
+
+## Cycle menstruel, odeur et préférences
+
+### L'odeur féminine change-t-elle avec le cycle ?
+
+Plusieurs études le suggèrent. Des femmes ont porté un T-shirt trois nuits en fin de phase folliculaire (autour de l'ovulation), puis trois nuits en phase lutéale. Des hommes ont trouvé l'odeur de la période ovulatoire plus agréable et plus « sexy », et la différence persistait encore après une semaine à température ambiante [16].
+
+Côté hormones, deux autres résultats sont intéressants :
+
+- Des hommes qui ont senti le T-shirt d'une femme proche de l'ovulation ont eu ensuite une testostérone plus élevée que ceux qui avaient senti le T-shirt d'une femme loin de l'ovulation ou un T-shirt jamais porté [17].
+- Dans une étude suisse, **57 hommes** ont noté l'odeur de **28 femmes**, toutes prélevées au pic de fertilité. Les hommes étaient très d'accord entre eux, et l'odeur la plus appréciée était celle des femmes qui avaient le plus d'œstradiol et le moins de progestérone [18]. La testostérone et le cortisol des femmes ne jouaient pas [18].
+
+L'odeur peut donc refléter l'état hormonal : pas une phéromone au sens strict, mais une vraie information.
+
+### Les préférences des femmes changent-elles avec le cycle ?
+
+- Une méta-analyse de 2014 portant sur **134 effets** issus de 50 études conclut à des changements réels : au moment fertile, les femmes seraient plus attirées par les indices supposés de « qualité génétique » (masculinité, symétrie, odeur), mais seulement pour une relation de court terme [19].
+- La même année, une autre méta-analyse sur **58 rapports** conclut presque l'inverse : les rares effets significatifs ressemblent à des artefacts. Ils diminuent avec le temps, n'apparaissent qu'avec des définitions larges de la phase fertile, et seulement dans les études publiées [20].
+
+Deux méta-analyses, deux conclusions. « Les femmes préfèrent les hommes plus virils à l'ovulation » est donc loin d'être réglé.
+
+Pour aller plus loin sur les phases du cycle, j'ai une page dédiée : [Les 4 phases du cycle menstruel](/blog/cycle-menstruel-4-phases).
+
+## Testostérone et odeur : l'homme qui « sent le mâle » ?
+
+Est-ce qu'une testostérone élevée vous rend plus attirant à l'odeur ?
+
+Sur le principe, c'est plausible. La testostérone agit sur les glandes apocrines (celles des aisselles qui produisent l'odeur), sur le sébum et sur la pilosité. Et l'androsténone dérive directement de la testostérone [4].
+
+Les données, elles, sont maigres et contradictoires :
+
+- Dans une étude finlandaise, des femmes ont senti les T-shirts de **19 hommes**. L'attirance de l'odeur n'était liée ni à la testostérone ni à l'œstradiol, mais au cortisol (plus il était haut, plus l'odeur plaisait) [21].
+- Une étude américaine plus large a trouvé que les femmes préféraient l'odeur des hommes à testostérone plus élevée quand leur risque de conception était élevé, sans lien robuste avec le cortisol [22].
+
+Ce que ça change pour vous : aucune raison de « booster » votre testostérone pour mieux sentir. Si elle est basse, il y a de meilleures raisons de s'en occuper : énergie, libido, composition corporelle, humeur. J'explique ce qui la fait vraiment bouger dans [Testostérone : ce qui la fait monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser). Et pour le rôle des œstrogènes chez l'homme : [Œstrogènes et aromatase chez l'homme](/blog/oestrogenes-aromatase-homme).
+
+## Ce qui influence vraiment votre odeur
+
+Votre odeur corporelle ne vient pas directement de la sueur, qui est presque inodore à la sortie. Elle naît quand les bactéries de votre peau décomposent ce que sécrètent les glandes apocrines des aisselles [23]. Donc tout ce qui change ces sécrétions, ces bactéries ou la quantité de poils qui retiennent l'odeur change votre odeur.
+
+### La génétique (vous n'y pouvez rien)
+
+Un seul changement dans le gène ABCC11, très fréquent en Asie de l'Est, fait presque disparaître les composés typiques de l'odeur des aisselles [23]. C'est le même gène qui détermine si votre cérumen est sec ou humide [23]. Si vous êtes porteur de deux copies de cette variante, vous avez gagné à la loterie du déodorant.
+
+### L'hygiène et les poils
+
+C'est le levier le plus puissant et le plus sous-estimé. Dans un essai mené par Procter & Gamble (donc un fabricant de rasoirs, à garder en tête) sur **30 hommes**, le savon seul réduisait l'odeur des aisselles, mais le rasage suivi d'une douche la réduisait de **57,3 %** juste après, et l'épilation à la cire de **75,3 %** [24]. Couper les poils aux ciseaux ne faisait pas mieux que le savon seul [24].
+
+Les poils retiennent les sécrétions et offrent une grande surface aux bactéries. Raser ou tailler très court, c'est mécanique.
+
+### L'alimentation
+
+- **La viande rouge** : **17 hommes** ont suivi deux semaines un régime « viande » puis deux semaines « sans viande » (ou l'inverse). **30 femmes** ont noté leur odeur : elle était jugée plus agréable, plus attirante et moins intense pendant la période sans viande [25].
+- **Les fruits et légumes** : chez des hommes australiens, une peau plus jaune (signe d'apports élevés en caroténoïdes, donc en fruits et légumes) était associée à une sueur plus agréable, plus florale et fruitée. Dans les questionnaires alimentaires, les glucides étaient liés à une odeur moins plaisante, alors que la viande, les œufs et le tofu étaient liés à une odeur plus agréable [26]. Oui, ça contredit en partie l'étude sur la viande rouge. Les quantités et les populations diffèrent.
+- **L'ail**, surprise : sur **42 hommes** et **82 femmes** évaluatrices, l'ail n'a rien changé à la première dose, mais à dose plus élevée (cru ou en gélules), l'odeur des aisselles a été jugée plus attirante et moins intense [27]. Attention, on parle des aisselles, pas de l'haleine.
+
+Mon conseil : pas d'aliment magique. Beaucoup de fruits et légumes, des protéines variées, la viande rouge avec modération.
+
+### La santé et l'inflammation
+
+Quand des volontaires ont reçu une injection d'endotoxine, qui active le système immunitaire comme une infection, leur odeur est devenue plus repoussante en quelques heures seulement, et ce changement suivait leur niveau d'activation immunitaire [28]. L'organisme envoie un signal « je suis malade, garde tes distances ».
+
+### L'âge
+
+Une molécule appelée 2-nonénal, à l'odeur grasse et herbeuse, n'a été retrouvée que chez des personnes de **40 ans et plus**, dans un groupe âgé de 26 à 75 ans [29]. Elle vient de l'oxydation de certains acides gras de la peau [29]. Une douche régulière et un savon adapté aident à la gérer.
+
+### Le tabac, l'alcool et le sommeil
+
+Honnêtement, peu d'études contrôlées mesurent directement leur effet sur l'odeur corporelle. Je m'en tiens donc à l'essentiel.
+
+- **Le tabac** : l'odeur de fumée imprègne les cheveux, la peau, les vêtements et l'haleine.
+- **L'alcool** : l'essentiel de l'alcool est éliminé par le foie, mais une petite partie sort par l'haleine et la sueur. J'ai détaillé ses autres effets dans [Alcool et musculation : l'impact réel](/blog/alcool-musculation-effets).
+- **Le sommeil** : je ne connais pas d'étude solide qui montre qu'une mauvaise nuit change directement l'odeur des aisselles. Par contre, le manque de sommeil augmente le stress et pousse vers une alimentation plus grasse et plus sucrée : des effets indirects, mais réels.
+
+### Les vêtements
+
+Les fibres synthétiques retiennent plus l'odeur que le coton. Sur des T-shirts récupérés chez **26 personnes** après une séance de spinning, ceux en polyester sentaient nettement moins bon et plus fort que ceux en coton, avec des bactéries différentes qui s'y développaient [30]. Un t-shirt technique porté pour l'entraînement puis gardé toute la journée, c'est la meilleure façon de sentir la salle de sport au bureau. Changez-vous après la séance.
+
+## Plan d'action : sentir bon sans gadget
+
+Voici ce que je recommande à mes clients, dans l'ordre d'impact.
+
+| Levier | Ce qu'il faut faire | Impact attendu |
+|---|---|---|
+| Hygiène | Douche quotidienne, savon sur les aisselles et l'aine, séchage complet | Fort, immédiat |
+| Poils | Raser ou tailler très court les aisselles | Fort juste après, aide encore les jours suivants [24] |
+| Vêtements | Coton plutôt que polyester au quotidien, se changer après l'entraînement, laver les vêtements de sport rapidement | Fort [30] |
+| Déodorant / antitranspirant | Le soir sur peau sèche pour un antitranspirant, le matin pour un déodorant | Moyen à fort |
+| Alimentation | Plus de fruits et légumes, viande rouge modérée [25][26] | Modéré, sur 2 semaines |
+| Tabac | Arrêter, ou au minimum ne pas fumer avant un rendez-vous | Fort |
+| Alcool | Rester modéré, surtout la veille d'un rendez-vous | Modéré |
+| Sommeil | 7 à 9 h, horaires réguliers | Indirect |
+| Parfum | Un parfum que vous aimez, en quantité raisonnable (2 à 3 pulvérisations) | Selon les goûts |
+| Parfum « aux phéromones » | Passer votre chemin | Aucun prouvé [1][8] |
+
+Une règle en plus : **si votre odeur change brutalement** (odeur fruitée ou d'acétone, odeur d'ammoniaque, transpiration très abondante la nuit), parlez-en à un médecin. Ça peut être le signe d'un diabète mal équilibré, d'un problème rénal, d'une infection ou d'un trouble hormonal. C'est rare, mais c'est un vrai signal.
+
+Et si votre vrai objectif est d'être plus attirant, les leviers qui pèsent le plus sont ailleurs : composition corporelle, énergie, sommeil, confiance. Une testostérone ou une thyroïde déréglées jouent sur tout ça.
+
+> **Faites lire votre bilan sanguin**
+>
+> Fatigue, libido en baisse, transpiration qui a changé, peau plus grasse : ce sont souvent des signaux hormonaux avant d'être un problème d'odeur. J'analyse vos marqueurs (testostérone, SHBG, œstradiol, prolactine, thyroïde, glycémie) et je vous dis quoi corriger en priorité.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+Pas de prise de sang récente ? Commencez par le scan gratuit.
+
+> **Faites le point gratuitement**
+>
+> En quelques minutes, le Discovery Scan passe en revue votre sommeil, votre énergie, votre stress et vos signaux hormonaux, et vous indique par où commencer.
+>
+> [Faire mon Discovery Scan gratuit](/discovery)
+
+Et si vous vous intéressez aux peptides pour la récupération ou la composition corporelle, faites-le dans le bon ordre : bilan, objectif, puis avis médical.
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+## FAQ : phéromones humaines
+
+### Est-ce que les phéromones humaines existent ?
+
+Peut-être, mais aucune molécule n'a encore été identifiée et validée comme phéromone humaine selon les critères scientifiques. Les quatre stéroïdes souvent cités (androsténone, androsténol, androstadiénone, estratétraénol) n'ont pas de preuve solide [1].
+
+### Les parfums aux phéromones fonctionnent-ils vraiment ?
+
+Non, aucune étude indépendante et bien conduite ne le montre. L'étude la plus citée a été menée sur 38 hommes par la fondatrice de l'entreprise qui vend le produit, avec une formule restée secrète [9]. En double aveugle, les molécules vedettes ne changent pas l'attirance ressentie face à des visages [8].
+
+### Qu'est-ce que l'organe voméronasal chez l'humain ?
+
+C'est une petite fossette à l'avant de la cloison nasale, visible chez une partie des gens. Chez l'adulte, elle ne contient ni neurones sensoriels ni nerf vers le cerveau, donc elle ne fonctionne pas comme chez la souris ou le chat [2].
+
+### Est-ce qu'on est attiré par l'odeur de quelqu'un au HLA différent ?
+
+C'est possible, mais pas démontré de façon régulière. L'étude célèbre du T-shirt allait dans ce sens [10], mais une méta-analyse de 30 études ne trouve pas de tendance claire pour un HLA différent chez l'humain [12], et une étude chez les hommes ne trouve aucun lien [15]. Si c'est un effet, il est faible face aux autres facteurs d'attirance.
+
+### Comment sentir meilleur naturellement ?
+
+Douche quotidienne, aisselles rasées ou taillées court, vêtements en coton changés après le sport, moins de viande rouge et plus de fruits et légumes [24][25][26][30]. Le tabac est l'ennemi numéro un. Le reste, c'est un parfum que vous aimez.
+
+### Pourquoi mon odeur a-t-elle changé avec l'âge ?
+
+Après 40 ans environ, la peau produit une molécule appelée 2-nonénal, issue de l'oxydation de certains acides gras, qui a une odeur grasse et herbeuse [29]. C'est normal. Une hygiène régulière aide à la gérer.
+
+## Verdict
+
+Les phéromones humaines du marketing n'existent pas, en tout cas pas sous la forme qu'on vous vend. L'organe censé les capter est éteint, les molécules vedettes ratent leurs réplications, et l'étude phare des parfums vient de la personne qui les vend. Par contre, votre odeur naturelle compte. Elle reflète votre santé, vos hormones, votre alimentation et votre hygiène, et c'est là-dessus que vous avez du pouvoir. Gardez votre argent pour un bon savon, un rasoir et des légumes.
+
+> **Travailler avec moi**
+>
+> Si vous voulez vous sentir mieux dans votre corps, avec plus d'énergie, une meilleure composition corporelle et des hormones qui suivent, je construis avec vous l'entraînement, l'alimentation et le sommeil. Pas de flacon miracle, juste ce qui marche vraiment.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## À lire aussi
+
+- [Libido basse chez l'homme : causes et solutions](/blog/libido-basse-homme-causes-solutions)
+- [Testostérone : ce qui la fait monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser)
+- [Œstrogènes et aromatase chez l'homme](/blog/oestrogenes-aromatase-homme)
+- [Alcool et musculation : l'impact réel sur vos progrès](/blog/alcool-musculation-effets)
+
+## Références
+
+1. Wyatt TD. The search for human pheromones: the lost decades and the necessity of returning to first principles. *Proc Biol Sci.* 2015;282(1804):20142994. [doi:10.1098/rspb.2014.2994](https://doi.org/10.1098/rspb.2014.2994)
+2. Trotier D, Eloit C, Wassef M, et al. The vomeronasal cavity in adult humans. *Chem Senses.* 2000;25(4):369-380. [doi:10.1093/chemse/25.4.369](https://doi.org/10.1093/chemse/25.4.369)
+3. Zhang J, Webb DM. Evolutionary deterioration of the vomeronasal pheromone transduction pathway in catarrhine primates. *Proc Natl Acad Sci U S A.* 2003;100(14):8337-8341. [doi:10.1073/pnas.1331721100](https://doi.org/10.1073/pnas.1331721100)
+4. Keller A, Zhuang H, Chi Q, Vosshall LB, Matsunami H. Genetic variation in a human odorant receptor alters odour perception. *Nature.* 2007;449(7161):468-472. [doi:10.1038/nature06162](https://doi.org/10.1038/nature06162)
+5. Wyart C, Webster WW, Chen JH, et al. Smelling a single component of male sweat alters levels of cortisol in women. *J Neurosci.* 2007;27(6):1261-1265. [doi:10.1523/JNEUROSCI.4430-06.2007](https://doi.org/10.1523/JNEUROSCI.4430-06.2007)
+6. Saxton TK, Lyndon A, Little AC, Roberts SC. Evidence that androstadienone, a putative human chemosignal, modulates women's attributions of men's attractiveness. *Horm Behav.* 2008;54(5):597-601. [doi:10.1016/j.yhbeh.2008.06.001](https://doi.org/10.1016/j.yhbeh.2008.06.001)
+7. Zhou W, Yang X, Chen K, et al. Chemosensory communication of gender through two human steroids in a sexually dimorphic manner. *Curr Biol.* 2014;24(10):1091-1095. [doi:10.1016/j.cub.2014.03.035](https://doi.org/10.1016/j.cub.2014.03.035)
+8. Hare RM, Schlatter S, Rhodes G, Simmons LW. Putative sex-specific human pheromones do not affect gender perception, attractiveness ratings or unfaithfulness judgements of opposite sex faces. *R Soc Open Sci.* 2017;4(3):160831. [doi:10.1098/rsos.160831](https://doi.org/10.1098/rsos.160831)
+9. Cutler WB, Friedmann E, McCoy NL. Pheromonal influences on sociosexual behavior in men. *Arch Sex Behav.* 1998;27(1):1-13. [doi:10.1023/A:1018637907321](https://doi.org/10.1023/A:1018637907321)
+10. Wedekind C, Seebeck T, Bettens F, Paepke AJ. MHC-dependent mate preferences in humans. *Proc Biol Sci.* 1995;260(1359):245-249. [doi:10.1098/rspb.1995.0087](https://doi.org/10.1098/rspb.1995.0087)
+11. Roberts SC, Gosling LM, Carter V, Petrie M. MHC-correlated odour preferences in humans and the use of oral contraceptives. *Proc Biol Sci.* 2008;275(1652):2715-2722. [doi:10.1098/rspb.2008.0825](https://doi.org/10.1098/rspb.2008.0825)
+12. Winternitz J, Abbate JL, Huchard E, Havlíček J, Garamszegi LZ. Patterns of MHC-dependent mate selection in humans and nonhuman primates: a meta-analysis. *Mol Ecol.* 2017;26(2):668-688. [doi:10.1111/mec.13920](https://doi.org/10.1111/mec.13920)
+13. Havlíček J, Winternitz J, Roberts SC. Major histocompatibility complex-associated odour preferences and human mate choice: near and far horizons. *Philos Trans R Soc Lond B Biol Sci.* 2020;375(1800):20190260. [doi:10.1098/rstb.2019.0260](https://doi.org/10.1098/rstb.2019.0260)
+14. Kromer J, Hummel T, Pietrowski D, et al. Influence of HLA on human partnership and sexual satisfaction. *Sci Rep.* 2016;6:32550. [doi:10.1038/srep32550](https://doi.org/10.1038/srep32550)
+15. Probst F, Fischbacher U, Lobmaier JS, Wirthmüller U, Knoch D. Men's preferences for women's body odours are not associated with human leucocyte antigen. *Proc Biol Sci.* 2017;284(1864):20171830. [doi:10.1098/rspb.2017.1830](https://doi.org/10.1098/rspb.2017.1830)
+16. Singh D, Bronstad PM. Female body odour is a potential cue to ovulation. *Proc Biol Sci.* 2001;268(1469):797-801. [doi:10.1098/rspb.2001.1589](https://doi.org/10.1098/rspb.2001.1589)
+17. Miller SL, Maner JK. Scent of a woman: men's testosterone responses to olfactory ovulation cues. *Psychol Sci.* 2010;21(2):276-283. [doi:10.1177/0956797609357733](https://doi.org/10.1177/0956797609357733)
+18. Lobmaier JS, Fischbacher U, Wirthmüller U, Knoch D. The scent of attractiveness: levels of reproductive hormones explain individual differences in women's body odour. *Proc Biol Sci.* 2018;285(1886):20181520. [doi:10.1098/rspb.2018.1520](https://doi.org/10.1098/rspb.2018.1520)
+19. Gildersleeve K, Haselton MG, Fales MR. Do women's mate preferences change across the ovulatory cycle? A meta-analytic review. *Psychol Bull.* 2014;140(5):1205-1259. [doi:10.1037/a0035438](https://doi.org/10.1037/a0035438)
+20. Wood W, Kressel L, Joshi PD, Louie B. Meta-analysis of menstrual cycle effects on women's mate preferences. *Emot Rev.* 2014;6(3):229-249. [doi:10.1177/1754073914523073](https://doi.org/10.1177/1754073914523073)
+21. Rantala MJ, Eriksson CJP, Vainikka A, Kortet R. Male steroid hormones and female preference for male body odor. *Evol Hum Behav.* 2006;27(4):259-269. [doi:10.1016/j.evolhumbehav.2005.11.002](https://doi.org/10.1016/j.evolhumbehav.2005.11.002)
+22. Thornhill R, Chapman JF, Gangestad SW. Women's preferences for men's scents associated with testosterone and cortisol levels: patterns across the ovulatory cycle. *Evol Hum Behav.* 2013;34(3):216-221. [doi:10.1016/j.evolhumbehav.2013.01.003](https://doi.org/10.1016/j.evolhumbehav.2013.01.003)
+23. Martin A, Saathoff M, Kuhn F, et al. A functional ABCC11 allele is essential in the biochemical formation of human axillary odor. *J Invest Dermatol.* 2010;130(2):529-540. [doi:10.1038/jid.2009.254](https://doi.org/10.1038/jid.2009.254)
+24. Lanzalaco A, Vanoosthuyze K, Stark C, et al. A comparative clinical study of different hair removal procedures and their impact on axillary odor reduction in men. *J Cosmet Dermatol.* 2016;15(1):58-65. [doi:10.1111/jocd.12197](https://doi.org/10.1111/jocd.12197)
+25. Havlicek J, Lenochova P. The effect of meat consumption on body odor attractiveness. *Chem Senses.* 2006;31(8):747-752. [doi:10.1093/chemse/bjl017](https://doi.org/10.1093/chemse/bjl017)
+26. Zuniga A, Stevenson RJ, Mahmut MK, Stephen ID. Diet quality and the attractiveness of male body odor. *Evol Hum Behav.* 2017;38(1):136-143. [doi:10.1016/j.evolhumbehav.2016.08.002](https://doi.org/10.1016/j.evolhumbehav.2016.08.002)
+27. Fialová J, Roberts SC, Havlíček J. Consumption of garlic positively affects hedonic perception of axillary body odour. *Appetite.* 2016;97:8-15. [doi:10.1016/j.appet.2015.11.001](https://doi.org/10.1016/j.appet.2015.11.001)
+28. Olsson MJ, Lundström JN, Kimball BA, et al. The scent of disease: human body odor contains an early chemosensory cue of sickness. *Psychol Sci.* 2014;25(3):817-823. [doi:10.1177/0956797613515681](https://doi.org/10.1177/0956797613515681)
+29. Haze S, Gozu Y, Nakamura S, et al. 2-Nonenal newly found in human body odor tends to increase with aging. *J Invest Dermatol.* 2001;116(4):520-524. [doi:10.1046/j.0022-202x.2001.01287.x](https://doi.org/10.1046/j.0022-202x.2001.01287.x)
+30. Callewaert C, De Maeseneire E, Kerckhof FM, Verliefde A, Van de Wiele T, Boon N. Microbial odor profile of polyester and cotton clothes after a fitness session. *Appl Environ Microbiol.* 2014;80(21):6611-6619. [doi:10.1128/AEM.01422-14](https://doi.org/10.1128/AEM.01422-14)
+`,
+  },
+  {
+    id: "174",
+    slug: "trt-homme-ce-qu-il-faut-savoir",
+    title: "TRT chez l'homme : ce qu'il faut savoir avant, pendant et après un traitement à la testostérone",
+    seoTitle: "TRT homme : indications, risques et suivi médical",
+    excerpt: "Le traitement de substitution en testostérone soigne une vraie maladie, l'hypogonadisme. Voici quand il est indiqué, ce qu'il change pour la fertilité, le sang, la prostate et le cœur, et comment il se surveille.",
+    metaDescription: "TRT chez l'homme : quand la testostérone est indiquée, ce qu'il faut corriger avant, fertilité, hématocrite, PSA, cœur (TRAVERSE) et calendrier de suivi.",
+    category: "hormones",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "17 min",
+    image: "/images/blog/trt-homme-ce-qu-il-faut-savoir/trt-homme-ce-qu-il-faut-savoir-hero.webp",
+    content: `# TRT chez l'homme : ce qu'il faut savoir avant, pendant et après un traitement à la testostérone
+
+![Médecin expliquant un traitement à un patient pendant une prise de tension artérielle au cabinet](/images/blog/trt-homme-ce-qu-il-faut-savoir/trt-homme-ce-qu-il-faut-savoir-hero.webp)
+
+Le mot « TRT » circule partout en salle : chez le gars de 28 ans qui se croit « en carence » à 15 nmol/L, chez celui de 50 ans à qui une clinique en ligne propose un traitement après une prise de sang faite à 17 h, et chez ceux qui appellent TRT une cure d'anabolisants.
+
+Le traitement de substitution en testostérone (TRT, pour *testosterone replacement therapy*) soigne une vraie maladie : l'hypogonadisme. Bien posé, il change la vie de ceux qui en ont besoin. Mal posé, il peut coûter votre fertilité, épaissir votre sang et vous attacher à un traitement pour des années.
+
+Voici quand il est indiqué, ce qu'il faut corriger avant, ses effets sur la fertilité, le sang, la prostate et le cœur, son suivi, son arrêt, et ce qui le sépare d'une cure suivie d'une « PCT ». Aucune posologie ici, et ce n'est pas un oubli.
+
+> **L'essentiel en 30 secondes**
+>
+> - **Un TRT se discute seulement avec des symptômes ET au moins deux dosages matinaux à jeun bas.** Seuils retenus : 9,2 nmol/L (Endocrine Society), 10,4 nmol/L (AUA), 12 nmol/L (EAU) [1][2][4].
+> - **La testostérone est contraceptive.** Dans l'étude de l'OMS, 65 % des hommes n'avaient plus aucun spermatozoïde au bout de 6 mois d'injections [16]. Projet bébé = pas de TRT.
+> - **L'hématocrite est l'effet secondaire n° 1.** Au-delà de 54 %, on suspend ou on adapte [1][4]. Avec une polyglobulie sous traitement, les événements cardiovasculaires ou thromboses de la première année passaient de 3,9 % à 5,2 % [21].
+> - **Cœur : l'essai TRAVERSE (5 246 hommes à risque) n'a pas montré plus d'infarctus, d'AVC ou de décès cardiovasculaires** (7,0 % contre 7,3 %), mais un peu plus de fibrillation atriale (3,5 % contre 2,4 %) et d'embolies pulmonaires (0,9 % contre 0,5 %) [23].
+> - **Prostate : pas plus de cancers de haut grade dans TRAVERSE** (0,19 % contre 0,12 %, différence non significative), mais un PSA qui monte davantage, donc à surveiller [22].
+> - **TRT et cure d'anabolisants n'ont rien à voir** : l'un vise un taux normal sous surveillance, l'autre des taux supraphysiologiques. Dans une étude de suivi de 100 utilisateurs, tous ont eu au moins un effet indésirable [29].
+
+## Le TRT, c'est quoi exactement ?
+
+Un TRT apporte de la testostérone de l'extérieur pour ramener un taux trop bas dans la zone normale et faire disparaître les symptômes du manque. Le mot clé est « substitution » : on remplace ce que le corps ne fabrique plus assez, on ne cherche pas à dépasser la normale. L'Endocrine Society vise le milieu de la normale d'un homme jeune en bonne santé [1].
+
+Côté mécanique, l'hypothalamus envoie la GnRH à l'hypophyse, qui libère la LH (elle fait fabriquer la testostérone) et la FSH (elle fait tourner l'usine à spermatozoïdes). Quand la testostérone du sang monte, le cerveau lève le pied. C'est un thermostat.
+
+Ce que ça change pour vous : dès que la testostérone vient de l'extérieur, le thermostat coupe le chauffage et vos testicules sont mis en veille. Fertilité, arrêt, « PCT » : tout découle de là.
+
+## Quand un TRT est-il indiqué ?
+
+### Des symptômes, pas seulement un chiffre
+
+Les trois recommandations de référence disent la même chose : l'hypogonadisme est un syndrome clinique. Il faut des symptômes compatibles et une testostérone basse de façon nette et répétée [1][2][4].
+
+Les symptômes les plus spécifiques sont sexuels : baisse du désir, érections du matin plus rares, troubles de l'érection. Dans l'étude européenne EMAS (3 369 hommes de 40 à 79 ans), la définition retenue exigeait au moins trois symptômes sexuels, une testostérone totale sous 11 nmol/L et une libre sous 220 pmol/L [5]. Fatigue, baisse de moral ou de force existent aussi, mais elles ont mille autres causes.
+
+### Deux dosages, le matin, à jeun
+
+La testostérone varie dans la journée. Chez 66 hommes de Boston, le taux de 16 h était 20 à 25 % plus bas que celui de 8 h chez les 30-40 ans (environ 10 % à 70 ans). Dix-sept hommes avaient au moins une valeur sous 10,4 nmol/L l'après-midi alors que tous leurs dosages du matin étaient normaux [7]. Manger fait aussi baisser le taux : l'EAU cite une sous-estimation possible de plus de 30 % hors jeûne [4].
+
+Les règles pratiques :
+
+- prise de sang entre 7 h et 10 h, à jeun [4] ;
+- deux dosages sur deux jours différents avant de parler de traitement [1][2][4] ;
+- pas de dosage pendant une maladie aiguë ou une semaine de nuits blanches ;
+- arrêt de la biotine (vitamine B8 en complément) au moins 72 heures avant, car elle fausse certains dosages de LH et FSH [1].
+
+### Les seuils des trois sociétés savantes
+
+| Recommandation | Seuil de testostérone totale | Ce qui est exigé en plus |
+|---|---|---|
+| Endocrine Society 2018 | Limite basse harmonisée : 264 ng/dL, soit 9,2 nmol/L [1][6] | Symptômes, 2 dosages matinaux à jeun, LH et FSH |
+| AUA 2018 (confirmée en 2024) | < 300 ng/dL, soit 10,4 nmol/L [2] | Symptômes et/ou signes, 2 dosages matinaux |
+| EAU 2025-2026 | < 12 nmol/L ; libre calculée < 220 pmol/L si SHBG anormale [3][4] | Symptômes, 2 dosages entre 7 h et 10 h à jeun, LH, prolactine |
+
+Le seuil de 9,2 nmol/L est la limite basse d'hommes jeunes et minces [6] ; celui de 12 nmol/L vient des méta-analyses, au-dessus desquelles le traitement ne fait pas mieux qu'un placebo [4].
+
+Entre 9 et 12 nmol/L, la SHBG pèse lourd : haute, elle peut cacher une libre basse ; basse, elle fait paraître basse une totale qui ne l'est pas vraiment. J'ai détaillé ce calcul dans mon article sur [la SHBG chez l'homme](/blog/shbg-homme-interpreter-son-resultat).
+
+## Hypogonadisme primaire ou secondaire : où est la panne ?
+
+Une fois la testostérone basse confirmée, la LH et la FSH disent qui ne fait pas son travail, le testicule ou le cerveau [1][4].
+
+| | Hypogonadisme primaire | Hypogonadisme secondaire |
+|---|---|---|
+| Où est la panne | Testicule | Hypothalamus ou hypophyse |
+| LH et FSH | Élevées (le cerveau crie, le testicule n'entend plus) | Basses ou « normales » alors qu'elles devraient monter |
+| Causes fréquentes | Syndrome de Klinefelter, chimiothérapie, radiothérapie, oreillons, traumatisme, torsion | Obésité, diabète de type 2, opioïdes, corticoïdes, prolactine haute, tumeur hypophysaire, anabolisants |
+| Fertilité | Souvent déjà altérée | Peut se relancer avec des traitements qui stimulent l'axe |
+
+L'EAU ajoute une distinction très utile : hypogonadisme **organique** (une vraie lésion de l'axe, souvent irréversible) contre **fonctionnel** (l'axe est intact mais freiné par le poids, une maladie, un médicament, le manque de sommeil) [4][8]. Le fonctionnel est de loin le plus fréquent chez les hommes de 35 à 60 ans que je suis. Et il se traite d'abord en enlevant le frein. Une IRM de l'hypophyse se discute si la prolactine est élevée, en cas de maux de tête ou de troubles visuels, ou si la testostérone est sous 6 nmol/L avec des LH et FSH qui ne réagissent pas [4].
+
+![Parcours avant toute prescription de TRT : symptômes, deux dosages matinaux, LH FSH prolactine, causes réversibles, puis décision selon le projet de paternité](/images/blog/trt-homme-ce-qu-il-faut-savoir/trt-homme-ce-qu-il-faut-savoir-schema-1.webp)
+
+## Ce qu'il faut corriger avant d'envisager un TRT
+
+L'EAU demande de traiter d'abord les causes organiques, d'améliorer l'hygiène de vie, de perdre du poids, de retirer quand c'est possible les médicaments qui freinent l'axe et de traiter les maladies associées, avant la testostérone [4].
+
+### Le poids et la graisse abdominale
+
+Une méta-analyse de 24 études montre que la perte de poids fait remonter la testostérone totale et libre, avec un effet plus marqué après chirurgie bariatrique qu'après régime seul [9]. Avec le régime et l'activité physique, le gain reste modeste, de l'ordre de 1 à 2 nmol/L selon l'EAU [4]. Assez, pourtant, pour faire repasser au-dessus du seuil un homme qui était à 10 ou 11.
+
+### Le sommeil et l'apnée
+
+Une semaine à 5 heures de sommeil par nuit a suffi à faire baisser la testostérone diurne de 10 à 15 % chez des hommes jeunes en bonne santé [10]. Ronflement avec pauses respiratoires, somnolence le jour, réveil la bouche sèche : cherchez une apnée du sommeil. D'autant qu'une apnée sévère non traitée fait partie des situations où l'Endocrine Society déconseille de démarrer un TRT [1].
+
+### La prolactine
+
+Une prolactine élevée éteint l'axe et la libido. Elle peut venir d'un adénome hypophysaire, de médicaments (certains antipsychotiques ou antiémétiques), d'une hypothyroïdie, ou d'une forme sans gravité appelée macroprolactine [11]. Mettre de la testostérone par-dessus, c'est repeindre un mur fissuré.
+
+### Les médicaments et substances
+
+- **Opioïdes au long cours** : une méta-analyse retrouve une testostérone nettement plus basse chez les hommes qui en consomment [12].
+- **Corticoïdes au long cours**, certains antiépileptiques, les analogues de la GnRH, l'alcool en excès.
+- **Anabolisants, SARMs ou testostérone prise sans suivi** : une cause classique d'hypogonadisme secondaire [4], j'y reviens plus bas.
+
+Ajoutez la ferritine au bilan : l'hémochromatose est une cause d'hypogonadisme secondaire [4].
+
+> **Faites lire votre bilan sanguin**
+>
+> Testostérone totale et libre, SHBG, LH, FSH, prolactine, œstradiol, hématocrite, ferritine, thyroïde : j'analyse vos marqueurs ensemble et je vous dis ce qui relève d'une cause à corriger d'abord et ce qui justifie de voir un endocrinologue ou un andrologue. Vous arrivez en consultation avec les bonnes questions.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+## Ce qu'un TRT améliore vraiment (et ce qu'il n'améliore pas)
+
+Dans les Testosterone Trials (790 hommes de 65 ans et plus), un an de traitement a amélioré la fonction sexuelle de façon modérée, un peu l'humeur, mais pas la vitalité, et à peine la distance de marche [13]. Dans TRAVERSE, deux ans de traitement ont amélioré l'activité sexuelle, le désir et les symptômes d'hypogonadisme, mais pas la fonction érectile [14].
+
+Côté métabolisme, l'essai T4DM est le plus parlant. Chez 1 007 hommes de 50 à 74 ans en surpoids, avec une testostérone de 14 nmol/L ou moins et une intolérance au glucose ou un diabète débutant, tous dans un programme d'hygiène de vie, 12 % étaient diabétiques à deux ans sous testostérone contre 21 % sous placebo [15].
+
+Malgré tout, l'EAU déconseille la testostérone pour maigrir ou pour la vitalité, la cognition et la force de l'homme vieillissant, et chez l'homme au taux normal [4]. L'Endocrine Society déconseille de l'utiliser pour équilibrer un diabète [1].
+
+Ce que ça change pour vous : un TRT bien indiqué règle surtout les symptômes sexuels et une partie de l'énergie et de l'humeur. Il ne remplace ni l'entraînement, ni le déficit calorique, ni le sommeil.
+
+## Les formes de testostérone qui existent
+
+Pour comprendre de quoi parle votre médecin, pas pour choisir seul. La disponibilité varie selon les pays, la posologie se règle sur prescription.
+
+| Forme | Rythme général | Points forts | Points faibles |
+|---|---|---|---|
+| Gel ou solution cutanée | Tous les jours | Taux stables, arrêt rapide possible | Transfert possible aux proches par contact de peau |
+| Injections à action courte (énanthate, cypionate) | Toutes les quelques semaines | Peu coûteuses | Pics et creux, plus de polyglobulie |
+| Injection d'undécanoate à action longue | Tous les quelques mois | Taux stables, peu d'injections | Impossible de « retirer » le produit en cas d'effet indésirable |
+| Undécanoate oral | Plusieurs prises par jour, avec un repas | Pas d'injection | Absorption variable, hausse de tension signalée |
+| Patch | Tous les jours | Taux stables | Irritations cutanées fréquentes |
+| Comprimé buccal, gel nasal | Plusieurs fois par jour | Pas de transfert cutané | Contraignant, disponibilité limitée selon les pays |
+| Implants sous-cutanés | Tous les 4 à 6 mois environ | Très peu de gestes | Pose chirurgicale, rares pays |
+
+Pour l'EAU, le gel et l'undécanoate injectable à action longue ont le meilleur profil de sécurité, et chez l'homme à risque, mieux vaut commencer par un gel, plus facile à arrêter [4]. Avec un gel, le moment de la prise de sang de contrôle compte, et piquer sur la zone d'application fausse le résultat [4].
+
+## Fertilité : le point que personne ne devrait découvrir trop tard
+
+### Pourquoi la testostérone rend (temporairement) infertile
+
+Pour fabriquer des spermatozoïdes, le testicule a besoin d'une testostérone locale bien plus élevée que celle du sang, et de FSH. Sous TRT, la LH et la FSH s'effondrent, la testostérone intratesticulaire aussi, et la production chute alors que le taux sanguin paraît parfait [4].
+
+L'effet est si fiable qu'on l'a testé comme contraception masculine. Dans l'étude de l'OMS, 157 des 271 hommes (65 % à 6 mois) n'avaient plus aucun spermatozoïde, en 120 jours en moyenne [16]. Les doses étaient plus fortes qu'un TRT classique, mais le principe est le même.
+
+![Axe hypothalamus, hypophyse, testicule : fonctionnement naturel comparé à l'axe freiné sous testostérone, avec données de suppression et de récupération des spermatozoïdes](/images/blog/trt-homme-ce-qu-il-faut-savoir/trt-homme-ce-qu-il-faut-savoir-schema-2.webp)
+
+### La récupération est fréquente, pas garantie
+
+Chez 1 549 hommes sains ayant reçu une contraception hormonale, la concentration revenait à 20 millions/mL chez 67 % en 6 mois, 90 % en 12 mois et 100 % en 24 mois [17]. Mais c'étaient des volontaires jeunes et fertiles, traités sur une durée limitée. Chez 66 hommes infertiles après une prise de testostérone, traités ensuite par hCG et modulateur des récepteurs aux œstrogènes, 70 % retrouvaient plus de 5 millions de spermatozoïdes mobiles dans l'année, et la récupération était d'autant plus lente que l'homme était âgé et l'exposition longue [18].
+
+### Les règles des recommandations
+
+- **Projet d'enfant à court terme : pas de testostérone**, dans les trois recommandations [1][2][4].
+- **Avant de traiter un homme qui tient à sa fertilité**, l'AUA demande un bilan reproductif : examen des testicules, FSH, et spermogramme si la FSH est élevée [2].
+- **Hypogonadisme secondaire avec désir d'enfant** : l'EAU considère les gonadotrophines (hCG, éventuellement associée à la FSH) comme le traitement de référence, car elles stimulent directement le testicule [4].
+- **Modulateurs des récepteurs aux œstrogènes** (clomifène, enclomifène) : ils relèvent LH, FSH et testostérone en conservant la production de spermatozoïdes si l'axe est intact. Dans deux essais de phase III, l'enclomifène maintenait la concentration de spermatozoïdes alors que le gel de testostérone la faisait chuter [19]. Ils sont utilisés hors autorisation chez l'homme, inefficaces dans l'hypogonadisme primaire, avec un risque thromboembolique à prendre en compte [4].
+
+Ces options se discutent avec un andrologue ou un endocrinologue, après un spermogramme, sans schéma universel.
+
+## Hématocrite : l'effet secondaire le plus fréquent
+
+La testostérone stimule la fabrication de globules rouges. Le problème commence quand le sang devient trop épais. L'hématocrite monte en général entre le 3e et le 12e mois [4], davantage avec les injections qu'avec le gel, chez l'homme âgé, le fumeur, ou en cas d'apnée du sommeil ou de maladie respiratoire [1][4]. La méta-analyse commandée par l'Endocrine Society trouvait un risque d'hématocrite supérieur à 54 % multiplié par 8 par rapport au placebo [1].
+
+| Situation | Ce que disent les recommandations |
+|---|---|
+| Hématocrite > 48 % avant traitement (> 50 % en altitude) | Ne pas démarrer sans bilan (Endocrine Society) [1] |
+| Hématocrite 48-50 % avant traitement | Contre-indication relative (EAU) [4] |
+| Hématocrite > 54 % sous traitement | Suspendre ou adapter, chercher une apnée ou une hypoxie, saignée si besoin, puis reprise à dose réduite ou changement de forme [1][4] |
+
+Est-ce dangereux ? Sur une grande base de données, 5 842 hommes sous testostérone devenus polyglobuliques (hématocrite supérieur à 52 %) ont été comparés à 5 842 hommes sous testostérone sans polyglobulie : 5,15 % contre 3,87 % d'événements cardiovasculaires majeurs ou de thromboses veineuses la première année (odds ratio 1,35) [21]. À titre de comparaison, une étude rétrospective trouvait une polyglobulie chez 11,2 % des hommes sous testostérone contre 1,7 % sous clomifène [20], qui relance la production naturelle au lieu de l'apporter.
+
+Ce que ça change pour vous : multiplier les dons de sang pour « gérer » son hématocrite sans avis médical, c'est passer à côté de la vraie question : pourquoi le sang s'épaissit (dose trop haute, pics d'injection, apnée, tabac).
+
+## PSA et prostate : surveiller sans paniquer
+
+Dans le volet prostate de TRAVERSE (5 204 hommes analysés, PSA de départ de 3 ng/mL au plus, symptômes urinaires non sévères), les cancers de haut grade étaient rares et comparables : 5 sur 2 596 (0,19 %) sous testostérone contre 3 sur 2 602 (0,12 %) sous placebo, différence non significative. Cancers tous grades, rétentions urinaires et biopsies ne différaient pas non plus. Le PSA, lui, montait davantage sous testostérone [22].
+
+C'est pour cette hausse qu'on surveille. L'Endocrine Society recommande un avis urologique si, dans les 12 premiers mois, le PSA augmente de plus de 1,4 ng/mL (hausse confirmée), dépasse 4 ng/mL, ou si le toucher rectal trouve une anomalie [1]. Avant de démarrer, elle déconseille le TRT en cas de nodule prostatique ou de PSA supérieur à 4 ng/mL (3 ng/mL chez l'homme à risque : origine africaine, père ou frère atteint) sans bilan urologique [1]. Le cancer de la prostate localement avancé ou métastatique et le cancer du sein chez l'homme restent des contre-indications absolues [4].
+
+## Œstradiol : le doser, oui ; le bloquer par réflexe, non
+
+Une partie de la testostérone devient de l'œstradiol grâce à l'aromatase. Sous TRT, l'œstradiol monte donc souvent. Ce n'est pas un problème en soi : chez l'homme, il protège l'os et participe à la libido et à l'érection.
+
+L'AUA demande de doser l'œstradiol avant traitement en cas de gynécomastie ou de symptômes mammaires, et d'adresser à un endocrinologue si la valeur de départ est élevée. Elle note que les symptômes mammaires sont peu fréquents sous traitement et régressent parfois avec une simple surveillance [2].
+
+Ce que je vois trop souvent : un anti-aromatase ajouté d'emblée « pour gérer les œstrogènes », sans symptôme et parfois sans dosage. L'EAU rappelle que l'usage prolongé de ces molécules peut réduire la densité osseuse [4], et un œstradiol trop bas donne lui aussi libido en berne et articulations douloureuses. Plus de détails dans mon article sur [les œstrogènes et l'aromatase chez l'homme](/blog/oestrogenes-aromatase-homme).
+
+## Cœur et vaisseaux : ce que l'étude TRAVERSE a changé
+
+En 2010, un essai chez 209 hommes de 74 ans en moyenne, à mobilité réduite et souvent malades, a été arrêté prématurément : 23 événements cardiovasculaires sous testostérone contre 5 sous placebo, dans une population très particulière [24]. Une méta-analyse sur données individuelles de 35 essais (5 601 participants) n'a ensuite pas retrouvé d'excès de risque cardiovasculaire à court et moyen terme [25]. Mais aucun essai n'avait été conçu pour trancher.
+
+TRAVERSE l'a été. 5 246 hommes de 45 à 80 ans, avec une maladie cardiovasculaire ou un risque élevé, des symptômes et deux testostérones à jeun sous 300 ng/dL, ont reçu un gel de testostérone ou un placebo. Traitement moyen : 21,7 mois ; suivi moyen : 33 mois [23].
+
+| Événement | Testostérone | Placebo |
+|---|---|---|
+| Décès cardiovasculaire, infarctus ou AVC (critère principal) | 7,0 % | 7,3 % |
+| Fibrillation atriale | 3,5 % | 2,4 % |
+| Insuffisance rénale aiguë | 2,3 % | 1,5 % |
+| Embolie pulmonaire | 0,9 % | 0,5 % |
+
+Le critère principal ne montre aucun excès (rapport de risque 0,96) : la testostérone est non inférieure au placebo [23]. Les trois autres lignes sont des signaux à prendre au sérieux sans les surinterpréter, l'essai n'étant pas construit pour eux, et l'EAU demande qu'ils soient confirmés [4]. Le sous-essai fractures a surpris : 3,50 % de fractures cliniques sous testostérone contre 2,46 % sous placebo [26]. La testostérone améliore la densité osseuse, mais ce n'est pas un traitement de l'ostéoporose.
+
+Ce que ça change pour vous : un TRT bien indiqué et surveillé n'augmente pas le risque d'infarctus ou d'AVC sur environ trois ans, même chez l'homme à risque, mais un antécédent de thrombose, une fibrillation atriale ou une insuffisance cardiaque mal contrôlée imposent une discussion spécifique [1][4]. Au-delà de trois ans, aucune étude ne peut exclure un risque [4]. Et TRAVERSE ne dit rien des doses supraphysiologiques.
+
+## Le suivi biologique : le calendrier
+
+Un TRT sans suivi, c'est de l'automédication avec ordonnance. Voici le calendrier qu'on peut tirer des recommandations EAU et Endocrine Society [1][4], que votre médecin adapte à votre forme de traitement et à votre profil.
+
+| Examen | Avant | 3 mois | 6 mois | 12 mois | Ensuite |
+|---|---|---|---|---|---|
+| Symptômes (libido, érections, énergie, humeur) | ✓ | ✓ | ✓ | ✓ | Chaque année |
+| Testostérone totale (au bon moment selon la forme) | ✓ (2 dosages) | ✓ | Si besoin | ✓ | Chaque année |
+| Hématocrite, NFS | ✓ | ✓ | ✓ si risque de polyglobulie | ✓ | Chaque année (tous les 6 mois si risque élevé) |
+| PSA et toucher rectal (selon l'âge, en décision partagée) | ✓ | PSA | PSA si antécédent de cancer | ✓ | Selon le dépistage habituel |
+| Tension artérielle, tour de taille | ✓ | ✓ | | ✓ | Chaque année |
+| Glycémie, HbA1c, bilan lipidique | ✓ | | | ✓ | Chaque année |
+| Œstradiol | Si gynécomastie ou symptômes mammaires | Si symptômes | | | Si symptômes |
+| LH, FSH, prolactine | ✓ (diagnostic) | | | | Inutiles sous TRT (effondrées) |
+| Densitométrie osseuse | Si hypogonadisme sévère ou ostéoporose | | | | À 18-24 mois |
+
+L'objectif de testostérone reste le milieu de la normale [1]. Le premier point se fait vers 3 mois, puisque les effets sur la sexualité apparaissent dès ce délai [4][13]. Si, à taux corrects, rien ne bouge après plusieurs mois, la cause des symptômes est ailleurs, et la question de l'arrêt se pose.
+
+## Arrêter un TRT : ce qui se passe
+
+On arrête pour un projet d'enfant, un hématocrite incontrôlable, un PSA qui monte, une absence de bénéfice, ou un hypogonadisme fonctionnel qui a disparu avec 15 kg en moins et un sommeil réparé. La suite dépend de la cause de départ :
+
+- **hypogonadisme organique** (Klinefelter, castration, lésion de l'hypophyse) : la testostérone retombe au niveau d'avant et les symptômes reviennent ; le traitement est en général durable ;
+- **hypogonadisme fonctionnel** : l'axe peut redémarrer, d'autant mieux que le frein a été levé, mais en semaines ou en mois. Pendant ce temps, la testostérone peut descendre plus bas qu'avant, avec fatigue et libido en berne. Le savoir évite de conclure trop vite qu'on ne peut plus vivre sans ;
+- **fertilité** : la production revient chez la majorité, plus lentement avec l'âge et la durée d'exposition [17][18]. Seul un spermogramme le confirme.
+
+L'arrêt se planifie avec le prescripteur, surtout en cas de projet de paternité : c'est là que l'andrologue peut discuter hCG ou modulateurs des récepteurs aux œstrogènes [4][18].
+
+## TRT encadré contre cure d'anabolisants et « PCT »
+
+| | TRT encadré | Cure d'anabolisants |
+|---|---|---|
+| Indication | Hypogonadisme confirmé, symptômes | Performance, esthétique |
+| Objectif de taux | Milieu de la normale [1] | Supraphysiologique |
+| Produits | Testostérone seule, pharmaceutique | Souvent plusieurs molécules, origine et contenu réels inconnus |
+| Surveillance | Hématocrite, PSA, tension, symptômes, calendrier défini | Rare, souvent après coup |
+| Fertilité | Discutée avant, contre-indiqué si projet | Souvent effondrée, rarement anticipée |
+| Fin | Arrêt planifié avec un médecin | « PCT » improvisée, sans protocole validé |
+
+L'étude néerlandaise HAARLEM a suivi 100 hommes avant, pendant, trois mois après et un an après une cure. Tous ont rapporté plus de force. Tous ont aussi eu au moins un effet négatif : rétention d'eau (56 %) et agitation (36 %) pendant la cure, baisse de libido (58 %) après, acné (28 %), gynécomastie (19 %). Quatre ont eu un événement grave, dont une insuffisance cardiaque et des idées suicidaires [29]. La plupart avaient disparu à un an, ce qui ne dit rien de ceux qui enchaînent les cures.
+
+Chez d'anciens utilisateurs de longue durée, l'axe peut rester éteint longtemps : 19 anciens utilisateurs non traités avaient des testicules plus petits, une testostérone et une libido plus basses que des pratiquants n'en ayant jamais pris, et 5 étaient encore sous 200 ng/dL (environ 7 nmol/L) après 3 à 26 mois d'arrêt [28]. La déclaration de l'Endocrine Society sur les produits dopants recense en plus les atteintes cardiaques, psychiatriques et la dépendance [30].
+
+La PCT (*post-cycle therapy*) désigne l'usage, après une cure, de médicaments détournés pour tenter de relancer l'axe. Je n'en donne aucun protocole, car il n'en existe aucun de validé. Une revue sur l'hypogonadisme induit par les anabolisants n'a même trouvé aucune étude de qualité suffisante pour une méta-analyse, et rappelle que la prise en charge dépend des produits, des doses et de la durée, après un bilan endocrinien complet [27]. Ces molécules ne protègent ni le cœur, ni le foie, ni l'hématocrite.
+
+Un homme qui ne récupère pas après des anabolisants a besoin d'un endocrinologue ou d'un andrologue à qui il dit la vérité sur ce qu'il a pris, pas d'une deuxième « PCT » trouvée sur un forum. Et commencer un « TRT » à 25 ans avec une testostérone normale pour être plus sec, ce n'est pas une substitution : c'est une cure longue à dose basse, avec les mêmes conséquences sur l'axe et la fertilité.
+
+## Plan d'action
+
+**Vous pensez avoir une testostérone basse :**
+
+1. Notez vos symptômes précis (libido, érections du matin, énergie, humeur) et depuis quand.
+2. Faites deux prises de sang entre 7 h et 10 h, à jeun, à quelques jours d'écart, sans biotine depuis 72 heures, hors maladie ou dette de sommeil.
+3. Demandez testostérone totale, SHBG et albumine (pour la libre calculée), LH, FSH, prolactine, NFS, ferritine, TSH, glycémie, HbA1c, lipides, et PSA selon l'âge.
+4. Faites le tri des freins : tour de taille, sommeil et ronflements, alcool, médicaments, produits passés. Corrigez pendant 3 à 6 mois, puis recontrôlez.
+
+**Un TRT est envisagé :**
+
+1. Dites clairement si vous voulez des enfants, maintenant ou plus tard, et demandez un spermogramme avant si la question se pose.
+2. Faites vérifier hématocrite, PSA, toucher rectal, cœur, antécédents de thrombose, apnée.
+3. Calez le calendrier de suivi dès la première ordonnance.
+
+**Vous êtes déjà sous TRT :**
+
+1. Vérifiez que votre hématocrite et votre PSA datent de moins de 12 mois.
+2. Si un projet bébé apparaît, parlez-en avant d'arrêter quoi que ce soit.
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+## FAQ : TRT chez l'homme
+
+### À partir de quel taux de testostérone peut-on avoir un TRT ?
+
+Les seuils vont de 9,2 nmol/L (Endocrine Society) à 12 nmol/L (EAU), et ils ne valent qu'avec des symptômes et deux dosages matinaux à jeun [1][2][4]. Entre 9 et 12 nmol/L, la SHBG et la testostérone libre calculée font souvent la différence.
+
+### Le TRT rend-il stérile ?
+
+Il fait chuter la production de spermatozoïdes chez la plupart des hommes, parfois jusqu'à zéro, d'où la contre-indication en cas de projet d'enfant [4][16]. La récupération après l'arrêt est fréquente mais plus lente avec l'âge et la durée d'exposition [17][18]. Ce n'est pas pour autant une contraception fiable.
+
+### Le TRT est-il dangereux pour le cœur ?
+
+Dans TRAVERSE, chez des hommes à risque cardiovasculaire, il n'y a pas eu plus d'infarctus, d'AVC ou de décès cardiovasculaires qu'avec le placebo [23]. On a vu un peu plus de fibrillation atriale, d'insuffisance rénale aiguë et d'embolies pulmonaires, d'où le suivi de l'hématocrite et des antécédents.
+
+### Faut-il prendre un anti-œstrogène avec un TRT ?
+
+Pas par principe. L'œstradiol monte souvent sous TRT, c'est attendu. L'AUA demande de le doser en cas de gynécomastie ou de symptômes mammaires [2]. Bloquer l'aromatase sans raison expose à un œstradiol trop bas et, à long terme, à une perte osseuse [4].
+
+### Peut-on arrêter un TRT du jour au lendemain ?
+
+Ce n'est pas un sevrage dangereux, mais la testostérone peut rester plusieurs semaines à plusieurs mois plus basse qu'avant le temps que l'axe redémarre, et dans un hypogonadisme organique elle ne remontera pas. L'arrêt se prépare avec le prescripteur, surtout en cas de projet d'enfant.
+
+## Verdict
+
+Le TRT est un bon traitement pour une vraie maladie, et un mauvais pari dès qu'on le sort de son cadre. Le bon ordre : des symptômes, deux dosages bien faits, la cause trouvée, ce qui est réversible corrigé, une décision claire sur la fertilité, puis un traitement surveillé, souvent sur le long terme. S'il manque une étape, ce n'est plus une substitution.
+
+> **Travailler avec moi**
+>
+> Testostérone limite, tour de taille qui grimpe, sommeil haché : avant de parler de traitement, je construis avec vous le plan nutrition, entraînement et récupération qui lève les freins sur votre axe hormonal. Si un TRT est en place ou envisagé, je vous aide à l'associer à un entraînement intelligent, en lien avec le suivi de votre médecin.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## À lire aussi
+
+- [Testostérone basse : comment lire son bilan sanguin (totale, libre, SHBG, LH, FSH)](/blog/testosterone-basse-lire-son-bilan-sanguin)
+- [Testostérone : ce qui la fait monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser)
+- [Œstrogènes et aromatase chez l'homme](/blog/oestrogenes-aromatase-homme)
+- [Fertilité masculine : préparer un projet de conception](/blog/fertilite-masculine-avant-conception)
+
+## Références
+
+1. Bhasin S, Brito JP, Cunningham GR, et al. Testosterone therapy in men with hypogonadism: an Endocrine Society clinical practice guideline. *J Clin Endocrinol Metab.* 2018;103(5):1715-1744. [doi:10.1210/jc.2018-00229](https://doi.org/10.1210/jc.2018-00229)
+2. Mulhall JP, Trost LW, Brannigan RE, et al. Evaluation and management of testosterone deficiency: AUA guideline. *J Urol.* 2018;200(2):423-432. [doi:10.1016/j.juro.2018.03.115](https://doi.org/10.1016/j.juro.2018.03.115)
+3. Salonia A, Capogrosso P, Boeri L, et al. European Association of Urology guidelines on male sexual and reproductive health: 2025 update on male hypogonadism, erectile dysfunction, premature ejaculation, and Peyronie's disease. *Eur Urol.* 2025;88(1):76-102. [doi:10.1016/j.eururo.2025.04.010](https://doi.org/10.1016/j.eururo.2025.04.010)
+4. European Association of Urology. EAU Guidelines on Sexual and Reproductive Health, chapitre 3 : Male Hypogonadism. Édition 2026. Consulté en décembre 2026. [uroweb.org](https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism)
+5. Wu FC, Tajar A, Beynon JM, et al. Identification of late-onset hypogonadism in middle-aged and elderly men. *N Engl J Med.* 2010;363(2):123-135. [doi:10.1056/NEJMoa0911101](https://doi.org/10.1056/NEJMoa0911101)
+6. Travison TG, Vesper HW, Orwoll E, et al. Harmonized reference ranges for circulating testosterone levels in men of four cohort studies in the United States and Europe. *J Clin Endocrinol Metab.* 2017;102(4):1161-1173. [doi:10.1210/jc.2016-2935](https://doi.org/10.1210/jc.2016-2935)
+7. Brambilla DJ, Matsumoto AM, Araujo AB, McKinlay JB. The effect of diurnal variation on clinical measurement of serum testosterone and other sex hormone levels in men. *J Clin Endocrinol Metab.* 2009;94(3):907-913. [doi:10.1210/jc.2008-1902](https://doi.org/10.1210/jc.2008-1902)
+8. Grossmann M, Matsumoto AM. A perspective on middle-aged and older men with functional hypogonadism: focus on holistic management. *J Clin Endocrinol Metab.* 2017;102(3):1067-1075. [doi:10.1210/jc.2016-3580](https://doi.org/10.1210/jc.2016-3580)
+9. Corona G, Rastrelli G, Monami M, et al. Body weight loss reverts obesity-associated hypogonadotropic hypogonadism: a systematic review and meta-analysis. *Eur J Endocrinol.* 2013;168(6):829-843. [doi:10.1530/EJE-12-0955](https://doi.org/10.1530/EJE-12-0955)
+10. Leproult R, Van Cauter E. Effect of 1 week of sleep restriction on testosterone levels in young healthy men. *JAMA.* 2011;305(21):2173-2174. [doi:10.1001/jama.2011.710](https://doi.org/10.1001/jama.2011.710)
+11. Melmed S, Casanueva FF, Hoffman AR, et al. Diagnosis and treatment of hyperprolactinemia: an Endocrine Society clinical practice guideline. *J Clin Endocrinol Metab.* 2011;96(2):273-288. [doi:10.1210/jc.2010-1692](https://doi.org/10.1210/jc.2010-1692)
+12. Bawor M, Bami H, Dennis BB, et al. Testosterone suppression in opioid users: a systematic review and meta-analysis. *Drug Alcohol Depend.* 2015;149:1-9. [doi:10.1016/j.drugalcdep.2015.01.038](https://doi.org/10.1016/j.drugalcdep.2015.01.038)
+13. Snyder PJ, Bhasin S, Cunningham GR, et al. Effects of testosterone treatment in older men. *N Engl J Med.* 2016;374(7):611-624. [doi:10.1056/NEJMoa1506119](https://doi.org/10.1056/NEJMoa1506119)
+14. Pencina KM, Travison TG, Cunningham GR, et al. Effect of testosterone replacement therapy on sexual function and hypogonadal symptoms in men with hypogonadism. *J Clin Endocrinol Metab.* 2024;109(2):569-580. [doi:10.1210/clinem/dgad484](https://doi.org/10.1210/clinem/dgad484)
+15. Wittert G, Bracken K, Robledo KP, et al. Testosterone treatment to prevent or revert type 2 diabetes in men enrolled in a lifestyle programme (T4DM): a randomised, double-blind, placebo-controlled, 2-year, phase 3b trial. *Lancet Diabetes Endocrinol.* 2021;9(1):32-45. [doi:10.1016/S2213-8587(20)30367-3](https://doi.org/10.1016/S2213-8587(20)30367-3)
+16. World Health Organization Task Force on Methods for the Regulation of Male Fertility. Contraceptive efficacy of testosterone-induced azoospermia in normal men. *Lancet.* 1990;336(8721):955-959. [doi:10.1016/0140-6736(90)92416-F](https://doi.org/10.1016/0140-6736(90)92416-F)
+17. Liu PY, Swerdloff RS, Christenson PD, et al. Rate, extent, and modifiers of spermatogenic recovery after hormonal male contraception: an integrated analysis. *Lancet.* 2006;367(9520):1412-1420. [doi:10.1016/S0140-6736(06)68614-5](https://doi.org/10.1016/S0140-6736(06)68614-5)
+18. Kohn TP, Louis MR, Pickett SM, et al. Age and duration of testosterone therapy predict time to return of sperm count after human chorionic gonadotropin therapy. *Fertil Steril.* 2017;107(2):351-357.e1. [doi:10.1016/j.fertnstert.2016.10.004](https://doi.org/10.1016/j.fertnstert.2016.10.004)
+19. Kim ED, McCullough A, Kaminetsky J. Oral enclomiphene citrate raises testosterone and preserves sperm counts in obese hypogonadal men, unlike topical testosterone: restoration instead of replacement. *BJU Int.* 2016;117(4):677-685. [doi:10.1111/bju.13337](https://doi.org/10.1111/bju.13337)
+20. Wheeler KM, Smith RP, Kumar RA, et al. A comparison of secondary polycythemia in hypogonadal men treated with clomiphene citrate versus testosterone replacement: a multi-institutional study. *J Urol.* 2017;197(4):1127-1131. [doi:10.1016/j.juro.2016.10.068](https://doi.org/10.1016/j.juro.2016.10.068)
+21. Ory J, Nackeeran S, Balaji NC, et al. Secondary polycythemia in men receiving testosterone therapy increases risk of major adverse cardiovascular events and venous thromboembolism in the first year of therapy. *J Urol.* 2022;207(6):1295-1301. [doi:10.1097/JU.0000000000002437](https://doi.org/10.1097/JU.0000000000002437)
+22. Bhasin S, Travison TG, Pencina KM, et al. Prostate safety events during testosterone replacement therapy in men with hypogonadism: a randomized clinical trial. *JAMA Netw Open.* 2023;6(12):e2348692. [doi:10.1001/jamanetworkopen.2023.48692](https://doi.org/10.1001/jamanetworkopen.2023.48692)
+23. Lincoff AM, Bhasin S, Flevaris P, et al. Cardiovascular safety of testosterone-replacement therapy. *N Engl J Med.* 2023;389(2):107-117. [doi:10.1056/NEJMoa2215025](https://doi.org/10.1056/NEJMoa2215025)
+24. Basaria S, Coviello AD, Travison TG, et al. Adverse events associated with testosterone administration. *N Engl J Med.* 2010;363(2):109-122. [doi:10.1056/NEJMoa1000485](https://doi.org/10.1056/NEJMoa1000485)
+25. Hudson J, Cruickshank M, Quinton R, et al. Adverse cardiovascular events and mortality in men during testosterone treatment: an individual patient and aggregate data meta-analysis. *Lancet Healthy Longev.* 2022;3(6):e381-e393. [doi:10.1016/S2666-7568(22)00096-4](https://doi.org/10.1016/S2666-7568(22)00096-4)
+26. Snyder PJ, Bauer DC, Ellenberg SS, et al. Testosterone treatment and fractures in men with hypogonadism. *N Engl J Med.* 2024;390(3):203-211. [doi:10.1056/NEJMoa2308836](https://doi.org/10.1056/NEJMoa2308836)
+27. Rahnema CD, Lipshultz LI, Crosnoe LE, Kovac JR, Kim ED. Anabolic steroid-induced hypogonadism: diagnosis and treatment. *Fertil Steril.* 2014;101(5):1271-1279. [doi:10.1016/j.fertnstert.2014.02.002](https://doi.org/10.1016/j.fertnstert.2014.02.002)
+28. Kanayama G, Hudson JI, DeLuca J, et al. Prolonged hypogonadism in males following withdrawal from anabolic-androgenic steroids: an under-recognized problem. *Addiction.* 2015;110(5):823-831. [doi:10.1111/add.12850](https://doi.org/10.1111/add.12850)
+29. Smit DL, Buijs MM, de Hon O, den Heijer M, de Ronde W. Positive and negative side effects of androgen abuse. The HAARLEM study: a one-year prospective cohort study in 100 men. *Scand J Med Sci Sports.* 2021;31(2):427-438. [doi:10.1111/sms.13843](https://doi.org/10.1111/sms.13843)
+30. Pope HG Jr, Wood RI, Rogol A, Nyberg F, Bowers L, Bhasin S. Adverse health consequences of performance-enhancing drugs: an Endocrine Society scientific statement. *Endocr Rev.* 2014;35(3):341-375. [doi:10.1210/er.2013-1058](https://doi.org/10.1210/er.2013-1058)
+`,
+  },
+  {
+    id: "175",
+    slug: "volume-sperme-orgasme-sec",
+    title: "Peu de sperme, orgasme sec, éjaculation rétrograde : ce qui se passe vraiment et quand s'inquiéter",
+    seoTitle: "Volume de sperme faible : causes, orgasme sec, solutions",
+    excerpt: "Moins de sperme qu'avant, voire plus rien du tout au moment de l'orgasme : c'est souvent un médicament, parfois un nerf ou une glande, rarement un drame. Voici les vrais chiffres, les causes à vérifier, les deux examens qui tranchent et ce qui marche.",
+    metaDescription: "Volume de sperme faible, orgasme sec ou éjaculation rétrograde : valeurs OMS, causes (médicaments, prostate, diabète), examens et ce qui aide vraiment.",
+    category: "hormones",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "17 min",
+    image: "/images/blog/volume-sperme-orgasme-sec/volume-sperme-orgasme-sec-hero.webp",
+    content: `# Peu de sperme, orgasme sec, éjaculation rétrograde : ce qui se passe vraiment et quand s'inquiéter
+
+![Un homme en consultation discute avec son médecin dans un cabinet, un tensiomètre posé sur le bureau](/images/blog/volume-sperme-orgasme-sec/volume-sperme-orgasme-sec-hero.webp)
+
+Un jour, vous remarquez qu'il y a nettement moins qu'avant. Ou pire : l'orgasme est là, mais il ne sort presque rien. On n'en parle à personne, et on finit par lire n'importe quoi : boire trois litres d'eau, prendre du zinc, « garder sa semence » deux semaines.
+
+La réalité est plus simple et plus utile. Le volume de l'éjaculat dépend surtout de deux glandes, d'une poignée de nerfs et d'un petit verrou à la sortie de la vessie. Quand il baisse, la cause est souvent identifiable, et deux examens simples suffisent en général à faire le tri.
+
+Ici : les valeurs normales selon l'OMS, d'où vient le liquide, la différence entre éjaculation rétrograde, anéjaculation et orgasme sec, les causes à vérifier, les examens utiles et ce qui aide vraiment.
+
+> **L'essentiel en 30 secondes**
+>
+> - Selon l'OMS (2021), la limite basse d'un volume normal est **1,4 mL** par éjaculation, mesurée au laboratoire après **2 à 7 jours** sans éjaculer [1][2].
+> - Environ **70 %** du liquide vient des vésicules séminales, **20 %** de la prostate et seulement **10 %** des testicules [3].
+> - Sous tamsulosine, **89,6 %** de volontaires sains perdaient plus de 20 % de volume et **35,4 %** n'éjaculaient plus [4]. Sous silodosine, **tous** n'éjaculaient plus, avec un retour à la normale 3 jours après l'arrêt [5].
+> - Chez des diabétiques, **1 sur 3** avait une éjaculation rétrograde, contre aucun témoin [6].
+> - Après une résection de prostate ou un laser, environ **3 hommes sur 4 à 5** ont un trouble de l'éjaculation [7].
+> - Un traitement par pseudoéphédrine, prescrit avant un recueil, a amélioré le sperme chez **70 %** des hommes avec éjaculation rétrograde dans une petite série [8].
+
+## Volume de sperme : ce qui est normal (et ce qui ne l'est pas)
+
+### Les valeurs de référence de l'OMS
+
+Les chiffres viennent de l'OMS. En 2010, elle a analysé le sperme de plus de 4 500 hommes dans 14 pays et retenu ceux dont la compagne était tombée enceinte en moins d'un an. Le 5e percentile du volume (la valeur sous laquelle se trouvent 5 % de ces pères) était de **1,5 mL** [9]. La 6e édition du manuel (2021) l'a ajusté à **1,4 mL** [1].
+
+Deux points changent tout dans la lecture de ce chiffre :
+
+- **Ce n'est pas une frontière entre fertile et infertile.** Un résultat à 1,2 mL ne veut pas dire stérile, et un résultat à 3 mL ne garantit rien. Les recommandations américaines le rappellent : aucun paramètre isolé ne prédit à lui seul la fertilité, sauf cas extrêmes [10].
+- **Il se mesure au laboratoire, pas à l'œil.** Un spermogramme se fait après 2 à 7 jours sans éjaculer, avec un recueil complet dans un pot fourni par le labo [2]. Une impression à la maison ne vaut rien.
+
+| Paramètre (OMS 2021) | Limite basse (5e percentile) |
+|---|---|
+| Volume | 1,4 mL |
+| Nombre total de spermatozoïdes | 39 millions par éjaculat |
+| Concentration | 16 millions par mL |
+| Mobilité progressive | 30 % |
+| Formes normales | 4 % |
+| Vitalité (spermatozoïdes vivants) | 54 % |
+
+*Source : 6e édition du manuel OMS [1][3].*
+
+### Hypospermie, aspermie, rétrograde, anéjaculation : les mots qui comptent
+
+Les définitions qui servent en consultation :
+
+- **Volume faible (hypospermie)** : il sort du sperme, mais moins de 1,4 mL au spermogramme.
+- **Aspermie ou « éjaculation sèche »** : il ne sort rien, ou presque, au moment de l'orgasme. C'est un symptôme, avec deux grandes causes [11] :
+  - **L'éjaculation rétrograde** : le sperme est émis mais part dans la vessie, dont le col ne se ferme pas.
+  - **L'anéjaculation par défaut d'émission** : les glandes ne se vident pas dans l'urètre. Rien à expulser, ni devant ni derrière.
+- **L'orgasme sec** : le terme courant pour l'orgasme sans éjaculat, quelle qu'en soit la cause (y compris l'ablation de la prostate).
+- **L'azoospermie** : à ne pas confondre. L'éjaculat existe, mais sans aucun spermatozoïde [3].
+
+Ce que ça change pour vous : « je n'éjacule plus » recouvre des problèmes différents, avec des traitements différents. Il faut d'abord savoir lequel.
+
+## D'où vient le liquide : la mécanique en 3 temps
+
+En volume, le sperme ne vient presque pas des testicules. Les recommandations américaines donnent environ **10 %** pour les testicules, **20 %** pour la prostate et **70 %** pour les vésicules séminales, deux petites glandes situées derrière la vessie [3].
+
+Autre point clé : ces glandes sont **sensibles aux androgènes**. Le même texte précise qu'un homme avec une testostérone basse peut avoir un volume faible [3]. Le liquide des vésicules est aussi **alcalin**, ce qui permet un test malin : si le sperme est acide (pH < 7,0), c'est que la part des vésicules manque, souvent à cause d'une obstruction [3].
+
+Sur 368 hommes passés à l'échographie, le volume des vésicules et leur vidange au moment de l'éjaculation étaient directement liés au volume du sperme [12].
+
+L'éjaculation elle-même se fait en trois temps. Pensez à une pompe, une vanne et un piston :
+
+1. **L'émission (la pompe)** : commandées par les nerfs sympathiques, les glandes se contractent et déposent le liquide dans l'urètre, au niveau de la prostate.
+2. **La fermeture du col de la vessie (la vanne)** : au même moment, le col se verrouille pour que le liquide ne reparte pas vers la vessie.
+3. **L'expulsion (le piston)** : les muscles du périnée se contractent en rythme et propulsent le sperme vers l'extérieur.
+
+Si les nerfs sympathiques sont abîmés, le col ne se ferme plus et le sperme repart en arrière. Si l'atteinte est plus forte, c'est l'émission elle-même qui disparaît [3].
+
+![Schéma : d'où vient le volume du sperme et les trois étapes de l'éjaculation, avec ce qui perturbe chacune](/images/blog/volume-sperme-orgasme-sec/volume-sperme-orgasme-sec-schema-1.webp)
+
+## Les causes d'un volume de sperme faible
+
+### 1. L'abstinence et le recueil : la fausse alerte la plus fréquente
+
+Le volume varie beaucoup d'une éjaculation à l'autre. Une revue de 28 publications confirme qu'une abstinence plus longue augmente le volume et le nombre de spermatozoïdes [13]. Trois éjaculations en deux jours donnent donc un volume plus faible : un réservoir qui n'a pas eu le temps de se remplir, pas une maladie.
+
+Piège inverse : garder plus longtemps ne veut pas dire meilleure qualité. Sur 9 489 spermogrammes, la mobilité et la forme des spermatozoïdes baissaient chez les hommes normaux après 11 à 14 jours d'abstinence, et chez les hommes avec peu de spermatozoïdes, la meilleure mobilité était obtenue après **1 seul jour** [14]. Les auteurs conseillent de ne pas dépasser 10 jours.
+
+L'autre fausse alerte, c'est le **recueil incomplet** : avant de parler d'un vrai problème, on vérifie qu'une partie du sperme n'a pas été perdue et que l'abstinence n'était pas inférieure à un jour [15].
+
+Ce que ça change pour vous : un volume faible isolé, après une période de rapports fréquents, ne veut rien dire. Un spermogramme anormal se refait avant de conclure, idéalement à au moins un mois d'intervalle [10].
+
+### 2. L'hydratation : le mythe qui a la vie dure
+
+C'est le conseil numéro un sur internet. Je n'ai trouvé aucune étude sérieuse montrant que boire davantage augmente le volume chez un homme qui n'est pas déshydraté. Le liquide séminal est une sécrétion active des glandes, pas un trop-plein d'eau.
+
+### 3. Les médicaments de la prostate : les alpha-bloquants
+
+C'est la cause la plus sous-estimée. Les alpha-bloquants relâchent les muscles de la prostate et du col de la vessie pour mieux uriner. Ces mêmes muscles servent à l'émission.
+
+- **Tamsulosine** : chez 48 hommes en bonne santé, 5 jours de traitement (à une dose plus forte que la dose courante) ont fait baisser le volume de 2,4 mL en moyenne. **89,6 %** ont perdu plus de 20 % de volume, contre 12,5 % sous placebo, et **35,4 %** n'éjaculaient plus du tout. Et ce n'était **pas** une éjaculation rétrograde [4].
+- **Silodosine** : chez 15 urologues volontaires, **tous** n'avaient plus d'éjaculation sous traitement, sans spermatozoïdes dans les urines. Le mécanisme était une perte de l'émission. Le volume était revenu à la normale **3 jours** après l'arrêt [5].
+- **Selon la molécule**, le risque varie énormément : dans une méta-analyse de 23 essais, il est multiplié par 8,58 avec la tamsulosine et par 32,5 avec la silodosine, alors que la doxazosine et la térazosine font comme le placebo [16].
+
+Ce que ça change pour vous : si votre volume a fondu après le début d'un traitement pour la prostate, c'est le suspect numéro un. C'est réversible à l'arrêt dans les essais, mais **n'arrêtez rien seul** : d'autres molécules existent, voyez-le avec votre médecin.
+
+### 4. Finastéride et dutastéride : ça dépend de la dose
+
+Ces médicaments bloquent l'enzyme qui transforme la testostérone en DHT, dont dépendent la prostate et les vésicules.
+
+- **À dose « prostate »** : dans un essai d'un an sur 99 hommes en bonne santé, le volume à 52 semaines baissait de **29,7 %** sous dutastéride (significatif) et de **14,5 %** sous finastéride 5 mg. Les baisses semblaient réversibles après l'arrêt [17]. Dans les essais sur la prostate, le risque de trouble de l'éjaculation est multiplié par environ 2,7, sans différence entre les deux molécules [16], avec aussi plus de baisse de libido et de troubles de l'érection [18].
+- **À dose « cheveux »** (1 mg de finastéride) : chez 181 hommes de 19 à 41 ans traités 48 semaines, le volume baissait de 0,3 mL sous finastéride contre 0,2 mL sous placebo. Différence non significative [19].
+
+Ce que ça change pour vous : sous finastéride pour les cheveux, un volume qui fond doit faire chercher d'autres causes, car l'essai de référence ne montre pas d'effet net.
+
+### 5. Les antidépresseurs (ISRS)
+
+Les antidépresseurs sérotoninergiques retardent l'éjaculation. Selon les molécules, **25,8 % à 80,3 %** des patients développent un trouble sexuel sous traitement [20]. Dans une série de 2 040 hommes consultant pour un trouble sexuel, les utilisateurs d'ISRS avaient un risque **7 fois plus élevé** d'éjaculation retardée, et une prolactine plus haute [21].
+
+Quand l'orgasme n'arrive plus, il n'y a pas d'éjaculation non plus, mais ce n'est pas un défaut d'émission. Un changement de traitement se décide avec le prescripteur.
+
+### 6. Le diabète
+
+Le diabète abîme les petits nerfs, dont ceux du col de la vessie. Dans une étude contrôlée, **9 diabétiques sur 26** avaient une éjaculation rétrograde, contre **0 sur 16** témoins [6]. Les auteurs recommandent de chercher systématiquement des spermatozoïdes dans l'urine chez un diabétique avec un volume faible. Dans une série traitée par pseudoéphédrine, le diabète était la cause la plus fréquente d'éjaculation rétrograde complète (60 %) [8].
+
+### 7. La chirurgie de la prostate et du bas-ventre
+
+- **Résection de prostate (RTUP) et lasers** : une revue de 42 essais (3 857 patients) trouve que la résection classique et les lasers récents (holmium, thulium, GreenLight) entraînent un trouble de l'éjaculation chez **presque 3 hommes sur 4 à 5**. Des techniques moins agressives (incision, thermothérapie, implants type UroLift) la préservent plus souvent, avec un soulagement urinaire moindre [7]. Question à poser **avant** l'intervention.
+- **Prostatectomie totale (cancer)** : la prostate et les vésicules sont retirées. L'orgasme est donc sec par définition. Sur 239 opérés, 37 % n'avaient plus d'orgasme, 37 % un orgasme moins intense, 22 % aucun changement, et 14 % des douleurs à l'orgasme [22].
+- **Curage ganglionnaire rétropéritonéal** (cancer du testicule) : il peut couper les nerfs sympathiques. Après une chirurgie qui préserve les nerfs, la récupération peut prendre **12 à 24 mois**, et au-delà de 24 mois, l'aspermie est probablement définitive [3].
+
+### 8. L'âge et la prostate
+
+Une méta-analyse de 90 études (93 839 hommes) confirme que le volume, la mobilité et la forme des spermatozoïdes baissent avec l'âge [23]. Chez 988 hommes avec un trouble de l'éjaculation, les 60-70 ans avaient **3 fois plus** de risque de rapporter une baisse de volume que les moins de 40 ans [24]. Après 50 ans, les symptômes urinaires liés à la prostate sont un facteur de risque indépendant de troubles sexuels (enquête sur 12 815 hommes) [25].
+
+### 9. La testostérone basse
+
+Les glandes séminales dépendent des androgènes, et une carence en testostérone peut donner un volume faible [3]. Mais la corriger ne règle pas forcément le problème. Dans un essai contrôlé chez 76 hommes avec une testostérone sous 300 ng/dL et un trouble de l'éjaculation (dont le volume réduit), 16 semaines de testostérone en gel n'ont pas fait mieux que le placebo, y compris sur le volume mesuré [26].
+
+Ce que ça change pour vous : une testostérone basse mérite d'être explorée pour elle-même, mais ne comptez pas sur elle seule pour régler un volume faible.
+
+### 10. Le tabac
+
+Chez 394 hommes consultant pour infertilité, les fumeurs actuels avaient un **volume de sperme plus faible** et des vésicules séminales plus petites à l'échographie, alors même que leur testostérone était plus élevée [27].
+
+### 11. Les obstructions et anomalies congénitales
+
+À ne pas rater chez un homme jeune avec un volume très bas depuis toujours. Une obstruction des canaux éjaculateurs, ou une absence congénitale des canaux déférents et des vésicules (souvent liée au gène de la mucoviscidose), donne un sperme peu abondant, **acide**, souvent sans spermatozoïdes [3][15].
+
+## Quand s'inquiéter : fertilité et signes d'alerte
+
+Un volume qui baisse un peu avec l'âge, sans projet bébé ni autre symptôme, n'a rien d'urgent. Quand consulter :
+
+| Situation | Que faire |
+|---|---|
+| Projet de grossesse et volume faible ou absent | Spermogramme dans les règles, puis bilan chez un spécialiste si anormal [10] |
+| Orgasme sec, urines troubles juste après | Recherche de spermatozoïdes dans l'urine après éjaculation [15] |
+| Baisse nette depuis un nouveau médicament | En parler au prescripteur, sans arrêter seul [4][16] |
+| Diabète ancien et volume qui fond | Le signaler : l'éjaculation rétrograde est fréquente [6] |
+| Volume très bas depuis toujours, homme jeune | Spermogramme avec pH, puis bilan d'obstruction si acide [3] |
+| Sang dans le sperme, douleur à l'éjaculation, masse au testicule | Consultation rapide |
+| Avant une chirurgie de prostate | Demander l'impact sur l'éjaculation et les alternatives [7] |
+
+Un point sérieux sur la fertilité : les recommandations européennes rappellent qu'environ la moitié des infertilités de couple viennent au moins en partie de l'homme, et que les hommes infertiles ont plus de risques de maladies cardiovasculaires et de cancers [28]. Un bilan de fertilité, c'est aussi un check-up.
+
+## Les examens qui tranchent
+
+![Schéma : volume faible ou orgasme sec, le tri en trois questions jusqu'au diagnostic](/images/blog/volume-sperme-orgasme-sec/volume-sperme-orgasme-sec-schema-2.webp)
+
+### Le spermogramme
+
+C'est l'examen de base : volume, pH, concentration, mobilité et forme des spermatozoïdes. Conditions : 2 à 7 jours d'abstinence, recueil complet par masturbation dans le pot du laboratoire, analyse rapide [2]. Un résultat anormal se refait avant toute conclusion [10].
+
+Trois informations orientent tout de suite :
+
+- **Le volume** : sous 1,4 mL, on cherche la cause [1].
+- **Le pH** : acide (sous 7,0) avec un petit volume, c'est en faveur d'une obstruction [3].
+- **La présence de spermatozoïdes** : un éjaculat sans aucun spermatozoïde (azoospermie) n'a pas les mêmes causes qu'un éjaculat absent [3].
+
+### L'analyse d'urine après éjaculation
+
+L'examen clé de l'orgasme sec. Vous urinez, vous éjaculez, puis vous urinez dans un pot. Le laboratoire centrifuge l'urine et cherche des spermatozoïdes au microscope [3][15].
+
+- **Des spermatozoïdes dans l'urine** : éjaculation rétrograde.
+- **Rien dans l'urine ni dans le pot** : défaut d'émission (anéjaculation) ou obstruction.
+
+On le fait quand le volume est sous **1 mL**, sauf si un hypogonadisme ou une absence des canaux déférents explique déjà le tableau [15]. Sans éjaculat, le moindre spermatozoïde dans l'urine suffit à évoquer une éjaculation rétrograde. Avec un petit volume, il en faut un « nombre significatif », sans seuil consensuel [15].
+
+### Les examens de deuxième ligne
+
+- **Prise de sang** : testostérone et FSH en cas de baisse de libido, de troubles de l'érection, de peu de spermatozoïdes ou de petits testicules. LH et prolactine selon les résultats [10].
+- **Échographie par voie rectale (ou IRM pelvienne)** : seulement si le spermogramme évoque une obstruction (petit volume, pH acide, peu ou pas de spermatozoïdes, testostérone normale, canaux déférents palpables) [3][10].
+- **Glycémie et HbA1c** : à faire si ce n'est pas déjà fait, vu le lien entre diabète et éjaculation rétrograde [6].
+
+> **Faites lire votre bilan sanguin**
+>
+> Un volume qui baisse peut cacher une testostérone basse, une glycémie qui dérape ou une prolactine trop haute. J'analyse vos marqueurs (testostérone, SHBG, œstradiol, prolactine, LH, FSH, glycémie, thyroïde) et je vous dis quoi corriger en priorité et quoi montrer à votre médecin.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+## Ce qui aide réellement
+
+### Corriger la cause quand elle est évidente
+
+- **Un médicament en cause** : c'est souvent la solution la plus rapide. Les effets des alpha-bloquants sont réversibles en quelques jours dans les essais [5], et toutes les molécules ne se valent pas [16].
+- **Avant une chirurgie de prostate** : demander s'il existe une technique qui préserve l'éjaculation [7].
+- **Le diabète** : un bon équilibre glycémique protège les nerfs sur le long terme, sans forcément réparer une atteinte installée.
+- **Le tabac** : à arrêter, pour le volume et pour tout le reste [27].
+
+### Éjaculation rétrograde : il y a des options
+
+L'éjaculation rétrograde n'est pas dangereuse pour la santé générale. Elle pose surtout un problème de fertilité, qui a des solutions.
+
+- **Ne rien faire** : si l'éjaculation est partiellement rétrograde mais que le sperme qui sort suffit à concevoir, naturellement ou avec aide médicale, aucun traitement n'est nécessaire [3].
+- **Les sympathomimétiques** : des médicaments qui aident le col de la vessie à se fermer. Dans une série de 20 hommes, un traitement court par pseudoéphédrine avant le recueil a ramené des spermatozoïdes dans l'éjaculat chez **7 sur 12** (58,3 %) des formes complètes, et amélioré **70 %** des patients au total [8]. Ces molécules ont des contre-indications : c'est une prescription médicale, pas un achat en pharmacie.
+- **Récupérer les spermatozoïdes dans l'urine** : après préparation de l'urine pour la rendre moins acide, le laboratoire récupère les spermatozoïdes pour une insémination ou une FIV [3][29].
+- **Le niveau de preuve reste faible** : une revue de 34 études conclut que les données sont surtout observationnelles et ne permettent pas de classer les options. Le traitement se choisit au cas par cas [29].
+
+Les recommandations notent aussi que les alpha-stimulants marchent mieux sur une vraie éjaculation rétrograde que sur un défaut d'émission après chirurgie [3]. D'où l'intérêt de l'analyse d'urine avant de traiter.
+
+### Anéjaculation : quand rien n'est émis
+
+Quand les nerfs sont en cause, on peut obtenir du sperme autrement :
+
+- **La stimulation vibratoire du pénis** : un vibreur médical sur le gland déclenche le réflexe. Chez les blessés médullaires dont l'arc réflexe est intact (lésion au-dessus de T10), environ **80 %** obtiennent une éjaculation [30].
+- **L'électroéjaculation** : souvent sous anesthésie, une sonde rectale stimule les nerfs. Elle marche pour tous les types de lésions médullaires, et a aussi servi en cas de neuropathie diabétique ou de sclérose en plaques [30].
+- **Le prélèvement chirurgical** de spermatozoïdes reste possible si rien d'autre ne marche [3][11].
+
+### Ce qui ne sert à rien (ou presque)
+
+- **Les compléments « volume »** (zinc, lécithine, mélanges vendus pour « éjaculer plus ») : je n'ai pas trouvé d'essai sérieux qui montre un effet sur le volume. Les recommandations européennes jugent les preuves insuffisantes pour les antioxydants et autres traitements empiriques en infertilité masculine [28].
+- **L'abstinence prolongée** pour « faire le plein » : plus de volume, oui, mais des spermatozoïdes moins mobiles au-delà de 10 jours [14]. Contre-productif si vous essayez de concevoir.
+- **La testostérone pour gonfler le volume** : un essai contrôlé n'a montré aucun bénéfice sur le volume, même chez des hommes carencés [26]. Et prise sans indication, elle freine la production de spermatozoïdes [10].
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+## Plan d'action : volume de sperme faible ou orgasme sec
+
+| Étape | Ce que vous faites | Pourquoi |
+|---|---|---|
+| 1. Faire le tri | Depuis quand, après combien de jours d'abstinence, permanent ou ponctuel | Un volume bas après des rapports rapprochés est normal [13] |
+| 2. Armoire à pharmacie | Traitements de la prostate, des cheveux, antidépresseurs | Causes fréquentes et réversibles [5][16] |
+| 3. Observer l'urine | Urines troubles juste après l'orgasme ? | Signe typique d'éjaculation rétrograde |
+| 4. Bilan sanguin | Testostérone, LH, FSH, prolactine, glycémie, HbA1c | Hormones et diabète influencent l'éjaculation [3][6] |
+| 5. Spermogramme | 2 à 7 jours d'abstinence, recueil complet, à refaire si anormal | Seule vraie mesure du volume [2][10] |
+| 6. Analyse d'urine après éjaculation | Si orgasme sec ou volume sous 1 mL | Distingue rétrograde et défaut d'émission [15] |
+| 7. Consultation | Urologue ou andrologue, surtout si projet bébé | Les solutions existent, mais se prescrivent [11][29] |
+| 8. Hygiène de vie | Arrêt du tabac, glycémie maîtrisée, pas de testostérone sans indication | Volume et fertilité [26][27] |
+
+## FAQ : volume de sperme faible et orgasme sec
+
+### Quel est le volume de sperme normal par éjaculation ?
+
+Selon l'OMS (2021), la limite basse est de 1,4 mL, mesurée au laboratoire après 2 à 7 jours d'abstinence [1][2]. Ce n'est pas une frontière entre fertile et infertile.
+
+### Pourquoi j'éjacule moins qu'avant ?
+
+Les causes les plus fréquentes sont des éjaculations rapprochées, l'âge, et surtout les médicaments : alpha-bloquants pour la prostate, finastéride ou dutastéride à dose « prostate », antidépresseurs [4][17][20]. Le diabète, la chirurgie de la prostate et le tabac jouent aussi [6][7][27]. Un spermogramme fait le tri.
+
+### Orgasme sans éjaculation : est-ce grave ?
+
+Rarement pour la santé générale, mais ça mérite toujours une explication. Les deux grandes causes sont l'éjaculation rétrograde (le sperme part dans la vessie) et l'absence d'émission [11]. Une simple analyse d'urine après éjaculation fait la différence [15]. Si vous voulez un enfant, consultez sans attendre.
+
+### Comment savoir si j'ai une éjaculation rétrograde ?
+
+Signe typique : une urine trouble juste après l'orgasme. Au laboratoire, on cherche des spermatozoïdes dans l'urine émise après l'éjaculation [3][15]. Sans aucun éjaculat, le moindre spermatozoïde dans l'urine suffit à l'évoquer.
+
+### Le finastéride diminue-t-il le volume de sperme ?
+
+À 1 mg pour les cheveux, l'essai de référence ne montre pas de différence nette avec le placebo (−0,3 mL contre −0,2 mL) [19]. À 5 mg pour la prostate, le volume baissait de 14,5 % en un an, et de 29,7 % sous dutastéride [17]. Effets réversibles à l'arrêt dans cet essai.
+
+### Peut-on avoir un enfant avec une éjaculation rétrograde ?
+
+Oui, souvent. Selon les cas, on utilise des médicaments qui aident le col de la vessie à se fermer, ou on récupère les spermatozoïdes dans l'urine pour une insémination ou une FIV [3][8][29].
+
+## Mon verdict
+
+Un volume de sperme qui baisse n'est presque jamais un mystère. Commencez par le plus bête : la fréquence des éjaculations et la façon dont vous jugez le volume. Puis ouvrez votre armoire à pharmacie, c'est là que se cache la cause la plus fréquente et la plus réversible. Un orgasme sec mérite toujours une analyse d'urine après éjaculation : elle sépare l'éjaculation rétrograde du défaut d'émission et conditionne tout le reste. Et oubliez les litres d'eau, les gélules « volume » et la testostérone sans indication.
+
+> **Travailler avec moi**
+>
+> Je vous aide à corriger ce qui pèse sur votre santé hormonale et sexuelle : testostérone, glycémie, poids, sommeil, tabac et alcool. Un plan suivi, ajusté à vos analyses et à ce que votre médecin met en place.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## À lire aussi
+
+- [Orgasme retardé, période réfractaire, POIS : ce qui se passe après l'orgasme](/blog/orgasme-retarde-periode-refractaire)
+- [DHT et 5-alpha-réductase : le guide complet](/blog/dht-5-alpha-reductase-guide)
+- [Testostérone : ce qui la fait vraiment monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser)
+- [Libido basse chez l'homme : causes et solutions](/blog/libido-basse-homme-causes-solutions)
+
+## Références
+
+1. Boitrelle F, Shah R, Saleh R, et al. The Sixth Edition of the WHO Manual for Human Semen Analysis: a critical review and SWOT analysis. *Life (Basel).* 2021;11(12):1368. [doi:10.3390/life11121368](https://doi.org/10.3390/life11121368)
+2. Björndahl L, Kirkman Brown J; other Editorial Board Members of the WHO Laboratory Manual for the Examination and Processing of Human Semen. The sixth edition of the WHO Laboratory Manual for the Examination and Processing of Human Semen: ensuring quality and standardization in basic examination of human ejaculates. *Fertil Steril.* 2022;117(2):246-251. [doi:10.1016/j.fertnstert.2021.12.012](https://doi.org/10.1016/j.fertnstert.2021.12.012)
+3. Schlegel PN, Sigman M, Collura B, et al.; Brannigan RE, Tanrikut C (amendment panel). Diagnosis and Treatment of Infertility in Men: AUA/ASRM Guideline (2020; amended 2024), version complète. *American Urological Association / American Society for Reproductive Medicine.* 2024. [auanet.org](https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf)
+4. Hellstrom WJ, Sikka SC. Effects of acute treatment with tamsulosin versus alfuzosin on ejaculatory function in normal volunteers. *J Urol.* 2006;176(4 Pt 1):1529-1533. [doi:10.1016/j.juro.2006.06.004](https://doi.org/10.1016/j.juro.2006.06.004)
+5. Kobayashi K, Masumori N, Hisasue S, et al. Inhibition of seminal emission is the main cause of anejaculation induced by a new highly selective α1A-blocker in normal volunteers. *J Sex Med.* 2008;5(9):2185-2190. [doi:10.1111/j.1743-6109.2008.00779.x](https://doi.org/10.1111/j.1743-6109.2008.00779.x)
+6. Fedder J, Kaspersen MD, Brandslund I, Højgaard A. Retrograde ejaculation and sexual dysfunction in men with diabetes mellitus: a prospective, controlled study. *Andrology.* 2013;1(4):602-606. [doi:10.1111/j.2047-2927.2013.00083.x](https://doi.org/10.1111/j.2047-2927.2013.00083.x)
+7. Marra G, Sturch P, Oderda M, Tabatabaei S, Muir G, Gontero P. Systematic review of lower urinary tract symptoms/benign prostatic hyperplasia surgical treatments on men's ejaculatory function: time for a bespoke approach? *Int J Urol.* 2016;23(1):22-35. [doi:10.1111/iju.12866](https://doi.org/10.1111/iju.12866)
+8. Shoshany O, Abhyankar N, Elyaguov J, Niederberger C. Efficacy of treatment with pseudoephedrine in men with retrograde ejaculation. *Andrology.* 2017;5(4):744-748. [doi:10.1111/andr.12361](https://doi.org/10.1111/andr.12361)
+9. Cooper TG, Noonan E, von Eckardstein S, et al. World Health Organization reference values for human semen characteristics. *Hum Reprod Update.* 2010;16(3):231-245. [doi:10.1093/humupd/dmp048](https://doi.org/10.1093/humupd/dmp048)
+10. Schlegel PN, Sigman M, Collura B, et al. Diagnosis and treatment of infertility in men: AUA/ASRM guideline part I. *Fertil Steril.* 2021;115(1):54-61. [doi:10.1016/j.fertnstert.2020.11.015](https://doi.org/10.1016/j.fertnstert.2020.11.015)
+11. Mehta A, Sigman M. Management of the dry ejaculate: a systematic review of aspermia and retrograde ejaculation. *Fertil Steril.* 2015;104(5):1074-1081. [doi:10.1016/j.fertnstert.2015.09.024](https://doi.org/10.1016/j.fertnstert.2015.09.024)
+12. Lotti F, Corona G, Colpi GM, et al. Seminal vesicles ultrasound features in a cohort of infertility patients. *Hum Reprod.* 2012;27(4):974-982. [doi:10.1093/humrep/des032](https://doi.org/10.1093/humrep/des032)
+13. Hanson BM, Aston KI, Jenkins TG, Carrell DT, Hotaling JM. The impact of ejaculatory abstinence on semen analysis parameters: a systematic review. *J Assist Reprod Genet.* 2018;35(2):213-220. [doi:10.1007/s10815-017-1086-0](https://doi.org/10.1007/s10815-017-1086-0)
+14. Levitas E, Lunenfeld E, Weiss N, et al. Relationship between the duration of sexual abstinence and semen quality: analysis of 9,489 semen samples. *Fertil Steril.* 2005;83(6):1680-1686. [doi:10.1016/j.fertnstert.2004.12.045](https://doi.org/10.1016/j.fertnstert.2004.12.045)
+15. Practice Committee of the American Society for Reproductive Medicine. Diagnostic evaluation of the infertile male: a committee opinion. *Fertil Steril.* 2015;103(3):e18-e25. [doi:10.1016/j.fertnstert.2014.12.103](https://doi.org/10.1016/j.fertnstert.2014.12.103)
+16. Gacci M, Ficarra V, Sebastianelli A, et al. Impact of medical treatments for male lower urinary tract symptoms due to benign prostatic hyperplasia on ejaculatory function: a systematic review and meta-analysis. *J Sex Med.* 2014;11(6):1554-1566. [doi:10.1111/jsm.12525](https://doi.org/10.1111/jsm.12525)
+17. Amory JK, Wang C, Swerdloff RS, et al. The effect of 5α-reductase inhibition with dutasteride and finasteride on semen parameters and serum hormones in healthy men. *J Clin Endocrinol Metab.* 2007;92(5):1659-1665. [doi:10.1210/jc.2006-2203](https://doi.org/10.1210/jc.2006-2203)
+18. Corona G, Tirabassi G, Santi D, et al. Sexual dysfunction in subjects treated with inhibitors of 5α-reductase for benign prostatic hyperplasia: a comprehensive review and meta-analysis. *Andrology.* 2017;5(4):671-678. [doi:10.1111/andr.12353](https://doi.org/10.1111/andr.12353)
+19. Overstreet JW, Fuh VL, Gould J, et al. Chronic treatment with finasteride daily does not affect spermatogenesis or semen production in young men. *J Urol.* 1999;162(4):1295-1300. [doi:10.1016/S0022-5347(05)68270-5](https://doi.org/10.1016/S0022-5347(05)68270-5)
+20. Serretti A, Chiesa A. Treatment-emergent sexual dysfunction related to antidepressants: a meta-analysis. *J Clin Psychopharmacol.* 2009;29(3):259-266. [doi:10.1097/JCP.0b013e3181a5233f](https://doi.org/10.1097/JCP.0b013e3181a5233f)
+21. Corona G, Ricca V, Bandini E, et al. Selective serotonin reuptake inhibitor-induced sexual dysfunction. *J Sex Med.* 2009;6(5):1259-1269. [doi:10.1111/j.1743-6109.2009.01248.x](https://doi.org/10.1111/j.1743-6109.2009.01248.x)
+22. Barnas JL, Pierpaoli S, Ladd P, et al. The prevalence and nature of orgasmic dysfunction after radical prostatectomy. *BJU Int.* 2004;94(4):603-605. [doi:10.1111/j.1464-410X.2004.05009.x](https://doi.org/10.1111/j.1464-410X.2004.05009.x)
+23. Johnson SL, Dunleavy J, Gemmell NJ, Nakagawa S. Consistent age-dependent declines in human semen quality: a systematic review and meta-analysis. *Ageing Res Rev.* 2015;19:22-33. [doi:10.1016/j.arr.2014.10.007](https://doi.org/10.1016/j.arr.2014.10.007)
+24. Paduch DA, Polzer P, Morgentaler A, et al. Clinical and demographic correlates of ejaculatory dysfunctions other than premature ejaculation: a prospective, observational study. *J Sex Med.* 2015;12(12):2276-2286. [doi:10.1111/jsm.13027](https://doi.org/10.1111/jsm.13027)
+25. Rosen R, Altwein J, Boyle P, et al. Lower urinary tract symptoms and male sexual dysfunction: the multinational survey of the aging male (MSAM-7). *Eur Urol.* 2003;44(6):637-649. [doi:10.1016/j.eururo.2003.08.015](https://doi.org/10.1016/j.eururo.2003.08.015)
+26. Paduch DA, Polzer PK, Ni X, Basaria S. Testosterone replacement in androgen-deficient men with ejaculatory dysfunction: a randomized controlled trial. *J Clin Endocrinol Metab.* 2015;100(8):2956-2962. [doi:10.1210/jc.2014-4434](https://doi.org/10.1210/jc.2014-4434)
+27. Lotti F, Corona G, Vitale P, et al. Current smoking is associated with lower seminal vesicles and ejaculate volume, despite higher testosterone levels, in male subjects of infertile couples. *Hum Reprod.* 2015;30(3):590-602. [doi:10.1093/humrep/deu347](https://doi.org/10.1093/humrep/deu347)
+28. Minhas S, Bettocchi C, Boeri L, et al. European Association of Urology guidelines on male sexual and reproductive health: 2021 update on male infertility. *Eur Urol.* 2021;80(5):603-620. [doi:10.1016/j.eururo.2021.08.014](https://doi.org/10.1016/j.eururo.2021.08.014)
+29. Jefferys A, Siassakos D, Wardle P. The management of retrograde ejaculation: a systematic review and update. *Fertil Steril.* 2012;97(2):306-312. [doi:10.1016/j.fertnstert.2011.11.019](https://doi.org/10.1016/j.fertnstert.2011.11.019)
+30. Sønksen J, Ohl DA. Penile vibratory stimulation and electroejaculation in the treatment of ejaculatory dysfunction. *Int J Androl.* 2002;25(6):324-332. [doi:10.1046/j.1365-2605.2002.00378.x](https://doi.org/10.1046/j.1365-2605.2002.00378.x)
+`,
+  },
 ];
 
 // Combine all articles (base + SARMS + Ultrahuman)
