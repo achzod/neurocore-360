@@ -38549,6 +38549,4042 @@ Ma position : suivez les publications, parlez-en à votre médecin si votre sant
 *Cet article est informatif et ne remplace pas un avis médical. Le rétatrutide est un médicament expérimental sans autorisation de mise sur le marché : il ne doit être utilisé que dans le cadre d'un essai clinique.*
 `,
   },
+  {
+    id: "160",
+    slug: "dht-5-alpha-reductase-guide",
+    title: "DHT et 5-alpha-réductase : le guide complet (cheveux, prostate, libido, force)",
+    seoTitle: "DHT et 5-alpha-réductase : le guide complet",
+    excerpt: "La DHT est l'androgène le plus puissant du corps humain, et celui qu'on accuse de tout. Voici ce que fait vraiment la 5-alpha-réductase, ce qui l'active, ce qui la bloque, et ce que ça change pour vos cheveux, votre prostate et vos performances.",
+    metaDescription: "DHT, 5-alpha-réductase, isoformes 1-2-3, cheveux, prostate, libido : ce que les études montrent vraiment, ce qui fait monter l'enzyme, et comment doser.",
+    category: "hormones",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "15 min",
+    image: "/images/blog/dht-5-alpha-reductase-guide/dht-5-alpha-reductase-guide-hero.webp",
+    content: `# DHT et 5-alpha-réductase : le guide complet (cheveux, prostate, libido, force)
+
+![Homme musclé debout dans un parking en béton, lumière rasante, ambiance salle de sport](/images/blog/dht-5-alpha-reductase-guide/dht-5-alpha-reductase-guide-hero.webp)
+
+Chez mes clients, il y a ceux qui veulent plus de DHT parce que c'est « la vraie hormone mâle », et ceux qui veulent la faire tomber à zéro parce que leur ligne frontale recule. Les deux ont lu la moitié de l'histoire.
+
+La DHT (dihydrotestostérone) est l'androgène le plus puissant que votre corps fabrique. Elle ne sort pas de vos testicules telle quelle : elle est fabriquée sur place, dans vos tissus, par une enzyme appelée 5-alpha-réductase.
+
+Au programme : les trois isoformes de l'enzyme, ce que la DHT contrôle vraiment (et ce qu'on lui attribue à tort), ce qui fait varier son activité avec le niveau de preuve, cheveux et prostate, le syndrome post-finastéride, et comment doser votre DHT correctement.
+
+> **L'essentiel en 30 secondes**
+>
+> - La DHT n'est pas une hormone « de rechange » : elle a une affinité environ 4 fois supérieure à celle de la testostérone pour le récepteur aux androgènes et s'en détache environ 3 fois plus lentement [12].
+> - Trois isoformes : le type 2 (prostate, follicule, organes génitaux), le type 1 (peau, foie, tissu adipeux, cerveau) et le type 3, qui ne sert quasiment pas à la DHT mais à la fabrication du dolichol [2][3].
+> - Pour le muscle, la DHT est dispensable : bloquer sa production avec du dutastéride n'a pas réduit le gain de masse maigre sous testostérone (essai randomisé, 139 hommes) [4].
+> - Finastéride : DHT sanguine ≈ −70 %. Dutastéride : ≈ −95 % [5]. Sur les cheveux, les deux fonctionnent, le dutastéride un peu plus fort [6][7].
+> - Risque sexuel réel mais minoritaire : les essais contrôlés donnent un odds ratio de 1,47 pour la dysfonction érectile et 1,54 pour la baisse de libido [8]. En 2025, l'EMA a confirmé les idées suicidaires comme effet indésirable du finastéride, de fréquence indéterminée [9].
+> - Le saw palmetto n'est pas un finastéride naturel : la revue Cochrane 2023 (27 études, 4 656 hommes) conclut à un effet nul sur les symptômes urinaires [10].
+
+## Ce qu'est vraiment la DHT (et pourquoi elle tape plus fort)
+
+Votre testostérone a trois destins possibles : agir telle quelle sur le récepteur aux androgènes, être aromatisée en œstradiol, ou être réduite en DHT par la 5-alpha-réductase. Cette dernière réaction est irréversible.
+
+La différence entre testostérone et DHT tient à un détail de chimie qui change tout. La 5-alpha-réductase supprime une double liaison sur le cycle A de la molécule, en utilisant du NADPH comme carburant [1]. Le résultat : une molécule qui se fixe au récepteur aux androgènes avec une affinité environ 4 fois supérieure, et qui s'en détache environ 3 fois plus lentement [12]. Deux clés dans la même serrure : la testostérone tourne et ressort vite, la DHT tourne et reste coincée. Le signal dure plus longtemps, donc il est plus fort.
+
+C'est pour ça que la DHT est l'androgène endogène le plus puissant [12], alors même qu'elle circule dans le sang à des taux dix fois inférieurs : chez l'homme adulte sain, environ 0,47 à 2,65 nmol/L de DHT contre 9,2 à 33,7 nmol/L de testostérone totale, mesurés par spectrométrie de masse [11].
+
+Deuxième point, que presque tout le monde rate : **la DHT est une hormone locale**. Elle est fabriquée dans le tissu où elle agit, et la concentration intracellulaire d'androgènes dans un tissu est largement indépendante de ce qui circule dans votre sang [12]. Votre prise de sang vous dit ce qui passe dans le couloir, pas ce qui se passe dans les pièces.
+
+### La preuve par l'erreur de la nature
+
+Le rôle de la DHT a été compris grâce au déficit en 5-alpha-réductase de type 2, décrit en 1974 [13]. Ces personnes naissent XY, avec des testicules et une testostérone normale, mais des organes génitaux externes ambigus : la masculinisation in utero dépend de la DHT.
+
+À la puberté, la voix mue et la masse musculaire se développe : ça, c'est la testostérone, et ça fonctionne. Mais la prostate reste minuscule, environ un dixième de la taille normale, la pilosité sexuelle secondaire reste clairsemée, et **ni la calvitie ni l'acné ne se développent** [2]. Ni hypertrophie bénigne ni cancer de la prostate n'ont été rapportés chez eux.
+
+Voilà la carte de ce que fait la DHT : prostate, cheveux, peau, pilosité, organes génitaux. Le muscle et la voix tiennent à la testostérone.
+
+## Les trois isoformes : la même enzyme ne fait pas le même travail
+
+![Schéma : la testostérone est convertie en DHT par la 5-alpha-réductase de type 1 et de type 2, avec les tissus concernés et les inhibiteurs](/images/blog/dht-5-alpha-reductase-guide/dht-5-alpha-reductase-guide-schema-1.webp)
+
+Il y a trois 5-alpha-réductases, codées par trois gènes, qui ne travaillent ni au même endroit ni sur les mêmes cibles [2].
+
+### Type 2 (gène SRD5A2) : l'isoforme de la prostate et du follicule
+
+Elle est concentrée dans la prostate, les organes génitaux, le foie et la gaine du follicule pileux. C'est elle qui pilote la masculinisation fœtale, c'est son déficit qui donne le tableau décrit plus haut, et c'est elle que le finastéride cible en priorité.
+
+### Type 1 (gène SRD5A1) : l'isoforme de la peau et du métabolisme
+
+Elle est surtout présente dans la peau et les glandes sébacées, dans le foie, dans le tissu adipeux et dans le cerveau. Son activité dans les glandes sébacées varie fortement selon la région du corps : dans les glandes sébacées du visage et du cuir chevelu, elle est environ cinq fois plus active que dans celles du bras, du torse, du ventre ou des jambes [14]. Voilà pourquoi vous brillez du front et pas des mollets.
+
+Elle a aussi un rôle métabolique, j'y reviens plus bas.
+
+### Type 3 (gène SRD5A3) : la fausse piste
+
+Celle-là, oubliez-la pour les androgènes. Elle a d'abord été repérée dans des cancers de la prostate résistants à la castration [15], ce qui lui a valu une réputation de « troisième voie vers la DHT ». Puis on a découvert sa vraie fonction : elle réduit le polyprénol en dolichol, une étape indispensable à la glycosylation des protéines. Ses mutations provoquent un trouble congénital de la glycosylation avec déficience intellectuelle et atteintes oculaires et cérébelleuses [3].
+
+**Ce que ça change pour vous :** le choix d'un traitement n'est pas « bloquer la DHT » en bloc. Bloquer le type 2 seul, c'est viser la prostate et le follicule. Bloquer les deux, c'est toucher aussi la peau, le foie et le tissu adipeux, avec les conséquences métaboliques qui vont avec.
+
+## Ce que la DHT contrôle réellement
+
+### Libido et érections : impliquée, mais pas seule
+
+La DHT participe au désir et à l'érection, sans être le pilote unique. La meilleure preuve vient de l'essai randomisé de Bhasin en 2012 : des hommes dont la production de testostérone avait été supprimée recevaient de la testostérone à quatre doses, avec ou sans dutastéride (qui bloque les deux isoformes). Les scores de fonction sexuelle n'ont pas différé entre les deux groupes [4]. Autrement dit : avec une testostérone correcte, couper la DHT ne vous casse pas automatiquement la libido.
+
+En sens inverse, dans les essais cliniques contre placebo chez des hommes traités pour une prostate, bloquer la 5-alpha-réductase augmente le risque de dysfonction : une méta-analyse de 17 essais randomisés (plus de 46 000 hommes au total) trouve un odds ratio de 1,47 pour la dysfonction érectile et de 1,54 pour la baisse du désir [8]. Une minorité d'hommes y est clairement sensible, la majorité non.
+
+### Force et masse musculaire : la DHT est dispensable
+
+Dans l'essai de Bhasin, 139 hommes randomisés, 102 ont terminé les 20 semaines. Les groupes sous dutastéride ont pris 0,6 kg, 2,6 kg, 5,8 kg et 7,1 kg de masse maigre selon la dose de testostérone ; les groupes placebo ont pris 0,8 kg, 3,5 kg, 5,7 kg et 8,1 kg. La différence ajustée sur la dose n'est pas significative (p = 0,18). Aucune différence non plus sur la force musculaire [4].
+
+La raison : **dans le muscle, la testostérone active elle-même le récepteur aux androgènes**, la conversion en DHT n'est pas nécessaire pour obtenir l'effet anabolique. Les hommes atteints du déficit de type 2, qui fabriquent très peu de DHT, développent d'ailleurs normalement leur masse musculaire à la puberté [2]. La DHT n'est pas inactive sur le muscle (de la DHT transdermale à forte dose augmente modestement la masse maigre [12]), elle est simplement remplaçable.
+
+Donc non, une DHT basse n'explique pas votre stagnation au développé couché, et un « boosteur de DHT » ne vous fera pas progresser sur la barre.
+
+### Peau, sébum, pilosité
+
+Là, la DHT est pleinement responsable. Elle stimule la production de sébum via le type 1 des glandes sébacées [14], elle développe la pilosité corporelle et faciale, et elle est le moteur de la miniaturisation des follicules du cuir chevelu chez les personnes génétiquement prédisposées.
+
+Le paradoxe : la même hormone fait pousser la barbe et tomber les cheveux. La différence est dans le follicule. Les follicules du cuir chevelu frontal et du vertex portent une sensibilité androgénique héritée qui les fait réagir à la DHT en raccourcissant leur phase de croissance, cycle après cycle, jusqu'au duvet.
+
+### Prostate
+
+La DHT est le principal androgène prostatique [5]. C'est elle qui entretient la croissance de la glande, et c'est pour ça que les inhibiteurs de 5-alpha-réductase sont un traitement de référence de l'hypertrophie bénigne.
+
+## Ce qui fait monter ou baisser l'activité 5-alpha-réductase
+
+C'est ici que circule le plus de n'importe quoi. J'ai classé chaque facteur par niveau de preuve.
+
+| Facteur | Sens de l'effet | Niveau de preuve | Ce qu'il faut retenir |
+|---|---|---|---|
+| Finastéride (ordonnance) | ↓↓ DHT ≈ −70 % | Élevé — essais randomisés [5] | Cible surtout le type 2 |
+| Dutastéride (ordonnance) | ↓↓↓ DHT ≈ −95 % | Élevé — essais randomisés [5] | Types 1 + 2 |
+| Insulinorésistance, obésité | ↑ activité 5AR | Modéré — études cliniques observationnelles [16] | Corrèle avec l'insuline à jeun et le HOMA-IR |
+| Âge | ↑ DHT légère, T en baisse | Modéré — cohorte longitudinale [17] | La DHT monte pendant que la testostérone descend |
+| Créatine | ↑ DHT (+56 % à 7 jours) | Faible — une étude, 20 sujets, non répliquée [18] | Intéressant mais isolé ; pas de preuve d'effet capillaire |
+| Carence en zinc | ↓ conversion T → DHT | Faible — modèle animal [19] | Corriger une carence, pas se supplémenter à l'aveugle |
+| Thé vert (EGCG) | ↓ type 1 in vitro | Très faible — travaux in vitro [20][21] | Aucun essai humain montrant une baisse de DHT utile |
+| Saw palmetto | Effet nul sur les symptômes | Élevé pour l'inefficacité — Cochrane 27 études [10] | Ce n'est pas un finastéride naturel |
+| Finastéride topique | ↓ DHT sérique ≈ −35 % | Modéré — essai de phase III [22] | Efficacité capillaire proche de l'oral, exposition systémique bien moindre |
+
+### Insuline et masse grasse : le facteur que personne ne regarde
+
+Dans une étude sur 101 patients obèses, l'activité de la 5-alpha-réductase mesurée sur les métabolites urinaires corrélait avec l'insulinémie à jeun, avec la sécrétion d'insuline au cours d'une HGPO et avec le HOMA-IR, chez les hommes comme chez les femmes, et indépendamment de la composition corporelle [16]. Même logique dans le syndrome des ovaires polykystiques, où l'activité 5-alpha-réductase périphérique est augmentée [23].
+
+La relation va dans les deux sens, d'ailleurs : quand on bloque le type 1 avec du dutastéride pendant trois mois, la sensibilité à l'insuline se dégrade et la masse grasse augmente de 1,6 % ; avec du finastéride, qui épargne le type 1, rien de tel [24].
+
+**Ce que ça change pour vous :** en surpoids avec une insulinorésistance, votre levier principal sur l'enzyme, c'est la composition corporelle, pas un complément.
+
+### L'âge
+
+Dans la Massachusetts Male Aging Study, suivi longitudinal de plus de 1 100 hommes, la testostérone totale baisse d'environ 1,6 % par an à l'échelle individuelle et la testostérone biodisponible de 2 à 3 % par an, pendant que **la DHT, elle, monte** [17]. Le rapport DHT/T augmente donc avec l'âge : la conversion périphérique tient pendant que la production testiculaire décline.
+
+### Créatine : à remettre à sa place
+
+L'étude citée partout est celle de van der Merwe (2009) : 20 rugbymen, créatine 25 g/jour pendant 7 jours puis 5 g/jour pendant 14 jours. La DHT a augmenté de 56 % après la phase de charge et restait 40 % au-dessus du départ après l'entretien, la testostérone inchangée [18]. Les auteurs eux-mêmes appellent à la réplication.
+
+Elle n'est jamais venue. La revue de l'ISSN sur les idées reçues autour de la créatine rappelle que toute la rumeur repose sur cette seule étude, qu'elle n'a jamais été répliquée, et que l'entraînement intense fait lui-même varier ces androgènes [25]. Ma position : si votre chute de cheveux vous inquiète, faites une pause de trois mois et jugez. Sinon, continuez, il n'y a pas de signal solide.
+
+### Zinc, thé vert, saw palmetto : la section déception
+
+Le zinc. L'étude qu'on vous cite porte sur des rats : une carence en zinc réduit la conversion hépatique de testostérone en DHT et augmente l'aromatisation [19]. Chez l'humain, ce qu'on sait, c'est qu'une carence marginale en zinc fait chuter la testostérone et qu'une supplémentation chez des hommes âgés carencés la fait remonter [26]. Corriger un déficit, oui. Se supplémenter sans carence pour piloter sa DHT : aucune donnée, et un risque de carence en cuivre à la clé.
+
+Le thé vert. L'EGCG et l'épicatéchine-3-gallate inhibent sélectivement le type 1 dans des travaux de biochimie in vitro [20], ce qui a été confirmé dans une étude de relation structure-activité sur les polyphénols [21]. In vitro signifie dans un tube, à des concentrations que vous n'atteindrez jamais en buvant du thé.
+
+Le saw palmetto (Serenoa repens), vendu partout comme le bloqueur de DHT naturel. La revue Cochrane mise à jour en 2023 a réuni 27 études et 4 656 participants : effet nul ou négligeable sur le score de symptômes urinaires à court terme comme à long terme, avec un niveau de preuve élevé [10]. Un grand essai randomisé américain était allé jusqu'à tripler la dose standard (jusqu'à 960 mg/jour) sur 72 semaines : toujours pas mieux que le placebo [27]. Sur les cheveux, une petite étude ouverte sur deux ans donne 38 % de répondeurs sous saw palmetto contre 68 % sous finastéride [28] — étude ouverte, sans placebo, à prendre pour ce qu'elle vaut. La seule bonne nouvelle : il est bien toléré [10].
+
+## Chute de cheveux : ce que les chiffres disent
+
+Le finastéride 1 mg est le traitement oral de référence de l'alopécie androgénétique masculine. Dans les deux essais pivots sur 1 553 hommes de 18 à 41 ans, il a augmenté le comptage capillaire sur une zone cible de 5,1 cm² de 107 cheveux à un an et 138 cheveux à deux ans par rapport au placebo, le groupe placebo continuant à perdre [29]. Un suivi non contrôlé sur dix ans suggère que l'efficacité ne s'épuise pas avec le temps, et que les non-répondeurs à un an peuvent répondre plus tard [30].
+
+Le dutastéride fait un peu mieux. Dans l'essai randomisé contre finastéride, le dutastéride 2,5 mg était supérieur au finastéride à 12 et 24 semaines [6]. La méta-analyse en réseau de 2022 (23 études) place le dutastéride 0,5 mg en tête pour le comptage capillaire total à 24 semaines, avec un avantage de 7,1 cheveux/cm² sur le finastéride 1 mg [7].
+
+Le finastéride topique est l'option intermédiaire la plus intéressante des dernières années. Dans un essai de phase III sur 458 patients, il a augmenté le comptage capillaire de 20,2 cheveux contre 6,7 sous placebo à 24 semaines, avec un résultat numériquement comparable au finastéride oral — mais une baisse de la DHT sérique de 34,5 % contre 55,6 % pour l'oral, et des concentrations plasmatiques plus de 100 fois inférieures [22].
+
+Et le minoxidil ? Il n'agit pas sur la DHT du tout, c'est un vasodilatateur qui prolonge la phase de croissance. Dans la méta-analyse en réseau, le minoxidil oral 5 mg/jour sort en tête pour les cheveux terminaux à 24 semaines, devant le finastéride 1 mg [7].
+
+> **Faites lire votre bilan sanguin**
+>
+> Avant de décider de bloquer quoi que ce soit, il faut savoir d'où vous partez : testostérone totale et libre, SHBG, DHT, œstradiol, LH, et les marqueurs métaboliques qui pilotent l'enzyme en coulisses. J'analyse vos résultats, je vous dis ce qui est réellement hors norme et ce qui ne l'est pas, et par quoi commencer.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+## Prostate : les chiffres qui comptent
+
+Sur l'hypertrophie bénigne, l'efficacité des inhibiteurs de 5-alpha-réductase n'est plus discutée. Dans l'essai MTOPS, 3 047 hommes suivis en moyenne 4,5 ans, le finastéride réduisait de 34 % le risque de progression clinique, la doxazosine de 39 %, et la combinaison des deux de 66 % [31]. Le finastéride et la combinaison réduisaient significativement le risque de rétention aiguë d'urine et le recours à la chirurgie, ce que l'alpha-bloquant seul ne faisait pas.
+
+Sur le cancer, l'histoire est plus intéressante parce qu'elle a changé de conclusion. Le Prostate Cancer Prevention Trial (18 882 hommes, finastéride 5 mg contre placebo pendant 7 ans) a montré en 2003 une réduction de 24,8 % de la prévalence du cancer de la prostate — mais plus de tumeurs de haut grade (Gleason 7 à 10) dans le groupe finastéride [32]. Ce signal a bloqué l'usage préventif du médicament pendant quinze ans.
+
+Puis les chercheurs ont suivi la mortalité. Avec 296 842 années-personnes de suivi et une médiane de 18,4 ans : 42 décès par cancer de la prostate sur 9 423 hommes dans le groupe finastéride, contre 56 sur 9 457 sous placebo [33]. Le sur-risque de haut grade ne s'est pas traduit en sur-mortalité : l'hypothèse retenue est qu'en réduisant le volume prostatique, le finastéride améliore la détection à la biopsie [33].
+
+Le dutastéride a montré la même chose dans REDUCE : 22,8 % de réduction du risque relatif de cancer détecté à la biopsie sur 4 ans, et une baisse de 77 % du taux de rétention aiguë d'urine [34].
+
+Un point pratique que beaucoup d'hommes ignorent : **ces médicaments font baisser votre PSA**. Dans le PCPT, le PSA des hommes sous finastéride était d'ailleurs ajusté pour tenir compte de cet effet [32]. Si vous en prenez, votre urologue doit le savoir et corriger la valeur, sinon un PSA « rassurant » peut masquer un problème.
+
+## Syndrome post-finastéride : ce qu'on sait honnêtement
+
+**Ce qui est établi.** Les effets sexuels pendant le traitement sont réels et quantifiés : OR 1,47 pour la dysfonction érectile, OR 1,54 pour la baisse de libido dans la méta-analyse des essais randomisés [8]. Les autorités de santé ont ajouté dans les notices la persistance possible de troubles érectiles après l'arrêt, signalée depuis la commercialisation [35], et l'EMA l'a de nouveau mise en avant en 2025 [9].
+
+**Ce qui est documenté mais de qualité limitée.** La série d'Irwig en 2011 : 71 hommes jeunes en bonne santé, interrogés après l'arrêt du finastéride, rapportant une libido basse (94 %), une dysfonction érectile (92 %), une baisse de l'excitation (92 %). Durée moyenne des symptômes persistants : 40 mois [35]. Les auteurs listent eux-mêmes les limites : approche rétrospective, biais de sélection, biais de mémoire, aucun dosage hormonal. C'est un signal, pas une mesure d'incidence.
+
+Côté biologie, l'équipe de Melcangi a trouvé chez des patients PFS des profils de stéroïdes neuroactifs modifiés dans le liquide céphalo-rachidien, avec des anomalies des potentiels évoqués du nerf pudendal chez ceux souffrant de dysfonction érectile sévère [36]. Échantillon : seize patients.
+
+**Ce qui a bougé récemment.** Une analyse de pharmacovigilance publiée en 2021 sur la base mondiale de l'OMS a trouvé un signal de disproportionnalité pour la suicidalité (ROR 1,63) et les effets psychologiques (ROR 4,33) chez les utilisateurs de finastéride, plus marqué chez les patients jeunes et traités pour alopécie [37]. En mai 2025, après une réévaluation européenne, le PRAC de l'EMA a confirmé les idées suicidaires comme effet indésirable du finastéride 1 mg et 5 mg, avec une fréquence indéterminée, tout en maintenant que le rapport bénéfice-risque reste favorable dans toutes les indications approuvées. Pour le dutastéride, l'agence n'a pas trouvé de lien suffisant. Une carte patient est désormais incluse dans les boîtes de finastéride 1 mg [9].
+
+**Ma position de coach.** Je ne prescris rien, le choix vous appartient avec votre médecin. Mais je dis trois choses à mes clients. D'abord, la majorité des hommes tolère ce traitement sans problème, et prétendre le contraire est malhonnête. Ensuite, la minorité qui développe des symptômes existe vraiment, elle n'invente pas, et un suivi européen vient de l'acter officiellement. Enfin, la perte de cheveux est un problème esthétique, pas un problème de santé : le niveau de risque que vous acceptez pour ça est une décision personnelle, pas une décision médicale.
+
+Sous traitement, surveillez humeur et fonction sexuelle les trois premiers mois : l'EMA recommande d'arrêter le finastéride 1 mg et de consulter en cas de troubles de l'humeur [9].
+
+## Comment doser la DHT correctement
+
+Doser la DHT a du sens si vous avez des signes androgéniques forts sans explication (acné sévère, pilosité, prostate), si vous êtes sous traitement hormonal, ou si votre tableau ne colle pas avec une testostérone normale.
+
+**La méthode compte plus que le résultat.** Les immunodosages classiques surestiment largement la DHT par réaction croisée : quand on a comparé les deux méthodes sur les mêmes échantillons, les valeurs obtenues par spectrométrie de masse étaient nettement plus basses que celles du dosage radio-immunologique, précisément à cause de ce défaut de sélectivité [11]. **Demandez une LC-MS/MS** (chromatographie liquide couplée à la spectrométrie de masse). Sinon, votre résultat est une estimation.
+
+**Les valeurs de référence** établies par LC-MS/MS chez 113 hommes adultes sains : 0,47 à 2,65 nmol/L pour la DHT, et 9,2 à 33,7 nmol/L pour la testostérone totale [11]. Attention, ces bornes dépendent du laboratoire et de sa méthode : comparez toujours à l'intervalle imprimé sur votre propre feuille, jamais à celui d'un article.
+
+**Ce qu'il faut doser avec.** Une DHT isolée ne veut rien dire. Minimum : testostérone totale, SHBG, œstradiol. Le rapport DHT/testostérone vous renseigne sur l'intensité de la conversion, et la SHBG vous dit quelle part de votre testostérone est réellement disponible. Si votre tableau est métabolique, ajoutez glycémie à jeun, insuline et HbA1c, puisque l'insulinorésistance accompagne une activité 5AR plus élevée [16].
+
+**Conditions de prélèvement :** le matin, entre 7 h et 10 h, à jeun, idéalement deux dosages à quelques jours d'intervalle si le premier est limite. Pas au lendemain d'une nuit blanche.
+
+Dernier rappel : **la DHT sanguine ne vous dit pas ce qui se passe dans votre cuir chevelu ni dans votre prostate.** La concentration intratissulaire d'androgènes est largement indépendante des taux circulants [12]. Une DHT en haut de fourchette ne signifie pas que vous allez perdre vos cheveux, et une DHT basse ne vous protège pas.
+
+Dernière chose avant le plan d'action : beaucoup d'hommes qui s'intéressent à leur DHT regardent aussi du côté des peptides, pour la récupération, la peau ou les cheveux. Avant d'acheter quoi que ce soit, cadrez la question.
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+## Plan d'action
+
+**Étape 1 — Identifiez votre vraie question.** « Je perds mes cheveux » et « je me sens à plat » sont deux problèmes différents avec deux réponses différentes. La DHT est centrale pour le premier, quasiment hors sujet pour le second.
+
+**Étape 2 — Faites le bon bilan, une fois.** Testostérone totale, testostérone libre, SHBG, œstradiol, LH, et DHT en LC-MS/MS si le tableau le justifie. Ajoutez glycémie à jeun, insuline et HbA1c. Le matin, à jeun.
+
+**Étape 3 — Réglez d'abord ce qui est gratuit.** Si vous avez du gras abdominal en trop et une insuline à jeun élevée, c'est votre premier levier : l'activité 5AR suit l'insulinorésistance [16], et perdre du gras améliore tout le reste du tableau hormonal en même temps. Sommeil de 7 à 9 heures, déficit calorique raisonnable, entraînement en résistance 3 à 4 fois par semaine, alcool sous contrôle.
+
+**Étape 4 — Corrigez les vraies carences, oubliez les « bloqueurs naturels ».** Dosez votre zinc avant d'en prendre, et ne supplémentez que si vous êtes carencé. Saw palmetto et thé vert : aucun effet démontré chez l'homme [10]. Gardez votre argent.
+
+**Étape 5 — Si vous voulez agir sur la chute de cheveux, discutez des vraies options avec un dermatologue.** Le minoxidil topique (qui ne touche pas la DHT), le finastéride topique (effet local pour une exposition systémique bien moindre [22]), le finastéride oral, le dutastéride. Donnez six mois minimum avant de juger.
+
+**Étape 6 — Si vous prenez un inhibiteur, suivez-vous activement.** Humeur et fonction sexuelle les trois premiers mois. Prévenez votre médecin que votre PSA est abaissé par le traitement. Revoyez la décision chaque année.
+
+> **Travailler avec moi**
+>
+> Un bilan hormonal ne vaut que par ce qu'on en fait : l'entraînement, la nutrition, le sommeil et la composition corporelle qui déplacent réellement vos marqueurs. C'est ce que je construis avec vous, sur vos chiffres et votre vie réelle, pas sur un protocole générique.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## FAQ : DHT et 5-alpha-réductase
+
+### La DHT fait-elle perdre les cheveux chez tout le monde ?
+
+Non. La DHT ne déclenche la miniaturisation que dans des follicules génétiquement sensibles aux androgènes, essentiellement sur la ligne frontale et le vertex. Deux hommes avec la même DHT peuvent avoir l'un une chevelure intacte à 50 ans et l'autre une calvitie avancée à 25. C'est la sensibilité du follicule qui décide, pas le taux sanguin.
+
+### Faut-il de la DHT pour prendre du muscle ?
+
+Pas vraiment : pour l'hypertrophie, la DHT est remplaçable. Dans l'essai randomisé de Bhasin, bloquer la conversion avec du dutastéride n'a pas réduit le gain de masse maigre ni de force sous testostérone [4]. Dans le muscle, la testostérone agit directement sans avoir besoin d'être convertie.
+
+### La créatine fait-elle tomber les cheveux ?
+
+Il existe une seule étude, sur 20 rugbymen, montrant une hausse de 56 % de la DHT après une semaine de charge [18]. Elle n'a jamais été répliquée et aucune étude n'a mesuré de perte de cheveux attribuable à la créatine ; la revue de l'ISSN sur le sujet rappelle que toute la rumeur vient de ce seul travail [25]. Si ça vous inquiète, faites une pause de trois mois et observez : vous ne perdrez quasiment rien en performance.
+
+### Le saw palmetto remplace-t-il le finastéride ?
+
+Non. La revue Cochrane 2023, 27 études et 4 656 participants, conclut que le Serenoa repens seul n'apporte peu ou pas de bénéfice sur les symptômes urinaires, avec un niveau de preuve élevé [10]. Un essai américain qui a triplé la dose standard pendant 72 semaines n'a rien trouvé non plus [27].
+
+### Quelle est la différence entre finastéride et dutastéride ?
+
+Le finastéride cible surtout l'isoforme de type 2 et fait baisser la DHT sanguine d'environ 70 %. Le dutastéride bloque les types 1 et 2 et la fait chuter de 95 % environ [5]. Le dutastéride est un peu plus efficace sur les cheveux [7], mais son blocage du type 1 touche aussi le métabolisme : une étude sur trois mois a montré une baisse de sensibilité à l'insuline et une hausse de 1,6 % de la masse grasse, absentes sous finastéride [24].
+
+## Le verdict
+
+La DHT n'est ni le carburant secret de la performance ni l'ennemi public numéro un. C'est une hormone locale, indispensable à la prostate, à la peau et à la pilosité, remplaçable pour le muscle. Deux leviers sérieux pour agir dessus : votre composition corporelle et votre sensibilité à l'insuline, ou les médicaments sur ordonnance avec leurs bénéfices et leurs risques chiffrés. Entre les deux, le rayon des bloqueurs naturels est vide. Faites le bon bilan, avec la bonne méthode, et décidez sur des chiffres plutôt que sur des forums.
+
+## À lire aussi
+
+- [Testostérone : ce qui la fait monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser)
+- [Œstrogènes et aromatase chez l'homme](/blog/oestrogenes-aromatase-homme)
+- [SHBG chez l'homme : interpréter son résultat](/blog/shbg-homme-interpreter-son-resultat)
+- [Testostérone basse : comment lire son bilan sanguin](/blog/testosterone-basse-lire-son-bilan-sanguin)
+
+## Références
+
+1. Russell DW, Wilson JD. Steroid 5 alpha-reductase: two genes/two enzymes. *Annu Rev Biochem.* 1994;63:25-61. [doi:10.1146/annurev.bi.63.070194.000325](https://doi.org/10.1146/annurev.bi.63.070194.000325)
+2. Azzouni F, Godoy A, Li Y, Mohler J. The 5 alpha-reductase isozyme family: a review of basic biology and their role in human diseases. *Adv Urol.* 2012;2012:530121. [doi:10.1155/2012/530121](https://doi.org/10.1155/2012/530121)
+3. Cantagrel V, Lefeber DJ, Ng BG, et al. SRD5A3 is required for converting polyprenol to dolichol and is mutated in a congenital glycosylation disorder. *Cell.* 2010;142(2):203-217. [doi:10.1016/j.cell.2010.06.001](https://doi.org/10.1016/j.cell.2010.06.001)
+4. Bhasin S, Travison TG, Storer TW, et al. Effect of testosterone supplementation with and without a dual 5α-reductase inhibitor on fat-free mass in men with suppressed testosterone production: a randomized controlled trial. *JAMA.* 2012;307(9):931-939. [doi:10.1001/jama.2012.227](https://doi.org/10.1001/jama.2012.227)
+5. Clark RV, Hermann DJ, Cunningham GR, et al. Marked suppression of dihydrotestosterone in men with benign prostatic hyperplasia by dutasteride, a dual 5alpha-reductase inhibitor. *J Clin Endocrinol Metab.* 2004;89(5):2179-2184. [doi:10.1210/jc.2003-030330](https://doi.org/10.1210/jc.2003-030330)
+6. Olsen EA, Hordinsky M, Whiting D, et al. The importance of dual 5alpha-reductase inhibition in the treatment of male pattern hair loss: results of a randomized placebo-controlled study of dutasteride versus finasteride. *J Am Acad Dermatol.* 2006;55(6):1014-1023. [doi:10.1016/j.jaad.2006.05.007](https://doi.org/10.1016/j.jaad.2006.05.007)
+7. Gupta AK, Venkataraman M, Talukder M, Bamimore MA. Relative efficacy of minoxidil and the 5-α reductase inhibitors in androgenetic alopecia treatment of male patients: a network meta-analysis. *JAMA Dermatol.* 2022;158(3):266-274. [doi:10.1001/jamadermatol.2021.5743](https://doi.org/10.1001/jamadermatol.2021.5743)
+8. Corona G, Tirabassi G, Santi D, et al. Sexual dysfunction in subjects treated with inhibitors of 5α-reductase for benign prostatic hyperplasia: a comprehensive review and meta-analysis. *Andrology.* 2017;5(4):671-678. [doi:10.1111/andr.12353](https://doi.org/10.1111/andr.12353)
+9. European Medicines Agency. Measures to minimise risk of suicidal thoughts with finasteride and dutasteride medicines. 8 mai 2025. [ema.europa.eu](https://www.ema.europa.eu/en/news/measures-minimise-risk-suicidal-thoughts-finasteride-dutasteride-medicines)
+10. Franco JV, Trivisonno L, Sgarbossa NJ, et al. Serenoa repens for the treatment of lower urinary tract symptoms due to benign prostatic enlargement. *Cochrane Database Syst Rev.* 2023;6(6):CD001423. [doi:10.1002/14651858.CD001423.pub4](https://doi.org/10.1002/14651858.CD001423.pub4)
+11. Shiraishi S, Lee PW, Leung A, et al. Simultaneous measurement of serum testosterone and dihydrotestosterone by liquid chromatography-tandem mass spectrometry. *Clin Chem.* 2008;54(11):1855-1863. [doi:10.1373/clinchem.2008.103846](https://doi.org/10.1373/clinchem.2008.103846)
+12. Swerdloff RS, Dudley RE, Page ST, Wang C, Salameh WA. Dihydrotestosterone: biochemistry, physiology, and clinical implications of elevated blood levels. *Endocr Rev.* 2017;38(3):220-254. [doi:10.1210/er.2016-1067](https://doi.org/10.1210/er.2016-1067)
+13. Imperato-McGinley J, Guerrero L, Gautier T, Peterson RE. Steroid 5alpha-reductase deficiency in man: an inherited form of male pseudohermaphroditism. *Science.* 1974;186(4170):1213-1215. [doi:10.1126/science.186.4170.1213](https://doi.org/10.1126/science.186.4170.1213)
+14. Thiboutot D, Harris G, Iles V, et al. Activity of the type 1 5 alpha-reductase exhibits regional differences in isolated sebaceous glands and whole skin. *J Invest Dermatol.* 1995;105(2):209-214. [doi:10.1111/1523-1747.ep12317162](https://doi.org/10.1111/1523-1747.ep12317162)
+15. Uemura M, Tamura K, Chung S, et al. Novel 5 alpha-steroid reductase (SRD5A3, type-3) is overexpressed in hormone-refractory prostate cancer. *Cancer Sci.* 2008;99(1):81-86. [doi:10.1111/j.1349-7006.2007.00656.x](https://doi.org/10.1111/j.1349-7006.2007.00656.x)
+16. Tomlinson JW, Finney J, Gay C, et al. Impaired glucose tolerance and insulin resistance are associated with increased adipose 11beta-hydroxysteroid dehydrogenase type 1 expression and elevated hepatic 5alpha-reductase activity. *Diabetes.* 2008;57(10):2652-2660. [doi:10.2337/db08-0495](https://doi.org/10.2337/db08-0495)
+17. Feldman HA, Longcope C, Derby CA, et al. Age trends in the level of serum testosterone and other hormones in middle-aged men: longitudinal results from the Massachusetts male aging study. *J Clin Endocrinol Metab.* 2002;87(2):589-598. [doi:10.1210/jcem.87.2.8201](https://doi.org/10.1210/jcem.87.2.8201)
+18. van der Merwe J, Brooks NE, Myburgh KH. Three weeks of creatine monohydrate supplementation affects dihydrotestosterone to testosterone ratio in college-aged rugby players. *Clin J Sport Med.* 2009;19(5):399-404. [doi:10.1097/JSM.0b013e3181b8b52f](https://doi.org/10.1097/JSM.0b013e3181b8b52f)
+19. Om AS, Chung KW. Dietary zinc deficiency alters 5 alpha-reduction and aromatization of testosterone and androgen and estrogen receptors in rat liver. *J Nutr.* 1996;126(4):842-848. [doi:10.1093/jn/126.4.842](https://doi.org/10.1093/jn/126.4.842)
+20. Liao S, Hiipakka RA. Selective inhibition of steroid 5 alpha-reductase isozymes by tea epicatechin-3-gallate and epigallocatechin-3-gallate. *Biochem Biophys Res Commun.* 1995;214(3):833-838. [doi:10.1006/bbrc.1995.2362](https://doi.org/10.1006/bbrc.1995.2362)
+21. Hiipakka RA, Zhang HZ, Dai W, Dai Q, Liao S. Structure-activity relationships for inhibition of human 5alpha-reductases by polyphenols. *Biochem Pharmacol.* 2002;63(6):1165-1176. [doi:10.1016/s0006-2952(02)00848-1](https://doi.org/10.1016/s0006-2952(02)00848-1)
+22. Piraccini BM, Blume-Peytavi U, Scarci F, et al. Efficacy and safety of topical finasteride spray solution for male androgenetic alopecia: a phase III, randomized, controlled clinical trial. *J Eur Acad Dermatol Venereol.* 2022;36(2):286-294. [doi:10.1111/jdv.17738](https://doi.org/10.1111/jdv.17738)
+23. Fassnacht M, Schlenz N, Schneider SB, et al. Beyond adrenal and ovarian androgen generation: increased peripheral 5 alpha-reductase activity in women with polycystic ovary syndrome. *J Clin Endocrinol Metab.* 2003;88(6):2760-2766. [doi:10.1210/jc.2002-021875](https://doi.org/10.1210/jc.2002-021875)
+24. Upreti R, Hughes KA, Livingstone DE, et al. 5α-reductase type 1 modulates insulin sensitivity in men. *J Clin Endocrinol Metab.* 2014;99(8):E1397-E1406. [doi:10.1210/jc.2014-1395](https://doi.org/10.1210/jc.2014-1395)
+25. Antonio J, Candow DG, Forbes SC, et al. Common questions and misconceptions about creatine supplementation: what does the scientific evidence really show? *J Int Soc Sports Nutr.* 2021;18(1):13. [doi:10.1186/s12970-021-00412-w](https://doi.org/10.1186/s12970-021-00412-w)
+26. Prasad AS, Mantzoros CS, Beck FW, Hess JW, Brewer GJ. Zinc status and serum testosterone levels of healthy adults. *Nutrition.* 1996;12(5):344-348. [doi:10.1016/s0899-9007(96)80058-x](https://doi.org/10.1016/s0899-9007(96)80058-x)
+27. Barry MJ, Meleth S, Lee JY, et al. Effect of increasing doses of saw palmetto extract on lower urinary tract symptoms: a randomized trial. *JAMA.* 2011;306(12):1344-1351. [doi:10.1001/jama.2011.1364](https://doi.org/10.1001/jama.2011.1364)
+28. Rossi A, Mari E, Scarno M, et al. Comparative effectiveness of finasteride vs Serenoa repens in male androgenetic alopecia: a two-year study. *Int J Immunopathol Pharmacol.* 2012;25(4):1167-1173. [doi:10.1177/039463201202500435](https://doi.org/10.1177/039463201202500435)
+29. Kaufman KD, Olsen EA, Whiting D, et al. Finasteride in the treatment of men with androgenetic alopecia. *J Am Acad Dermatol.* 1998;39(4 Pt 1):578-589. [doi:10.1016/s0190-9622(98)70007-6](https://doi.org/10.1016/s0190-9622(98)70007-6)
+30. Rossi A, Cantisani C, Scarnò M, et al. Finasteride, 1 mg daily administration on male androgenetic alopecia in different age groups: 10-year follow-up. *Dermatol Ther.* 2011;24(4):455-461. [doi:10.1111/j.1529-8019.2011.01441.x](https://doi.org/10.1111/j.1529-8019.2011.01441.x)
+31. McConnell JD, Roehrborn CG, Bautista OM, et al. The long-term effect of doxazosin, finasteride, and combination therapy on the clinical progression of benign prostatic hyperplasia. *N Engl J Med.* 2003;349(25):2387-2398. [doi:10.1056/NEJMoa030656](https://doi.org/10.1056/NEJMoa030656)
+32. Thompson IM, Goodman PJ, Tangen CM, et al. The influence of finasteride on the development of prostate cancer. *N Engl J Med.* 2003;349(3):215-224. [doi:10.1056/NEJMoa030660](https://doi.org/10.1056/NEJMoa030660)
+33. Goodman PJ, Tangen CM, Darke AK, et al. Long-term effects of finasteride on prostate cancer mortality. *N Engl J Med.* 2019;380(4):393-394. [doi:10.1056/NEJMc1809961](https://doi.org/10.1056/NEJMc1809961)
+34. Andriole GL, Bostwick DG, Brawley OW, et al. Effect of dutasteride on the risk of prostate cancer. *N Engl J Med.* 2010;362(13):1192-1202. [doi:10.1056/NEJMoa0908127](https://doi.org/10.1056/NEJMoa0908127)
+35. Irwig MS, Kolukula S. Persistent sexual side effects of finasteride for male pattern hair loss. *J Sex Med.* 2011;8(6):1747-1753. [doi:10.1111/j.1743-6109.2011.02255.x](https://doi.org/10.1111/j.1743-6109.2011.02255.x)
+36. Melcangi RC, Santi D, Spezzano R, et al. Neuroactive steroid levels and psychiatric and andrological features in post-finasteride patients. *J Steroid Biochem Mol Biol.* 2017;171:229-235. [doi:10.1016/j.jsbmb.2017.04.003](https://doi.org/10.1016/j.jsbmb.2017.04.003)
+37. Nguyen DD, Marchese M, Cone EB, et al. Investigation of suicidality and psychological adverse events in patients treated with finasteride. *JAMA Dermatol.* 2021;157(1):35-42. [doi:10.1001/jamadermatol.2020.3385](https://doi.org/10.1001/jamadermatol.2020.3385)
+`,
+  },
+  {
+    id: "161",
+    slug: "erections-matinales-dysfonction-erectile",
+    title: "Érections matinales et dysfonction érectile : ce qu'elles disent de votre santé, et ce qui marche vraiment",
+    seoTitle: "Érections matinales et dysfonction érectile : le guide",
+    excerpt: "Des érections matinales qui disparaissent ne sont pas qu'un sujet de chambre à coucher : c'est souvent le premier signal d'un problème vasculaire, métabolique ou hormonal. Voici comment lire ce signal et quoi faire, dans l'ordre.",
+    metaDescription: "Érections matinales en baisse, dysfonction érectile : mécanisme, causes (sommeil, glycémie, hormones, stress), bilan utile et solutions selon les preuves.",
+    category: "hormones",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "18 min",
+    image: "/images/blog/erections-matinales-dysfonction-erectile/erections-matinales-dysfonction-erectile-hero.webp",
+    content: `# Érections matinales et dysfonction érectile : ce qu'elles disent de votre santé, et ce qui marche vraiment
+
+![Homme qui court sur une piste d'athlétisme au lever du soleil, le sport étant l'un des leviers les mieux prouvés contre la dysfonction érectile](/images/blog/erections-matinales-dysfonction-erectile/erections-matinales-dysfonction-erectile-hero.webp)
+
+Peu d'hommes en parlent, mais beaucoup le remarquent : les érections du matin se font plus rares, ou moins fermes. Puis, un soir, ça ne suit pas. On met ça sur le compte de la fatigue, du stress, de l'âge. Parfois c'est vrai. Souvent, c'est un message que le corps envoie bien avant les autres.
+
+Le pénis est irrigué par des artères très fines. Quand le réseau vasculaire commence à s'abîmer (tabac, glycémie qui dérive, tension, sédentarité), c'est souvent là que ça se voit en premier, avant le cœur. Dans les grandes études, la dysfonction érectile précède les accidents cardiovasculaires de plusieurs années. C'est pour ça que je la traite comme un indicateur de santé, pas comme un problème de performance.
+
+Dans cet article : comment fonctionne une érection, pourquoi les érections nocturnes et matinales sont un excellent témoin, les causes réelles dans l'ordre de fréquence, le bilan à faire, ce qui aide avec le niveau de preuve, et la place des traitements médicaux.
+
+> **L'essentiel en 30 secondes**
+>
+> - Entre 40 et 70 ans, **52 %** des hommes ont un trouble de l'érection, au moins léger. Et **1 patient sur 4** qui consulte pour la première fois a moins de 40 ans [3][4].
+> - Une dysfonction érectile augmente le risque cardiovasculaire d'environ **48 %**, indépendamment des facteurs classiques [8]. Avant 50 ans, c'est un signal d'alerte majeur [7].
+> - Des **érections matinales** régulières montrent que nerfs, vaisseaux et hormones fonctionnent. Leur disparition fait partie des 3 symptômes sexuels les plus liés à une testostérone basse [9].
+> - L'apnée du sommeil, le diabète (plus d'**1 diabétique sur 2** touché) et le tabac (**+51 %** de risque chez les fumeurs) font partie des causes les plus fréquentes [11][13][14].
+> - Le sport fait gagner en moyenne **3,9 points** sur le score d'érection (IIEF). Perdre du poids rend une érection normale à environ **1 homme obèse sur 3** [21][22].
+> - Les médicaments de type iPDE5 sont efficaces et bien tolérés, mais ils se prescrivent après un bilan : ils masquent le symptôme sans traiter la cause [18][30].
+
+## Comment fonctionne une érection : la version simple
+
+Une érection, c'est une affaire de plomberie pilotée par l'électricité. Le cerveau et la moelle épinière envoient un signal par les nerfs du petit bassin. Ce signal déclenche une cascade chimique dans le pénis, qui fait entrer beaucoup de sang et l'empêche de ressortir [1].
+
+### Le trio NO, GMPc, PDE5
+
+Voici la cascade, étape par étape :
+
+1. **Le signal.** Une stimulation (toucher, image, pensée) active les centres nerveux. Dans le cerveau, la dopamine et l'ocytocine poussent dans le sens de l'érection, la sérotonine peut freiner ou faciliter selon les circuits [1].
+2. **Le monoxyde d'azote (NO).** Les nerfs du pénis libèrent du NO, complété par celui produit par la paroi interne des vaisseaux, l'endothélium. Le NO d'origine nerveuse est considéré comme le facteur le plus important du relâchement des corps caverneux [1].
+3. **Le GMPc.** Le NO fait fabriquer un messager, le GMPc, dans les cellules musculaires lisses du pénis.
+4. **Le relâchement.** Le GMPc fait se relâcher ces muscles lisses. Les artères s'ouvrent, les corps caverneux (deux cylindres spongieux) se remplissent.
+5. **Le verrouillage.** En gonflant, les corps caverneux écrasent les petites veines contre leur enveloppe. Le sang entre et ne ressort presque plus : l'érection tient.
+
+En face, il y a un frein permanent. La noradrénaline, le messager du stress, contracte ces mêmes muscles lisses [1]. Et une enzyme, la **PDE5**, détruit le GMPc en continu. C'est elle que bloquent les médicaments de type sildénafil ou tadalafil : ils ne créent pas l'érection, ils empêchent le frein de l'éteindre trop vite.
+
+Ce que ça change pour vous : une érection demande à la fois un bon signal nerveux, un endothélium capable de produire du NO, des artères assez larges et un tissu en bon état. Si un seul maillon lâche, tout lâche. Le stress, lui, appuie directement sur le frein.
+
+![Schéma de la chaîne de l'érection : signal nerveux, libération de NO, hausse du GMPc, relâchement musculaire et remplissage, avec ce qui peut casser chaque maillon](/images/blog/erections-matinales-dysfonction-erectile/erections-matinales-dysfonction-erectile-schema-1.webp)
+
+### Pourquoi le stress coupe tout
+
+L'adrénaline et la noradrénaline sont faites pour fuir ou se battre, pas pour faire l'amour. En situation d'anxiété, le système nerveux sympathique prend la main et contracte les muscles lisses du pénis [1]. C'est le mécanisme de l'anxiété de performance : un échec, la peur que ça recommence, et le stress suffit à reproduire l'échec. Le cercle est très rapide à s'installer, y compris chez un homme dont les vaisseaux sont parfaits.
+
+## Érections nocturnes et matinales : votre test gratuit
+
+Pendant le sommeil paradoxal, la phase des rêves, un homme en bonne santé a des érections involontaires, plusieurs fois par nuit. Elles sont si régulières et si indépendantes de la volonté que les urologues les ont longtemps enregistrées pour faire la différence entre une cause psychologique et une cause physique [2]. L'érection du matin, c'est simplement la dernière de la nuit : vous vous réveillez pendant ou juste après une phase de sommeil paradoxal.
+
+Ce que ça vous apprend :
+
+| Situation | Ce que ça suggère |
+|---|---|
+| Érections matinales fréquentes, mais difficultés avec un ou une partenaire | La « machine » fonctionne. Piste psychologique, relationnelle ou situationnelle en premier (anxiété, fatigue, alcool, contexte) |
+| Érections matinales en nette baisse, en même temps que les difficultés au lit | Piste physique à explorer : vaisseaux, glycémie, hormones, sommeil, médicaments |
+| Érections matinales en baisse + libido en baisse | Penser testostérone (et prolactine) en priorité [9] |
+| Baisse progressive sur des mois, chez un fumeur, sédentaire ou en surpoids | Piste vasculaire et métabolique : bilan cardiovasculaire indispensable |
+
+Ce n'est pas un test parfait. Une nuit courte, un réveil qui sonne en plein sommeil profond, de l'alcool la veille : les érections matinales varient d'un jour à l'autre. Ce qui compte, c'est la tendance sur plusieurs semaines.
+
+Le lien avec la testostérone est solide. Dans l'étude européenne EMAS, qui a suivi 3 369 hommes de 40 à 79 ans, trois symptômes sexuels étaient liés de façon cohérente à une testostérone basse : **la rareté des érections matinales, la baisse du désir et la dysfonction érectile**. La définition retenue de l'hypogonadisme lié à l'âge : ces trois symptômes, avec une testostérone totale sous 11 nmol/L et une testostérone libre sous 220 pmol/L [9]. Et dans une méta-analyse d'essais contrôlés, un traitement par testostérone augmentait le nombre d'érections nocturnes chez les hommes dont la testostérone de départ était basse (sous 12 nmol/L en moyenne), mais n'améliorait pas l'érection chez ceux qui avaient une testostérone normale [10].
+
+Ce que ça change pour vous : la testostérone compte pour les érections nocturnes et pour le désir. Mais si votre testostérone est normale, en rajouter ne règlera pas un problème d'érection.
+
+## Le pénis, sentinelle du cœur
+
+C'est la partie que je veux que vous reteniez. Les artères du pénis sont plus petites que les artères coronaires. Une même plaque d'athérome, qui ne gêne pas encore le cœur, peut déjà réduire le débit dans le pénis. C'est l'hypothèse de la « taille des artères » proposée par une équipe italienne : les hommes qui ont une maladie coronaire se plaignent souvent de troubles de l'érection, alors que l'inverse est moins fréquent, parce que l'érection lâche en premier [5].
+
+Les chiffres vont dans ce sens :
+
+- Dans un essai qui a suivi 9 457 hommes de 55 ans et plus, l'apparition d'une dysfonction érectile augmentait de **25 %** le risque d'événement cardiovasculaire ensuite. En comptant toutes les dysfonctions érectiles (déjà présentes ou nouvelles), le risque montait de **45 %**, un ordre de grandeur comparable au tabagisme actif ou à un antécédent familial d'infarctus [6].
+- Une méta-analyse de 12 cohortes (36 744 hommes) trouve un risque augmenté de **48 %** pour les maladies cardiovasculaires, de **46 %** pour les maladies coronaires, de **35 %** pour l'AVC et de **19 %** pour la mortalité toutes causes, indépendamment des facteurs de risque classiques [8].
+- L'âge change tout. Dans une cohorte américaine, les hommes de 40 à 49 ans avec une dysfonction érectile avaient **48,5** nouveaux cas de maladie coronaire pour 1 000 personnes-années, contre **0,9** chez ceux du même âge sans trouble. Après 70 ans, la différence devenait faible [7].
+
+Ce que ça change pour vous : à 35 ou 45 ans, une dysfonction érectile qui s'installe sans raison évidente mérite un bilan cardiovasculaire complet (tension, glycémie, lipides, tour de taille, tabac). Pas pour vous faire peur, mais parce que vous avez peut-être plusieurs années d'avance pour corriger le tir, et que ce qui répare les artères répare aussi l'érection.
+
+## Les causes, dans l'ordre où je les cherche
+
+La dysfonction érectile est rarement due à une seule chose. Dans l'étude de Massachusetts, l'âge était le facteur le plus fort, puis venaient les maladies cardiaques, l'hypertension, le diabète, leurs traitements, la dépression et la colère, avec un HDL-cholestérol bas comme marqueur associé [3]. Chez les moins de 40 ans qui consultent, on trouve moins de maladies, mais plus de tabac et de drogues, et presque la moitié ont pourtant une forme sévère [4].
+
+### 1. Le sommeil et l'apnée du sommeil
+
+Le sommeil fabrique vos érections nocturnes et une bonne partie de votre testostérone. Une semaine à 5 heures par nuit a suffi à faire baisser la testostérone de jour de 10 à 15 % chez des hommes jeunes en bonne santé [12].
+
+L'apnée obstructive du sommeil est la cause que l'on rate le plus. Une revue de 28 études conclut à une association nette entre apnée et dysfonction érectile [11]. Les signes : ronflements forts, pauses respiratoires remarquées par votre partenaire, réveils fréquents pour uriner, fatigue au réveil malgré 8 heures au lit, tour de cou large. L'apnée coche toutes les cases : manque d'oxygène la nuit, tension qui monte, sommeil paradoxal haché, testostérone qui baisse.
+
+### 2. La glycémie et l'insuline
+
+Le sucre en excès abîme l'endothélium et les petits nerfs. Une méta-analyse de 145 études (88 577 hommes) trouve une dysfonction érectile chez **52,5 %** des diabétiques, avec un risque **3,6 fois plus élevé** que chez les non-diabétiques [13]. Et ça commence bien avant le diagnostic de diabète : la résistance à l'insuline, le gras abdominal et une glycémie à jeun qui dérive abîment déjà les vaisseaux. Un tour de taille qui grossit est un signal à prendre au sérieux.
+
+### 3. Les vaisseaux : tension, cholestérol, tabac, sédentarité
+
+Tout ce qui abîme les artères abîme l'érection. Les fumeurs actuels ont **51 %** de risque en plus de dysfonction érectile, les anciens fumeurs **29 %** [14]. L'activité physique protège, avec un effet dose : plus on bouge, moins le risque est élevé [15]. L'hypertension compte aussi, et certains de ses traitements peuvent jouer, ce qui est à voir avec votre médecin plutôt qu'à arrêter seul [18].
+
+### 4. Les hormones
+
+La testostérone basse se manifeste surtout par la baisse du désir et des érections nocturnes [9]. Une prolactine trop haute coupe surtout le désir, avec un effet plus limité sur l'érection. Une thyroïde déréglée peut aussi jouer. Pour le détail de ce qui fait monter ou baisser la testostérone, j'ai un article complet : [Testostérone : ce qui la fait monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser). Et pour la prolactine : [Prolactine élevée chez l'homme : comment la faire baisser](/blog/prolactine-elevee-homme-comment-baisser).
+
+### 5. L'anxiété de performance et le contexte
+
+Chez l'homme jeune sans facteur de risque, c'est la cause la plus fréquente. Le signe typique : érections matinales et masturbation sans problème, difficultés avec un ou une partenaire, surtout les premières fois ou après un échec. La dépression et la colère sont d'ailleurs associées à plus de dysfonction érectile [3], et le stress chronique ou les conflits de couple vont dans le même sens. L'éjaculation précoce entretient souvent cette anxiété, et les deux sont plus souvent associées chez les jeunes [4]. Si c'est votre cas, lisez aussi [Éjaculation précoce : les solutions qui marchent](/blog/ejaculation-precoce-solutions).
+
+### 6. Le porno : ce que disent vraiment les études
+
+Le sujet revient sans arrêt. Les données sont plus nuancées que les forums :
+
+- Dans deux grandes enquêtes européennes (près de 4 000 hommes), la fréquence de consommation de porno n'était pas un facteur de risque significatif de troubles de l'érection, du désir ou de l'orgasme [16].
+- Une étude sur trois échantillons, dont un suivi sur un an, ne trouve pas de lien entre la consommation elle-même et la dysfonction érectile. En revanche, les hommes qui jugent eux-mêmes leur consommation **problématique** rapportent plus souvent des troubles, sans que les auteurs puissent établir de lien de cause à effet [17].
+
+Ma lecture : le porno n'est probablement pas la cause « épidémique » qu'on lui prête. Mais si vous avez l'impression de ne plus contrôler votre consommation, que vous avez besoin de contenus de plus en plus intenses ou que vous n'arrivez à jouir qu'avec un écran, ça mérite qu'on s'en occupe, ne serait-ce que pour la culpabilité et l'anxiété que ça génère. Si votre problème est surtout de mettre très longtemps à jouir, voyez [Orgasme retardé et période réfractaire](/blog/orgasme-retarde-periode-refractaire).
+
+### 7. L'alcool
+
+Le lien est en courbe. Une méta-analyse de 89 études trouve qu'une consommation modérée est associée à moins de dysfonction érectile que l'abstinence, alors que les fortes consommations vont dans l'autre sens [15]. Attention à ne pas en faire un conseil : ce type d'étude observe des associations, et les buveurs modérés ont souvent un meilleur niveau de vie et de santé. Ce qui est sûr, c'est que beaucoup d'alcool le soir même freine l'érection, et que l'alcool chronique abîme sommeil, foie et testostérone.
+
+### 8. Les médicaments et les substances
+
+Plusieurs familles de médicaments peuvent jouer : certains antidépresseurs (surtout sur le désir et l'orgasme), certains antihypertenseurs, les traitements hormonaux de la prostate, les inhibiteurs de la 5-alpha-réductase comme le finastéride, certains antipsychotiques. Les recommandations demandent de les passer en revue systématiquement [18][19]. N'arrêtez jamais un traitement de vous-même : dans la plupart des cas, il existe une alternative à discuter avec votre médecin.
+
+Côté salle, les stéroïdes anabolisants méritent une mention : à l'arrêt, l'axe hormonal peut rester éteint des mois, avec désir et érections en berne. C'est une cause fréquente chez les pratiquants, souvent cachée par honte.
+
+| Cause | Indice typique | Ce que je vérifie |
+|---|---|---|
+| Anxiété de performance | Érections matinales normales, échec en situation | Contexte, histoire, éjaculation précoce associée |
+| Apnée du sommeil | Ronflements, fatigue au réveil, surpoids | Questionnaire, avis médical, enregistrement du sommeil |
+| Glycémie / insuline | Gras abdominal, fatigue après les repas | Glycémie à jeun, HbA1c, insuline à jeun |
+| Vasculaire | Tabac, tension, sédentarité, plus de 40 ans | Tension, bilan lipidique, avis cardio si besoin |
+| Hormonale | Désir bas, érections nocturnes rares | Testostérone totale et libre, SHBG, LH, prolactine, TSH |
+| Médicaments | Début des troubles après un nouveau traitement | Liste complète avec le médecin |
+
+## Le bilan à faire
+
+Les recommandations européennes et américaines vont dans le même sens : un interrogatoire complet, un examen, et une prise de sang ciblée [18][19]. Voici le bilan que je trouve utile dans la vraie vie :
+
+| Examen | Pourquoi |
+|---|---|
+| Glycémie à jeun et HbA1c | Diabète et pré-diabète, causes fréquentes et souvent ignorées |
+| Bilan lipidique (LDL, HDL, triglycérides) | Risque vasculaire |
+| Tension artérielle (plusieurs mesures) | L'hypertension abîme les artères du pénis avant de se faire sentir |
+| Testostérone totale, le matin à jeun, à refaire si basse | Hypogonadisme, surtout si désir et érections matinales baissent [9] |
+| SHBG et testostérone libre (calculée) | Une testostérone totale « normale » peut cacher une libre basse |
+| LH, FSH | Savoir si le problème vient des testicules ou du cerveau |
+| Prolactine | Surtout si le désir est très bas |
+| TSH | Thyroïde |
+| Tour de taille, poids | Gras viscéral, résistance à l'insuline |
+
+À cela, j'ajoute des questions simples : ronflez-vous, vous réveillez-vous fatigué, combien d'heures dormez-vous vraiment, fumez-vous, quels médicaments ou produits prenez-vous ?
+
+Quand consulter rapidement : douleur, courbure nouvelle du pénis, dysfonction brutale après un traumatisme, troubles urinaires associés, ou douleur thoracique à l'effort. Dans ce dernier cas, c'est le cœur qui passe en premier.
+
+> **Faites lire votre bilan sanguin**
+>
+> Si vos érections matinales ont baissé, je lis votre prise de sang avec vous : testostérone totale et libre, SHBG, œstradiol, prolactine, thyroïde, glycémie et lipides. Je vous dis ce qui coince et ce qu'il faut corriger en priorité, avec le médecin dans la boucle quand c'est nécessaire.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+## Ce qui aide, avec le niveau de preuve
+
+Je classe les leviers par niveau de preuve. Les premiers traitent la cause, les derniers ne font qu'aider à la marge.
+
+### Le sport : preuve solide
+
+C'est le levier le mieux documenté après les médicaments. Une méta-analyse de 7 essais (478 hommes atteints de dysfonction érectile) trouve un gain moyen de **3,85 points** sur le score d'érection IIEF avec l'activité physique, surtout avec du cardio d'intensité modérée à soutenue [22]. Une autre revue propose une dose concrète : **40 minutes de cardio modéré à soutenu, 4 fois par semaine**, soit environ 160 minutes par semaine pendant 6 mois, chez les hommes sédentaires, en surpoids, hypertendus ou cardiaques [23].
+
+Côté salle, la musculation est utile pour la composition corporelle et la sensibilité à l'insuline, mais pour l'érection, c'est le cardio qui a le plus de preuves. Mon conseil : gardez vos séances de force, et ajoutez 3 à 4 séances de cardio par semaine, dont une partie en zone 2 (vous pouvez parler, mais pas chanter) et une ou deux plus soutenues. Les exercices du plancher pelvien ont aussi été testés dans certains essais de la méta-analyse [22], ils sont simples à ajouter.
+
+### La perte de gras : preuve solide chez l'homme en surpoids
+
+Dans un essai italien, 110 hommes obèses avec une dysfonction érectile ont été suivis 2 ans. Le groupe accompagné est passé d'un IMC de 36,9 à 31,2 et de 48 à 195 minutes d'activité par semaine. Son score d'érection est passé de 13,9 à 17. Surtout, **17 hommes sur 55** ont retrouvé une fonction érectile normale, contre **3** dans le groupe témoin [21]. Une méta-analyse d'essais sur le mode de vie et les facteurs de risque cardiovasculaire confirme un gain significatif [20].
+
+La perte de gras agit sur plusieurs maillons à la fois : endothélium, inflammation, insuline, testostérone (le tissu adipeux transforme une partie de la testostérone en œstradiol), apnée du sommeil.
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+### L'alimentation de type méditerranéen : preuve correcte
+
+Chez des hommes avec un syndrome métabolique, deux ans de régime méditerranéen (fruits, légumes, oléagineux, céréales complètes, huile d'olive) ont amélioré la fonction de l'endothélium et l'inflammation. **13 hommes** du groupe ont retrouvé un score d'érection normal, contre **2** dans le groupe témoin [24]. Pas besoin d'un régime parfait : plus de végétaux, plus de poisson, moins d'ultra-transformé, et une assiette qui vous permet de perdre du gras si vous en avez à perdre.
+
+### Le sommeil : preuve indirecte mais logique
+
+Je n'ai pas d'essai qui montre qu'ajouter une heure de sommeil répare une érection. Mais le sommeil fabrique les érections nocturnes et la testostérone, et l'apnée est clairement associée à la dysfonction érectile [11][12]. Visez 7 à 9 heures, et si vous ronflez fort avec une fatigue chronique, faites dépister une apnée. C'est l'un des examens les plus rentables du bilan.
+
+### Le tabac : arrêter, sans discussion
+
+Le risque grimpe de 51 % chez les fumeurs actuels et reste de 29 % chez les anciens fumeurs [14]. Plus tôt vous arrêtez, plus vos artères ont le temps de récupérer.
+
+### Les compléments : de prometteur à inutile
+
+| Complément | Ce que montrent les études | Mon avis |
+|---|---|---|
+| **L-citrulline** | Petit essai en simple aveugle : à 1,5 g par jour pendant un mois, 50 % des hommes avec une dysfonction légère sont passés à une érection normale, contre 8,3 % sous placebo [25] | Intéressant pour les formes légères, très bien toléré, moins efficace qu'un iPDE5. Elle se transforme en arginine dans le corps, mieux que l'arginine elle-même [25] |
+| **L-arginine** | Méta-analyse de 10 essais (540 hommes) : à 1,5 à 5 g par jour, amélioration nette dans les formes légères à modérées [26] | Preuve correcte mais essais petits et hétérogènes. La citrulline est souvent plus pratique |
+| **Arginine + pycnogénol** | Un essai sans placebo : 5 % de réponses avec l'arginine seule, 80 à 92,5 % en ajoutant du pycnogénol [27] | Résultat spectaculaire mais étude faible (40 hommes, pas de groupe placebo). À prendre avec prudence |
+| **Nitrates (betterave, légumes verts)** | Le corps transforme les nitrates en nitrites puis en NO, une voie alternative à l'arginine [28] | Mécanisme logique, mais pas d'essai solide sur l'érection. Bon pour l'alimentation en général |
+| **Ginseng rouge** | Revue Cochrane de 9 essais : effet très faible sur le score d'érection, preuves de faible certitude [29] | Ne comptez pas dessus |
+
+Pour la citrulline dans le contexte sportif, j'en parle en détail ici : [Citrulline malate : pump, endurance et dosage](/blog/citruline-malate-nitrique-oxyde-pump).
+
+Un mot sur les « boosters sexuels » vendus en ligne : certains contiennent des molécules médicamenteuses non déclarées, de la famille des iPDE5. C'est dangereux si vous prenez des dérivés nitrés pour le cœur. Restez sur des produits simples, d'une marque traçable.
+
+## Les traitements médicaux : efficaces, mais après le bilan
+
+Les inhibiteurs de la PDE5 (sildénafil, tadalafil, vardénafil, avanafil) sont le traitement de première intention de la dysfonction érectile dans les recommandations [18][19]. Une méta-analyse en réseau de 118 essais (31 195 hommes) confirme qu'ils sont tous plus efficaces que le placebo, avec un profil de tolérance proche entre les molécules. Le tadalafil et le vardénafil arrivaient en tête sur l'efficacité [30].
+
+Trois choses à savoir avant d'en parler à votre médecin :
+
+- **Ils ne créent pas le désir.** Ils renforcent la réponse à une stimulation. Sans désir ni stimulation, il ne se passe rien.
+- **Ils sont contre-indiqués avec les dérivés nitrés** (traitements de l'angine de poitrine, et les « poppers »), à cause du risque de chute brutale de tension. C'est pour ça qu'ils se prennent sur prescription, après un point sur votre cœur et vos traitements [18][19].
+- **Ils masquent le signal.** Si votre dysfonction érectile vient d'artères qui s'abîment, le comprimé vous rendra votre vie sexuelle, mais pas vos artères. Le bilan cardiovasculaire reste indispensable.
+
+Je ne donne pas de posologie : le choix de la molécule et de la dose dépend de votre santé, de vos traitements et de votre façon d'utiliser le médicament. Quand les comprimés ne suffisent pas, il existe d'autres options (injections, dispositifs, chirurgie, ondes de choc dans certains cas), à voir avec un urologue. Et si votre testostérone est réellement basse, sa correction sous suivi médical peut améliorer désir et érections, mais pas chez l'homme qui a une testostérone normale [10].
+
+L'accompagnement psychologique, seul ou en couple, a aussi toute sa place, surtout quand l'anxiété de performance s'est installée. Le combiner à un traitement médical aide souvent à casser le cercle.
+
+## Plan d'action
+
+| Quand | Action |
+|---|---|
+| **Cette semaine** | Notez sur 3 à 4 semaines la fréquence de vos érections matinales et la qualité de votre sommeil. Listez vos médicaments et produits |
+| **Ce mois-ci** | Prise de sang : glycémie à jeun, HbA1c, lipides, testostérone totale le matin à jeun, SHBG, LH, prolactine, TSH. Mesurez votre tension et votre tour de taille |
+| **Si vous ronflez ou êtes fatigué au réveil** | Demandez un dépistage de l'apnée du sommeil |
+| **Dès maintenant, pour 6 mois** | 160 minutes de cardio modéré à soutenu par semaine (par exemple 4 × 40 min), en plus de vos séances de force |
+| **Si vous avez du gras à perdre** | Déficit modéré, objectif de 5 à 10 % du poids sur quelques mois, alimentation de type méditerranéen |
+| **Si vous fumez** | Arrêt, avec aide médicale si besoin. C'est le levier le plus rentable pour vos artères |
+| **Si les troubles persistent** | Consultation médicale (généraliste, urologue ou andrologue) pour discuter d'un traitement adapté, en particulier si vous avez moins de 50 ans |
+| **En option** | L-citrulline pour une forme légère, après avoir traité le reste |
+
+## FAQ : érections matinales et dysfonction érectile
+
+### Est-ce normal de ne plus avoir d'érection le matin ?
+
+Ne pas en avoir tous les matins est normal : elles dépendent du moment où vous vous réveillez dans votre cycle de sommeil. En revanche, une baisse nette et durable sur plusieurs semaines, surtout avec une baisse du désir, mérite un bilan, testostérone comprise [9].
+
+### La dysfonction érectile peut-elle annoncer un problème cardiaque ?
+
+Oui. Elle augmente le risque cardiovasculaire d'environ 48 %, indépendamment des facteurs classiques, et peut précéder les problèmes cardiaques de plusieurs années [6][8]. Plus vous êtes jeune, plus le signal est fort [7].
+
+### Comment savoir si ma dysfonction érectile est psychologique ou physique ?
+
+Des érections matinales et nocturnes normales, une érection correcte en vous masturbant, et des difficultés surtout en situation orientent vers une cause psychologique [2]. Une baisse progressive de toutes les érections oriente vers une cause physique. Souvent, les deux se mélangent.
+
+### Le porno peut-il provoquer des troubles de l'érection ?
+
+Les études ne trouvent pas de lien solide entre la simple consommation et la dysfonction érectile [16][17]. Les hommes qui jugent leur consommation problématique rapportent plus de troubles, sans lien de cause à effet démontré. Si vous vous sentez dépendant, ça vaut la peine d'en parler à un professionnel.
+
+### La citrulline marche-t-elle vraiment pour l'érection ?
+
+Dans une petite étude, elle a rendu une érection normale à la moitié des hommes atteints d'une forme légère, contre 8 % sous placebo [25]. C'est encourageant pour les formes légères, mais moins efficace qu'un médicament et pas une solution pour une forme sévère.
+
+### L'apnée du sommeil peut-elle causer une dysfonction érectile ?
+
+Oui, l'association est nette dans une revue de 28 études [11]. Le manque d'oxygène, le sommeil haché et la baisse de testostérone jouent ensemble. Ronflements, pauses respiratoires et fatigue au réveil doivent faire penser à un dépistage.
+
+### Le sport peut-il guérir la dysfonction érectile ?
+
+Chez beaucoup d'hommes avec une cause vasculaire ou métabolique, il améliore nettement les choses : environ 4 points de gain sur le score IIEF en moyenne [22]. Avec la perte de poids, environ un homme obèse sur trois a retrouvé une fonction normale dans un essai de 2 ans [21].
+
+## Verdict
+
+Vos érections du matin sont un indicateur gratuit et fiable de l'état de vos vaisseaux, de vos nerfs et de vos hormones. Quand elles baissent, ne cherchez pas d'abord la pilule : cherchez la cause. Sommeil, glycémie, tabac, tension, gras abdominal, testostérone, stress. Le plus souvent, ce qui répare l'érection répare aussi le cœur, et c'est ça le vrai gain. Les médicaments existent, ils marchent bien, mais ils viennent après le bilan, pas à la place.
+
+> **Travailler avec moi**
+>
+> Si vos érections ou votre énergie ont décroché, je reprends avec vous le bilan, le cardio, la perte de gras, le sommeil et l'entraînement, avec un plan suivi semaine après semaine. On corrige les vraies causes, et on garde le médecin dans la boucle quand c'est nécessaire.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## À lire aussi
+
+- [Libido basse chez l'homme : causes et solutions](/blog/libido-basse-homme-causes-solutions)
+- [Testostérone : ce qui la fait monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser)
+- [Éjaculation précoce : les solutions qui marchent](/blog/ejaculation-precoce-solutions)
+- [Testostérone basse : comment lire son bilan sanguin](/blog/testosterone-basse-lire-son-bilan-sanguin)
+
+## Références
+
+1. Andersson KE. Mechanisms of penile erection and basis for pharmacological treatment of erectile dysfunction. *Pharmacol Rev.* 2011;63(4):811-859. [doi:10.1124/pr.111.004515](https://doi.org/10.1124/pr.111.004515)
+2. Hirshkowitz M, Schmidt MH. Sleep-related erections: clinical perspectives and neural mechanisms. *Sleep Med Rev.* 2005;9(4):311-329. [doi:10.1016/j.smrv.2005.03.001](https://doi.org/10.1016/j.smrv.2005.03.001)
+3. Feldman HA, Goldstein I, Hatzichristou DG, Krane RJ, McKinlay JB. Impotence and its medical and psychosocial correlates: results of the Massachusetts Male Aging Study. *J Urol.* 1994;151(1):54-61. [doi:10.1016/S0022-5347(17)34871-1](https://doi.org/10.1016/S0022-5347(17)34871-1)
+4. Capogrosso P, Colicchia M, Ventimiglia E, et al. One patient out of four with newly diagnosed erectile dysfunction is a young man: worrisome picture from the everyday clinical practice. *J Sex Med.* 2013;10(7):1833-1841. [doi:10.1111/jsm.12179](https://doi.org/10.1111/jsm.12179)
+5. Montorsi P, Ravagnani PM, Galli S, et al. The artery size hypothesis: a macrovascular link between erectile dysfunction and coronary artery disease. *Am J Cardiol.* 2005;96(12B):19M-23M. [doi:10.1016/j.amjcard.2005.07.006](https://doi.org/10.1016/j.amjcard.2005.07.006)
+6. Thompson IM, Tangen CM, Goodman PJ, Probstfield JL, Moinpour CM, Coltman CA. Erectile dysfunction and subsequent cardiovascular disease. *JAMA.* 2005;294(23):2996-3002. [doi:10.1001/jama.294.23.2996](https://doi.org/10.1001/jama.294.23.2996)
+7. Inman BA, St Sauver JL, Jacobson DJ, et al. A population-based, longitudinal study of erectile dysfunction and future coronary artery disease. *Mayo Clin Proc.* 2009;84(2):108-113. [doi:10.4065/84.2.108](https://doi.org/10.4065/84.2.108)
+8. Dong JY, Zhang YH, Qin LQ. Erectile dysfunction and risk of cardiovascular disease: meta-analysis of prospective cohort studies. *J Am Coll Cardiol.* 2011;58(13):1378-1385. [doi:10.1016/j.jacc.2011.06.024](https://doi.org/10.1016/j.jacc.2011.06.024)
+9. Wu FC, Tajar A, Beynon JM, et al. Identification of late-onset hypogonadism in middle-aged and elderly men. *N Engl J Med.* 2010;363(2):123-135. [doi:10.1056/NEJMoa0911101](https://doi.org/10.1056/NEJMoa0911101)
+10. Isidori AM, Giannetta E, Gianfrilli D, et al. Effects of testosterone on sexual function in men: results of a meta-analysis. *Clin Endocrinol (Oxf).* 2005;63(4):381-394. [doi:10.1111/j.1365-2265.2005.02350.x](https://doi.org/10.1111/j.1365-2265.2005.02350.x)
+11. Kellesarian SV, Malignaggi VR, Feng C, Javed F. Association between obstructive sleep apnea and erectile dysfunction: a systematic review and meta-analysis. *Int J Impot Res.* 2018;30(3):129-140. [doi:10.1038/s41443-018-0017-7](https://doi.org/10.1038/s41443-018-0017-7)
+12. Leproult R, Van Cauter E. Effect of 1 week of sleep restriction on testosterone levels in young healthy men. *JAMA.* 2011;305(21):2173-2174. [doi:10.1001/jama.2011.710](https://doi.org/10.1001/jama.2011.710)
+13. Kouidrat Y, Pizzol D, Cosco T, et al. High prevalence of erectile dysfunction in diabetes: a systematic review and meta-analysis of 145 studies. *Diabet Med.* 2017;34(9):1185-1192. [doi:10.1111/dme.13403](https://doi.org/10.1111/dme.13403)
+14. Cao S, Yin X, Wang Y, Zhou H, Song F, Lu Z. Smoking and risk of erectile dysfunction: systematic review of observational studies with meta-analysis. *PLoS One.* 2013;8(4):e60443. [doi:10.1371/journal.pone.0060443](https://doi.org/10.1371/journal.pone.0060443)
+15. Allen MS, Walter EE. Health-related lifestyle factors and sexual dysfunction: a meta-analysis of population-based research. *J Sex Med.* 2018;15(4):458-475. [doi:10.1016/j.jsxm.2018.02.008](https://doi.org/10.1016/j.jsxm.2018.02.008)
+16. Landripet I, Štulhofer A. Is pornography use associated with sexual difficulties and dysfunctions among younger heterosexual men? *J Sex Med.* 2015;12(5):1136-1139. [doi:10.1111/jsm.12853](https://doi.org/10.1111/jsm.12853)
+17. Grubbs JB, Gola M. Is pornography use related to erectile functioning? Results from cross-sectional and latent growth curve analyses. *J Sex Med.* 2019;16(1):111-125. [doi:10.1016/j.jsxm.2018.11.004](https://doi.org/10.1016/j.jsxm.2018.11.004)
+18. Salonia A, Bettocchi C, Boeri L, et al. European Association of Urology guidelines on sexual and reproductive health, 2021 update: male sexual dysfunction. *Eur Urol.* 2021;80(3):333-357. [doi:10.1016/j.eururo.2021.06.007](https://doi.org/10.1016/j.eururo.2021.06.007)
+19. Burnett AL, Nehra A, Breau RH, et al. Erectile dysfunction: AUA guideline. *J Urol.* 2018;200(3):633-641. [doi:10.1016/j.juro.2018.05.004](https://doi.org/10.1016/j.juro.2018.05.004)
+20. Gupta BP, Murad MH, Clifton MM, Prokop L, Nehra A, Kopecky SL. The effect of lifestyle modification and cardiovascular risk factor reduction on erectile dysfunction: a systematic review and meta-analysis. *Arch Intern Med.* 2011;171(20):1797-1803. [doi:10.1001/archinternmed.2011.440](https://doi.org/10.1001/archinternmed.2011.440)
+21. Esposito K, Giugliano F, Di Palo C, et al. Effect of lifestyle changes on erectile dysfunction in obese men: a randomized controlled trial. *JAMA.* 2004;291(24):2978-2984. [doi:10.1001/jama.291.24.2978](https://doi.org/10.1001/jama.291.24.2978)
+22. Silva AB, Sousa N, Azevedo LF, Martins C. Physical activity and exercise for erectile dysfunction: systematic review and meta-analysis. *Br J Sports Med.* 2017;51(19):1419-1424. [doi:10.1136/bjsports-2016-096418](https://doi.org/10.1136/bjsports-2016-096418)
+23. Gerbild H, Larsen CM, Graugaard C, Areskoug Josefsson K. Physical activity to improve erectile function: a systematic review of intervention studies. *Sex Med.* 2018;6(2):75-89. [doi:10.1016/j.esxm.2018.02.001](https://doi.org/10.1016/j.esxm.2018.02.001)
+24. Esposito K, Ciotola M, Giugliano F, et al. Mediterranean diet improves erectile function in subjects with the metabolic syndrome. *Int J Impot Res.* 2006;18(4):405-410. [doi:10.1038/sj.ijir.3901447](https://doi.org/10.1038/sj.ijir.3901447)
+25. Cormio L, De Siati M, Lorusso F, et al. Oral L-citrulline supplementation improves erection hardness in men with mild erectile dysfunction. *Urology.* 2011;77(1):119-122. [doi:10.1016/j.urology.2010.08.028](https://doi.org/10.1016/j.urology.2010.08.028)
+26. Rhim HC, Kim MS, Park YJ, et al. The potential role of arginine supplements on erectile dysfunction: a systemic review and meta-analysis. *J Sex Med.* 2019;16(2):223-234. [doi:10.1016/j.jsxm.2018.12.002](https://doi.org/10.1016/j.jsxm.2018.12.002)
+27. Stanislavov R, Nikolova V. Treatment of erectile dysfunction with pycnogenol and L-arginine. *J Sex Marital Ther.* 2003;29(3):207-213. [doi:10.1080/00926230390155104](https://doi.org/10.1080/00926230390155104)
+28. Lundberg JO, Weitzberg E, Gladwin MT. The nitrate-nitrite-nitric oxide pathway in physiology and therapeutics. *Nat Rev Drug Discov.* 2008;7(2):156-167. [doi:10.1038/nrd2466](https://doi.org/10.1038/nrd2466)
+29. Lee HW, Lee MS, Kim TH, et al. Ginseng for erectile dysfunction. *Cochrane Database Syst Rev.* 2021;4(4):CD012654. [doi:10.1002/14651858.CD012654.pub2](https://doi.org/10.1002/14651858.CD012654.pub2)
+30. Yuan J, Zhang R, Yang Z, et al. Comparative effectiveness and safety of oral phosphodiesterase type 5 inhibitors for erectile dysfunction: a systematic review and network meta-analysis. *Eur Urol.* 2013;63(5):902-912. [doi:10.1016/j.eururo.2013.01.012](https://doi.org/10.1016/j.eururo.2013.01.012)
+`,
+  },
+  {
+    id: "162",
+    slug: "gynecomastie-homme-causes-traitements",
+    title: "Gynécomastie chez l'homme : glande ou gras, causes réelles et vrais traitements",
+    seoTitle: "Gynécomastie homme : causes, bilan et traitements",
+    excerpt: "Un pec qui gonfle n'est pas toujours de la gynécomastie : parfois c'est du gras, parfois une vraie glande, parfois le signe d'un problème à traiter. Voici comment faire la différence, quoi faire doser et quelles options marchent vraiment.",
+    metaDescription: "Gynécomastie chez l'homme : distinguer glande et gras, causes (hormones, médicaments, stéroïdes), bilan à faire, tamoxifène, chirurgie et signes d'alerte.",
+    category: "hormones",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "18 min",
+    image: "/images/blog/gynecomastie-homme-causes-traitements/gynecomastie-homme-causes-traitements-hero.webp",
+    content: `# Gynécomastie chez l'homme : glande ou gras, causes réelles et vrais traitements
+
+![Homme torse nu qui fait un curl haltère en salle, pectoraux et zone sous le mamelon bien visibles](/images/blog/gynecomastie-homme-causes-traitements/gynecomastie-homme-causes-traitements-hero.webp)
+
+C'est un des sujets qu'on m'envoie le plus en message privé, souvent avec une photo de profil prise dans le miroir de la salle : « c'est de la gynéco ou c'est du gras ? ». Derrière, la même gêne : le t-shirt moulant qu'on ne met plus, la piscine qu'on évite.
+
+La gynécomastie chez l'homme est très fréquente et presque toujours bénigne. Le problème, c'est que beaucoup se trompent de diagnostic puis de solution : sèche à rallonge pour une glande qui ne partira pas, anti-aromatase acheté sur internet, ou chirurgie qui laisse un bouton sous le mamelon.
+
+Dans cet article, je vous explique comment faire la différence entre une vraie gynécomastie et de l'adipomastie (du gras), ce qui la déclenche, le bilan à demander, ce que valent les médicaments et la chirurgie, ce que la sèche peut et ne peut pas faire, et les signes qui doivent vous faire consulter vite.
+
+> **L'essentiel en 30 secondes**
+>
+> - La gynécomastie touche **32 à 65 %** des hommes selon l'âge et la définition ; chez 306 hommes adultes examinés, **36 %** avaient du tissu mammaire palpable, et **57 %** après 44 ans [1, 2].
+> - À la puberté, environ **50 %** des garçons en ont une, et elle disparaît seule dans plus de **90 %** des cas en 24 mois [1].
+> - Chez l'adulte, une cause est retrouvée dans **45 à 50 %** des cas : stéroïdes anabolisants, hypogonadisme, médicaments, prolactine, foie, thyroïde, et rarement une tumeur [1, 3].
+> - Les médicaments expliqueraient **10 à 25 %** des cas, dont la spironolactone, les anti-androgènes, le finastéride et l'hCG parmi les causes certaines [4].
+> - Prise tôt, une gynécomastie douloureuse peut régresser sous anti-œstrogène sur ordonnance : réponse complète chez **90 %** de 81 hommes traités par tamoxifène dans une cohorte [5]. Une fois fibreuse, seule la chirurgie l'enlève.
+> - La sèche fait fondre l'adipomastie, pas la glande. Et une masse dure, d'un seul côté, excentrée ou collée à la peau se montre à un médecin sans attendre [1, 6].
+
+## Gynécomastie chez l'homme : de quoi on parle exactement
+
+La gynécomastie, c'est la croissance du **tissu glandulaire** du sein chez l'homme. Pas du gras : de la glande, la même structure que chez la femme, mais restée à l'état d'ébauche chez l'homme [1].
+
+Tout le monde en a un petit reste sous le mamelon. Ce qui fait qu'elle grossit, c'est un déséquilibre entre deux signaux : les œstrogènes poussent le tissu mammaire à se développer, les androgènes (testostérone, DHT) le freinent [7]. Une gynécomastie apparaît quand l'accélérateur appuie trop fort, quand le frein lâche, ou les deux.
+
+Imaginez une balance : on la fait pencher en ajoutant du poids côté œstrogènes (plus de gras, testostérone injectée qui se convertit) ou en en retirant côté androgènes (testicules qui produisent moins, médicament qui bloque la testostérone). Pour la glande, le résultat est le même.
+
+![Schéma de la balance œstrogènes / androgènes et des causes de gynécomastie de chaque côté](/images/blog/gynecomastie-homme-causes-traitements/gynecomastie-homme-causes-traitements-schema-2.webp)
+
+Un point important : ce rapport se joue **dans le tissu**, pas forcément dans la prise de sang. Dans une étude danoise qui a suivi 106 garçons tous les six mois pendant huit ans, 49 % ont développé une gynécomastie pubertaire. Ceux qui en avaient une avaient un œstradiol, une testostérone libre et surtout un IGF-1 plus élevés, mais leur rapport œstradiol / testostérone sanguin n'était pas différent des autres [8]. Une prise de sang normale n'exclut donc pas une vraie gynécomastie.
+
+### Une vraie gynécomastie a une histoire
+
+La glande ne reste pas figée. Au début, elle est en phase active : elle prolifère, elle est souvent sensible ou douloureuse, et c'est là qu'elle réagit le mieux à un traitement. Avec le temps, environ au-delà d'un an, le tissu devient fibreux, comme une cicatrice interne, et ne régresse plus seul ni sous médicament [9, 10]. Les médicaments anti-œstrogènes donnent environ 30 % de réponse dans la phase active et ne sont pas indiqués dans une gynécomastie ancienne installée [11].
+
+**Ce que ça change pour vous :** si votre poitrine est devenue sensible ou a gonflé il y a quelques semaines ou quelques mois, ne laissez pas traîner. C'est la fenêtre où l'on peut encore agir sans bistouri.
+
+## Vraie gynécomastie ou adipomastie : comment faire la différence
+
+C'est la première question à régler, parce qu'elle change tout le reste. L'**adipomastie**, qu'on appelle aussi pseudo-gynécomastie ou lipomastie, c'est simplement du gras stocké sur la poitrine. La recommandation européenne de l'EAA (European Academy of Andrology) en fait le premier tri à faire à l'examen : confirmer qu'il y a du tissu glandulaire palpable pour séparer la vraie gynécomastie de la lipomastie [1].
+
+![Comparatif entre vraie gynécomastie et adipomastie : toucher, test du pincement, sensibilité, effet de la sèche et solution](/images/blog/gynecomastie-homme-causes-traitements/gynecomastie-homme-causes-traitements-schema-1.webp)
+
+### Le test que vous pouvez faire vous-même
+
+Allongé sur le dos, bras derrière la tête, placez le pouce et l'index de part et d'autre du mamelon et rapprochez-les doucement, comme pour pincer.
+
+- **Vraie gynécomastie :** vous sentez un disque ferme, un peu élastique, centré sous le mamelon, plus dur que le gras autour. Il peut faire la taille d'une pièce ou bien plus.
+- **Adipomastie :** les doigts se rejoignent dans une matière molle et homogène, sans noyau. Ça ressemble au gras du ventre.
+- **Les deux :** c'est fréquent chez l'homme en surpoids. Un noyau sous le mamelon entouré de gras.
+
+Ce test oriente, il ne remplace pas l'examen d'un médecin. Quand l'examen ne tranche pas, une imagerie mammaire aide [1].
+
+Je vois souvent un profil mixte : un gars à 22-25 % de gras avec un reliquat de gynécomastie d'ado. La sèche fait fondre le gras autour, le disque devient plus visible, et il croit que « ça empire » alors que c'est le même noyau, révélé.
+
+## Les causes de la gynécomastie chez l'homme
+
+Chez l'adulte, la cause n'est pas retrouvée dans environ la moitié des cas : on parle de gynécomastie idiopathique. Dans une série de 237 hommes de 18 à 85 ans, aucune cause n'a été trouvée dans 45,1 % des cas ; les causes identifiées les plus fréquentes étaient les stéroïdes anabolisants (13,9 %), l'hypogonadisme (11,1 %) et les médicaments (7,8 %) [3]. Dans une autre série de 53 hommes jeunes (19 à 29 ans), la répartition était : idiopathique 58 %, hypogonadisme 25 %, prolactine élevée 9 %, maladie chronique du foie 4 %, médicaments 4 % [12].
+
+### La puberté : la cause la plus fréquente et la plus rassurante
+
+À l'adolescence, la gynécomastie est presque la norme : environ 50 % des garçons en milieu de puberté sont concernés, et plus de 90 % des cas régressent spontanément en 24 mois [1]. Elle apparaît en général en milieu de puberté, quand la croissance s'accélère [8, 13].
+
+Reste la minorité où elle persiste : dans la série turque, 32 % des jeunes adultes consultant pour une gynécomastie avaient une forme pubertaire jamais partie [12].
+
+### L'âge
+
+Plus on vieillit, plus elle est fréquente. Dans l'étude de Nuttall, 36 % des hommes de 17 à 58 ans avaient du tissu mammaire palpable, et 57 % chez les plus de 44 ans ; la plupart du temps, la glande faisait 4 cm de diamètre ou moins, et plus de 5 cm était inhabituel [2]. Avec l'âge, la testostérone baisse, la SHBG monte, la masse grasse augmente et avec elle l'aromatase : la balance penche doucement côté œstrogènes [7].
+
+### Le surpoids et l'obésité
+
+Le gras abdominal n'est pas un tissu inerte : il contient de l'aromatase, l'enzyme qui transforme une partie de votre testostérone en œstradiol. Plus de gras, c'est plus de conversion, et souvent une LH et une testostérone plus basses.
+
+Les chiffres vont dans ce sens. Chez 954 jeunes hommes de 18 à 26 ans, ceux qui avaient une gynécomastie (40,5 % d'entre eux, plus de 2 cm de tissu) pesaient en moyenne 79,7 kg contre 69,1 kg pour les autres [14]. Chez les jeunes adultes avec gynécomastie idiopathique, l'IMC moyen était de 25,2 contre 21,5 chez les témoins, avec plus de plis cutanés, une testostérone et une LH plus basses [12]. Dans la série argentine, 39,9 % des hommes étaient en surpoids et 22,8 % obèses [3].
+
+**Ce que ça change pour vous :** chez l'homme en surpoids, la perte de gras agit sur deux tableaux : elle retire l'adipomastie, et elle réduit le carburant hormonal de la vraie gynécomastie. J'en parle en détail dans mon article sur [l'œstradiol et l'aromatase chez l'homme](/blog/oestrogenes-aromatase-homme).
+
+### Les médicaments
+
+Les médicaments seraient responsables de 10 à 25 % des gynécomasties [4]. La revue de Deepinder et Braunstein a classé les associations selon la qualité des preuves :
+
+| Lien avec la gynécomastie | Médicaments |
+|---|---|
+| **Certain** | Spironolactone, cimétidine, kétoconazole, hormone de croissance (hGH), œstrogènes, hCG, anti-androgènes, analogues de la GnRH, inhibiteurs de la 5-alpha-réductase (finastéride, dutastéride) |
+| **Probable** | Rispéridone, vérapamil, nifédipine, oméprazole, certaines chimiothérapies (alkylants), éfavirenz, stéroïdes anabolisants, alcool, opioïdes |
+
+Remarque de terrain : beaucoup de gars prennent du finastéride contre la chute de cheveux sans savoir qu'il est sur la liste des causes certaines, tout comme l'hormone de croissance et l'hCG qu'on croise dans certains protocoles de salle.
+
+Attention : un médicament suspect ne dispense pas du bilan. La recommandation de l'EAA est claire : trouver une cause apparente, y compris un médicament connu pour donner une gynécomastie, ne doit pas empêcher une recherche complète [1]. Et surtout, on n'arrête pas un traitement prescrit de soi-même : on en parle au médecin, qui peut parfois le remplacer.
+
+### Les stéroïdes anabolisants : la cause n°1 à la salle
+
+Je vais être factuel, sans détour. Les stéroïdes anabolisants (et la testostérone utilisée hors cadre médical) sont la première cause identifiée de gynécomastie chez l'adulte dans la série de Costanzo (13,9 % des cas) [3]. Dans un audit australien de 300 hommes suivis en médecine générale pour usage de testostérone prescrite ou de stéroïdes non prescrits, la gynécomastie faisait partie des trois effets indésirables les plus fréquents, avec les anomalies hépatiques et l'excès de globules rouges [15].
+
+Le mécanisme se joue à deux moments.
+
+**Pendant le cycle.** La testostérone et plusieurs dérivés sont aromatisés en œstradiol. À doses suprathérapeutiques, ça fait beaucoup d'œstradiol d'un coup, et la glande reçoit un signal de croissance massif. L'hCG, souvent associée, stimule elle aussi la production d'œstrogènes par le testicule [4, 7].
+
+**À l'arrêt.** C'est le moment que beaucoup sous-estiment. Pendant la prise, le cerveau coupe la LH et la testostérone naturelle. Une méta-analyse a montré une chute de la testostérone endogène de 10,75 nmol/L en moyenne pendant l'usage, et une testostérone toujours plus basse qu'au départ après l'arrêt (−9,40 nmol/L), alors que la LH et la FSH mettaient 13 à 24 semaines à revenir [16]. Pendant ce creux, le frein androgène est quasi absent, alors que l'œstradiol issu du gras continue d'être produit. Le terrain parfait.
+
+Côté chirurgie, l'usage de stéroïdes laisse une trace. Dans une série de 964 hommes opérés, les 11 % ayant utilisé des stéroïdes avaient plus de glande et moins de gras, et nécessitaient plus souvent une reprise chirurgicale (3,8 % contre 1,1 %) [17].
+
+**Ce que ça change pour vous :** si vous avez utilisé des stéroïdes, dites-le au médecin, ça change le bilan et la chirurgie éventuelle. Et ne jouez pas au chimiste avec un anti-aromatase ou un SERM achetés en ligne : je ne donne aucun protocole ici.
+
+### L'hypogonadisme
+
+Quand les testicules produisent moins de testostérone, le frein lâche. On distingue l'hypogonadisme primaire (le testicule lui-même ne suit pas, la LH monte pour compenser) et secondaire (le cerveau n'envoie plus assez de LH). Dans les séries d'adultes, il représente 11 à 25 % des causes identifiées [3, 12]. La recommandation de l'EAA est de proposer une testostérone substitutive uniquement aux hommes dont le déficit est prouvé [1]. Pour lire votre testostérone, votre LH et votre FSH, mon guide [testostérone basse : lire son bilan sanguin](/blog/testosterone-basse-lire-son-bilan-sanguin) détaille la méthode.
+
+### La prolactine élevée
+
+Une prolactine trop haute a été retrouvée dans 9 % des gynécomasties du jeune adulte dans la série turque [12]. Son effet passe surtout par la case hypogonadisme : en excès, la prolactine perturbe le signal qui commande la LH, donc la testostérone baisse et la balance penche [7]. Les causes vont du médicament (certains antipsychotiques, comme la rispéridone de la liste ci-dessus) au petit adénome de l'hypophyse. Je détaille tout ça dans mon article sur [la prolactine élevée chez l'homme](/blog/prolactine-elevee-homme-comment-baisser).
+
+### Le foie, les reins et la thyroïde
+
+- **Le foie.** Une maladie chronique du foie, comme la cirrhose, augmente la SHBG (qui capte la testostérone) et la conversion des androgènes en œstrogènes. Elle représentait 4 % des cas dans la série de jeunes adultes [7, 12, 18].
+- **Les reins.** L'insuffisance rénale chronique fait partie des causes non endocriniennes à garder en tête [18].
+- **La thyroïde.** Une hyperthyroïdie peut provoquer une gynécomastie, qui régresse quand la thyroïde est traitée [7]. Palpitations, perte de poids sans raison, tremblements, chaleur mal supportée : ça doit faire penser à doser la TSH.
+
+### Les tumeurs : rares, mais à ne pas rater
+
+Certaines tumeurs du testicule (tumeur à cellules de Leydig, tumeurs germinales qui sécrètent de l'hCG) et, plus rarement encore, des tumeurs de la surrénale peuvent produire des œstrogènes ou de l'hCG et faire pousser la glande [3, 7]. Point clé de l'EAA : l'examen des testicules fait partie de l'examen d'une gynécomastie, et il doit être complété par une échographie testiculaire, parce que la palpation seule détecte mal une tumeur du testicule [1].
+
+Et il y a le cancer du sein chez l'homme. Il est rare, moins de 1 % de tous les cancers du sein, et survient plus tard dans la vie que chez la femme [19]. La gynécomastie n'est pas considérée comme un état précancéreux [1]. Mais une masse dure qui ressemble à une gynécomastie peut en être un, d'où la section « quand c'est urgent » plus bas.
+
+## Le bilan à demander
+
+L'objectif du bilan n'est pas de mesurer « vos œstros ». Il a trois buts : trouver une cause qu'on peut corriger, repérer une substance en cause, et éliminer un cancer du sein ou du testicule [1].
+
+### L'examen
+
+Un bon examen comprend [1] :
+
+- l'histoire : depuis quand, rapidité d'apparition, douleur, poids, médicaments, compléments, stéroïdes, alcool, cannabis ;
+- l'examen des seins : glande ou gras, taille, consistance, symétrie, ganglions sous les bras ;
+- l'examen des testicules (taille, masse) et la recherche de signes de manque d'androgènes ou de maladie générale ;
+- une échographie testiculaire, et une imagerie mammaire si l'examen laisse un doute.
+
+### Les analyses sanguines
+
+Voici la liste que l'EAA propose d'envisager [1], avec ce que chaque marqueur cherche :
+
+| Marqueur | Ce qu'il cherche |
+|---|---|
+| Testostérone totale | Un frein androgène trop faible |
+| Œstradiol (idéalement dosage sensible) | Un excès d'œstrogènes, une tumeur qui en sécrète |
+| SHBG | Testostérone libre réelle, piste foie ou thyroïde |
+| LH et FSH | Hypogonadisme primaire ou secondaire, axe coupé par des stéroïdes |
+| TSH | Hyperthyroïdie |
+| Prolactine | Hyperprolactinémie |
+| hCG et alpha-fœtoprotéine (AFP) | Tumeur germinale du testicule |
+| Bilan hépatique | Maladie du foie |
+| Créatinine, fonction rénale | Insuffisance rénale |
+
+Faites la prise de sang le matin, à jeun, pas au lendemain d'une soirée ou d'une grosse séance, et signalez toute testostérone ou cycle récent : les chiffres ne se lisent pas pareil. Pour la SHBG, l'œstradiol et la testostérone libre, je renvoie à mon article [testostérone : ce qui la fait monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser).
+
+> **Faites lire votre bilan sanguin**
+>
+> Une gynécomastie ne se résume jamais à « trop d'œstrogènes » : j'analyse votre testostérone, votre SHBG, votre œstradiol, votre LH, votre prolactine et votre thyroïde ensemble. Je vous dis ce qui ressort vraiment, ce qu'il faut corriger en priorité et ce qui mérite d'être montré à un médecin.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+## Les traitements de la gynécomastie
+
+La logique de prise en charge suit trois étages, dans cet ordre [1, 7] :
+
+1. corriger la cause (arrêter ou remplacer un médicament avec le médecin, traiter la thyroïde, la prolactine, l'hypogonadisme, arrêter les stéroïdes) puis surveiller ;
+2. envisager un traitement médical si la gynécomastie est récente, douloureuse ou gênante ;
+3. opérer si elle est installée depuis longtemps et ne régresse pas.
+
+### Le tamoxifène et le raloxifène (SERM)
+
+Les SERM (modulateurs sélectifs des récepteurs aux œstrogènes) bloquent l'action des œstrogènes sur la glande mammaire sans faire chuter l'œstradiol dans le sang. C'est la classe qui a les meilleures données dans la gynécomastie, et ce sont des médicaments sur ordonnance, prescrits hors AMM dans cette indication.
+
+Ce que montrent les études :
+
+- **Essai croisé contre placebo :** 7 hommes sur 10 ont vu leur gynécomastie diminuer sous tamoxifène, aucun effet sous placebo, et les 4 hommes qui avaient mal ont été soulagés ; la diminution restait partielle [20].
+- **Série hospitalière :** 10 hommes sur 13 avec une gynécomastie douloureuse ont bien répondu ; un a arrêté à cause d'une douleur au mollet [21].
+- **Cohorte de 10 ans :** 81 hommes (42,8 ans en moyenne, 87,7 % avec douleur) avec une gynécomastie idiopathique ; réponse complète chez 90,1 %, et seulement 2 ont fini par être opérés [5].
+- **Adolescents avec gynécomastie persistante :** réduction moyenne du diamètre de 2,1 cm sous tamoxifène et 2,5 cm sous raloxifène ; une réduction de plus de moitié chez 86 % des garçons sous raloxifène contre 41 % sous tamoxifène. Étude rétrospective, sans groupe placebo [22].
+- **Prévention chez des hommes traités pour un cancer de la prostate (bicalutamide) :** gynécomastie chez 73 % des hommes sous placebo, 51 % sous anastrozole, et seulement 10 % sous tamoxifène [23].
+
+Encourageant, mais ce sont surtout de petites études, souvent sans groupe contrôle. C'est pour ça que l'EAA ne recommande pas les SERM « en général » dans la gynécomastie [1], tandis que d'autres revues proposent de les envisager tôt, surtout quand il y a de la douleur [10, 21]. La position raisonnable : un SERM peut se discuter avec un médecin pour une gynécomastie récente, sensible, sans cause à corriger d'abord. Pas pour un disque fibreux de 8 ans.
+
+Le tamoxifène n'est pas anodin : il augmente le risque de caillot (phlébite, embolie). Douleur ou gonflement d'un mollet, essoufflement brutal : on arrête et on consulte. C'est une raison de plus pour ne jamais en prendre sans suivi.
+
+### Les inhibiteurs de l'aromatase
+
+Sur le papier, bloquer la fabrication d'œstradiol paraît logique. Dans les faits, les résultats sont décevants :
+
+- chez 80 adolescents, 6 mois d'anastrozole n'ont pas fait mieux que le placebo (38,5 % de répondeurs contre 31,4 %), alors que le rapport testostérone / œstradiol a bien grimpé [24] ;
+- en prévention sous bicalutamide, l'anastrozole a laissé 51 % des hommes développer une gynécomastie, contre 10 % sous tamoxifène [23].
+
+Leur place se limite à certaines situations précises où l'organisme surproduit des œstrogènes, à juger par un endocrinologue [7]. Et faire chuter l'œstradiol chez l'homme a un prix : os, libido, gras abdominal. Je l'explique dans mon article sur [l'œstradiol et l'aromatase](/blog/oestrogenes-aromatase-homme).
+
+### La testostérone
+
+Elle n'a de sens que si un hypogonadisme est prouvé [1]. Donner de la testostérone à un homme qui en a assez ne traite pas la gynécomastie, et une partie sera convertie en œstradiol.
+
+### La chirurgie : liposuccion, exérèse ou les deux
+
+Quand la gynécomastie est ancienne (en pratique au-delà de 12 mois), fibreuse et gênante, la chirurgie est le traitement de référence [1, 10]. Le choix de la technique dépend de deux choses : la proportion de glande et de gras, et l'excès de peau.
+
+La classification de Simon, utilisée par les chirurgiens, distingue [25] :
+
+| Grade | Description |
+|---|---|
+| I | Petite augmentation visible, sans excès de peau |
+| IIa | Augmentation modérée, sans excès de peau |
+| IIb | Augmentation modérée, avec excès de peau |
+| III | Augmentation importante, avec excès de peau franc |
+
+**La liposuccion** aspire le gras. Elle suffit quand le volume est surtout graisseux, et la liposuccion assistée par ultrasons arrive à traiter une partie du tissu plus dense : 86,9 % de succès sur 61 patients dans la série de Rohrich, l'exérèse étant réservée aux formes sévères avec excès de peau [26]. Mais elle a une limite : dans la série de Fruhstorfer (29 patients, 48 seins), la complication la plus fréquente était un nodule résiduel sous l'aréole, observé sur 5 seins, tous traités par liposuccion conventionnelle seule. Les auteurs conseillent un seuil bas pour ajouter une exérèse ouverte ; 91 % des patients se disaient très satisfaits [27].
+
+**L'exérèse (mastectomie sous-cutanée)** retire la glande, en général par une incision autour de l'aréole. C'est la technique de choix quand le tissu est glandulaire [11]. Chez 113 patients opérés, des complications sont survenues chez 25 d'entre eux, et l'exérèse par incision péri-aréolaire sans liposuccion donnait de bons à très bons résultats pour les grades I à IIa, alors qu'il était plus difficile d'obtenir un beau résultat pour les grades IIb et III [28].
+
+### Le cas du pratiquant de musculation sec
+
+Profil exigeant : très peu de gras, et le moindre bouton sous le mamelon se voit. La plus grande série publiée chez des culturistes compte 1 574 opérés entre 1980 et 2013, dont 1 073 suivis 1 à 5 ans. Ils retiraient au moins 95 % de la glande et n'utilisaient la liposuccion que dans moins de 2 % des cas. Résultat : 98 % de résultats jugés satisfaisants, aucune récidive dans cette série, et un taux d'hématome passé de 9 % à 3 % au fil des années [29].
+
+### Et la récidive ?
+
+Elle dépend de ce qu'on laisse et de ce qu'on continue à faire. Une liposuccion seule peut laisser un noyau glandulaire [27]. Et la glande restante peut repartir si la cause persiste : chez les utilisateurs de stéroïdes, le taux de reprise chirurgicale était plus élevé (3,8 % contre 1,1 %) [17].
+
+**Ce que ça change pour vous :** si vous êtes sec et que vous visez une poitrine nette, cherchez un chirurgien qui pratique l'exérèse directe de la glande, pas seulement une lipo. Et ne vous faites pas opérer tant que la cause n'est pas réglée.
+
+## Ce que peut faire la sèche (et ce qu'elle ne peut pas)
+
+C'est la question que tout pratiquant se pose : « si je sèche, ça part ? ». La réponse dépend de ce qu'il y a sous le mamelon.
+
+**Ce que la sèche fait bien :**
+
+- elle fait fondre l'adipomastie, puisque c'est du gras ;
+- elle réduit la quantité d'aromatase disponible, et chez l'homme en surpoids elle fait souvent remonter LH et testostérone. Le lien entre poids, testostérone et gynécomastie est net dans les séries de jeunes hommes [12, 14] ;
+- elle révèle ce qui reste vraiment.
+
+**Ce que la sèche ne fait pas :**
+
+- elle ne fait pas disparaître une glande fibreuse installée depuis des années [9, 10] ;
+- elle ne cible pas la poitrine : on ne perd pas « localement » le gras des pecs en faisant plus de développé couché ;
+- une sèche trop brutale (cardio à outrance, calories très basses, sommeil sacrifié) peut faire baisser la testostérone.
+
+Mon conseil : avant de payer une chirurgie, si vous êtes au-dessus de 18-20 % de masse grasse, faites une vraie sèche de 3 à 6 mois, bien menée, avec un apport protéique solide et une perte de poids progressive. Vous saurez alors si c'est du gras, de la glande ou un mélange.
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+## Gynécomastie : quand c'est urgent
+
+La grande majorité des gynécomasties sont bénignes. Mais certains signes doivent faire consulter rapidement, sans attendre de voir si ça passe [1, 6, 9] :
+
+| Signe | Pourquoi ça inquiète |
+|---|---|
+| Masse dure, irrégulière, d'un seul côté | Profil plus évocateur d'un cancer du sein que d'une gynécomastie |
+| Masse décentrée, pas sous le mamelon | La gynécomastie est centrée sous l'aréole |
+| Masse fixée, peau qui se rétracte, mamelon qui rentre | Envahissement possible des tissus |
+| Écoulement par le mamelon, surtout avec du sang | À explorer systématiquement |
+| Ganglion dur sous le bras | Possible extension |
+| Masse ou boule dans un testicule | Tumeur testiculaire possible, parfois à l'origine de la gynécomastie |
+| Poitrine qui grossit vite, sans cause apparente | Cherche une tumeur qui sécrète des hormones |
+| Perte de poids inexpliquée, palpitations, tremblements | Hyperthyroïdie ou autre maladie générale |
+
+Si la clinique est suspecte, la recommandation est d'aller directement à la biopsie par aiguille plutôt que de multiplier les examens [1]. Le cancer du sein chez l'homme est rare, mais diagnostiqué plus tard et à un stade plus avancé que chez la femme [19], justement parce que les hommes n'y pensent pas.
+
+## Plan d'action
+
+Voici ce que je fais faire, étape par étape, à un client qui m'envoie sa photo de profil.
+
+| Étape | Quoi faire | Pourquoi |
+|---|---|---|
+| 1. Le test | Test du pincement allongé, les deux côtés | Savoir si on parle de glande, de gras ou des deux |
+| 2. Les signes d'alerte | Relire le tableau ci-dessus | Une masse suspecte passe avant tout le reste |
+| 3. L'inventaire | Lister médicaments, compléments, stéroïdes, finastéride, alcool, cannabis | 10 à 25 % des cas viennent d'un médicament [4] |
+| 4. Le médecin | Examen des seins et des testicules, échographie si doute | C'est la base du bilan [1] |
+| 5. La prise de sang | Testostérone, œstradiol, SHBG, LH, FSH, TSH, prolactine, hCG, AFP, foie, reins | Trouver une cause qu'on corrige [1] |
+| 6. Corriger la cause | Avec le médecin : changer de traitement, soigner thyroïde ou prolactine, arrêter les stéroïdes | La gynécomastie récente peut régresser |
+| 7. Fenêtre médicale | Gynécomastie récente et sensible : discuter d'un SERM avec le médecin | Meilleure réponse en phase active [5, 11] |
+| 8. Sèche | Si masse grasse élevée : 3 à 6 mois de sèche progressive | Retire l'adipomastie et le carburant hormonal |
+| 9. Chirurgie | Glande installée depuis plus de 12 mois : chirurgien qui pratique l'exérèse | Seule solution pour une glande fibreuse [10] |
+
+Pour les ados : patience, la grande majorité part en 2 ans [1].
+
+> **Travailler avec moi**
+>
+> Si vous voulez sortir de l'incertitude, je construis avec vous une sèche et un entraînement adaptés à votre composition corporelle et à vos bilans, pour savoir rapidement ce qui relève du gras et ce qui relève de la glande. Je vous aide aussi à préparer les bonnes questions pour votre médecin ou votre chirurgien.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## FAQ : gynécomastie chez l'homme
+
+### Comment savoir si j'ai une gynécomastie ou juste du gras ?
+
+Faites le test du pincement allongé : un disque ferme sous le mamelon signe une glande, une matière molle et homogène signe du gras. Une échographie tranche quand l'examen ne suffit pas [1]. Souvent, c'est un mélange des deux.
+
+### La gynécomastie peut-elle partir toute seule ?
+
+Oui à la puberté : plus de 90 % des cas régressent en 24 mois [1]. Chez l'adulte, elle peut régresser si on corrige la cause tôt (médicament, stéroïdes, thyroïde). Une fois la glande devenue fibreuse, en général après un an, elle ne part plus seule [9].
+
+### Est-ce que la musculation fait disparaître la gynécomastie ?
+
+Non pour la glande, oui en partie pour l'aspect. Le travail des pectoraux épaissit le muscle et améliore la silhouette, et la sèche fait fondre le gras autour. Mais le disque glandulaire, lui, ne fond pas à l'entraînement.
+
+### Le tamoxifène marche-t-il contre la gynécomastie ?
+
+Dans de petites études, il réduit souvent la taille et la douleur d'une gynécomastie récente, avec 90 % de réponse complète dans une cohorte de 81 hommes [5]. C'est un médicament sur ordonnance, hors AMM dans cette indication, avec un risque de caillot : il se discute avec un médecin, jamais en automédication.
+
+### Les stéroïdes donnent-ils forcément une gynécomastie ?
+
+Pas forcément, mais ils sont la première cause identifiée chez l'adulte dans certaines séries (13,9 % des cas) [3]. Le risque se joue pendant le cycle (excès d'œstradiol) et à l'arrêt, quand la testostérone naturelle reste basse pendant des semaines à des mois [16].
+
+### Quelle opération choisir pour une gynécomastie ?
+
+Liposuccion si c'est surtout du gras, exérèse de la glande si c'est glandulaire, et souvent les deux combinées. Chez un homme sec et musclé, l'exérèse directe donne les résultats les plus nets [29], alors que la liposuccion seule peut laisser un nodule sous l'aréole [27].
+
+## Verdict
+
+La gynécomastie chez l'homme est banale, presque toujours bénigne, mais elle mérite mieux qu'une photo de profil et un anti-aromatase acheté sur un forum. Commencez par savoir si c'est de la glande ou du gras, faites le bilan pour trouver une cause qu'on peut corriger, et ne laissez pas passer la fenêtre où un traitement médical peut encore agir. Pour l'adipomastie, la sèche est la réponse. Pour une glande installée, c'est la chirurgie, bien faite et une fois la cause réglée.
+
+## À lire aussi
+
+- [Œstradiol chez l'homme : aromatase, taux et symptômes](/blog/oestrogenes-aromatase-homme)
+- [Prolactine élevée chez l'homme : causes et solutions](/blog/prolactine-elevee-homme-comment-baisser)
+- [Testostérone : ce qui la fait monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser)
+- [Testostérone basse : lire son bilan sanguin](/blog/testosterone-basse-lire-son-bilan-sanguin)
+
+## Références
+
+1. Kanakis GA, Nordkap L, Bang AK, et al. EAA clinical practice guidelines: gynecomastia evaluation and management. *Andrology.* 2019;7(6):778-793. [doi:10.1111/andr.12636](https://doi.org/10.1111/andr.12636)
+2. Nuttall FQ. Gynecomastia as a physical finding in normal men. *J Clin Endocrinol Metab.* 1979;48(2):338-340. [doi:10.1210/jcem-48-2-338](https://doi.org/10.1210/jcem-48-2-338)
+3. Costanzo PR, Pacenza NA, Aszpis SM, et al. Clinical and etiological aspects of gynecomastia in adult males: a multicenter study. *Biomed Res Int.* 2018;2018:8364824. [doi:10.1155/2018/8364824](https://doi.org/10.1155/2018/8364824)
+4. Deepinder F, Braunstein GD. Drug-induced gynecomastia: an evidence-based review. *Expert Opin Drug Saf.* 2012;11(5):779-795. [doi:10.1517/14740338.2012.712109](https://doi.org/10.1517/14740338.2012.712109)
+5. Mannu GS, Sudul M, Bettencourt-Silva JH, et al. Role of tamoxifen in idiopathic gynecomastia: a 10-year prospective cohort study. *Breast J.* 2018;24(6):1043-1045. [doi:10.1111/tbj.13080](https://doi.org/10.1111/tbj.13080)
+6. Niewoehner CB, Schorer AE. Gynaecomastia and breast cancer in men. *BMJ.* 2008;336(7646):709-713. [doi:10.1136/bmj.39511.493391.BE](https://doi.org/10.1136/bmj.39511.493391.BE)
+7. Narula HS, Carlson HE. Gynaecomastia: pathophysiology, diagnosis and treatment. *Nat Rev Endocrinol.* 2014;10(11):684-698. [doi:10.1038/nrendo.2014.139](https://doi.org/10.1038/nrendo.2014.139)
+8. Mieritz MG, Rakêt LL, Hagen CP, et al. A longitudinal study of growth, sex steroids, and IGF-1 in boys with physiological gynecomastia. *J Clin Endocrinol Metab.* 2015;100(10):3752-3759. [doi:10.1210/jc.2015-2836](https://doi.org/10.1210/jc.2015-2836)
+9. Braunstein GD. Clinical practice. Gynecomastia. *N Engl J Med.* 2007;357(12):1229-1237. [doi:10.1056/NEJMcp070677](https://doi.org/10.1056/NEJMcp070677)
+10. Baumann K. Gynecomastia: conservative and surgical management. *Breast Care (Basel).* 2018;13(6):419-424. [doi:10.1159/000494276](https://doi.org/10.1159/000494276)
+11. Rahmani S, Turton P, Shaaban A, et al. Overview of gynecomastia in the modern era and the Leeds Gynaecomastia Investigation algorithm. *Breast J.* 2011;17(3):246-255. [doi:10.1111/j.1524-4741.2011.01080.x](https://doi.org/10.1111/j.1524-4741.2011.01080.x)
+12. Ersöz HÖ, Onde ME, Terekeci H, et al. Causes of gynaecomastia in young adult males and factors associated with idiopathic gynaecomastia. *Int J Androl.* 2002;25(5):312-316. [doi:10.1046/j.1365-2605.2002.00374.x](https://doi.org/10.1046/j.1365-2605.2002.00374.x)
+13. Kumanov P, Deepinder F, Robeva R, et al. Relationship of adolescent gynecomastia with varicocele and somatometric parameters: a cross-sectional study in 6200 healthy boys. *J Adolesc Health.* 2007;41(2):126-131. [doi:10.1016/j.jadohealth.2007.03.010](https://doi.org/10.1016/j.jadohealth.2007.03.010)
+14. Georgiadis E, Papandreou L, Evangelopoulou C, et al. Incidence of gynaecomastia in 954 young males and its relationship to somatometric parameters. *Ann Hum Biol.* 1994;21(6):579-587. [doi:10.1080/03014469400003582](https://doi.org/10.1080/03014469400003582)
+15. Dunn M, Dawe J, Eu B, et al. The health effects of non-prescribed anabolic-androgenic steroid use: findings from the Performance and image-enhancing drugs UseRS' Health (PUSH) audit. *Drug Alcohol Rev.* 2024;43(7):1967-1975. [doi:10.1111/dar.13899](https://doi.org/10.1111/dar.13899)
+16. Christou MA, Christou PA, Markozannes G, et al. Effects of anabolic androgenic steroids on the reproductive system of athletes and recreational users: a systematic review and meta-analysis. *Sports Med.* 2017;47(9):1869-1883. [doi:10.1007/s40279-017-0709-z](https://doi.org/10.1007/s40279-017-0709-z)
+17. Vojvodic M, Xu FZ, Cai R, et al. Anabolic-androgenic steroid use among gynecomastia patients: prevalence and relevance to surgical management. *Ann Plast Surg.* 2019;83(3):258-263. [doi:10.1097/SAP.0000000000001850](https://doi.org/10.1097/SAP.0000000000001850)
+18. Sansone A, Romanelli F, Sansone M, et al. Gynecomastia and hormones. *Endocrine.* 2017;55(1):37-44. [doi:10.1007/s12020-016-0975-9](https://doi.org/10.1007/s12020-016-0975-9)
+19. Anderson WF, Jatoi I, Tse J, et al. Male breast cancer: a population-based comparison with female breast cancer. *J Clin Oncol.* 2010;28(2):232-239. [doi:10.1200/JCO.2009.23.8162](https://doi.org/10.1200/JCO.2009.23.8162)
+20. Parker LN, Gray DR, Lai MK, et al. Treatment of gynecomastia with tamoxifen: a double-blind crossover study. *Metabolism.* 1986;35(8):705-708. [doi:10.1016/0026-0495(86)90237-4](https://doi.org/10.1016/0026-0495(86)90237-4)
+21. Hanavadi S, Banerjee D, Monypenny IJ, et al. The role of tamoxifen in the management of gynaecomastia. *Breast.* 2006;15(2):276-280. [doi:10.1016/j.breast.2005.04.007](https://doi.org/10.1016/j.breast.2005.04.007)
+22. Lawrence SE, Faught KA, Vethamuthu J, et al. Beneficial effects of raloxifene and tamoxifen in the treatment of pubertal gynecomastia. *J Pediatr.* 2004;145(1):71-76. [doi:10.1016/j.jpeds.2004.03.057](https://doi.org/10.1016/j.jpeds.2004.03.057)
+23. Boccardo F, Rubagotti A, Battaglia M, et al. Evaluation of tamoxifen and anastrozole in the prevention of gynecomastia and breast pain induced by bicalutamide monotherapy of prostate cancer. *J Clin Oncol.* 2005;23(4):808-815. [doi:10.1200/JCO.2005.12.013](https://doi.org/10.1200/JCO.2005.12.013)
+24. Plourde PV, Reiter EO, Jou HC, et al. Safety and efficacy of anastrozole for the treatment of pubertal gynecomastia: a randomized, double-blind, placebo-controlled trial. *J Clin Endocrinol Metab.* 2004;89(9):4428-4433. [doi:10.1210/jc.2004-0082](https://doi.org/10.1210/jc.2004-0082)
+25. Simon BE, Hoffman S, Kahn S. Classification and surgical correction of gynecomastia. *Plast Reconstr Surg.* 1973;51(1):48-52. [doi:10.1097/00006534-197301000-00009](https://doi.org/10.1097/00006534-197301000-00009)
+26. Rohrich RJ, Ha RY, Kenkel JM, et al. Classification and management of gynecomastia: defining the role of ultrasound-assisted liposuction. *Plast Reconstr Surg.* 2003;111(2):909-923. [doi:10.1097/01.PRS.0000042146.40379.25](https://doi.org/10.1097/01.PRS.0000042146.40379.25)
+27. Fruhstorfer BH, Malata CM. A systematic approach to the surgical treatment of gynaecomastia. *Br J Plast Surg.* 2003;56(3):237-246. [doi:10.1016/S0007-1226(03)00111-5](https://doi.org/10.1016/S0007-1226(03)00111-5)
+28. Kasielska A, Antoszewski B. Surgical management of gynecomastia: an outcome analysis. *Ann Plast Surg.* 2013;71(5):471-475. [doi:10.1097/SAP.0b013e31824e296a](https://doi.org/10.1097/SAP.0b013e31824e296a)
+29. Blau M, Hazani R. Correction of gynecomastia in body builders and patients with good physique. *Plast Reconstr Surg.* 2015;135(2):425-432. [doi:10.1097/PRS.0000000000000887](https://doi.org/10.1097/PRS.0000000000000887)
+`,
+  },
+  {
+    id: "163",
+    slug: "libido-basse-homme-causes-solutions",
+    title: "Libido basse chez l'homme : pourquoi l'envie disparaît, et comment la faire revenir",
+    seoTitle: "Libido basse chez l'homme : causes et solutions",
+    excerpt: "Une libido en berne n'est presque jamais « dans la tête » ou « dans les hormones » seulement. Voici comment fonctionne le désir masculin, ce qui le freine vraiment, le bilan à faire et ce qui le fait revenir, preuves à l'appui.",
+    metaDescription: "Libido basse chez l'homme : hormones (testostérone, prolactine, œstradiol), stress, déficit calorique, antidépresseurs, bilan utile et solutions prouvées.",
+    category: "hormones",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "17 min",
+    image: "/images/blog/libido-basse-homme-causes-solutions/libido-basse-homme-causes-solutions-hero.webp",
+    content: `# Libido basse chez l'homme : pourquoi l'envie disparaît, et comment la faire revenir
+
+![Silhouette d'un couple assis face au coucher de soleil, de dos, pour illustrer la baisse de libido chez l'homme et son impact sur le couple](/images/blog/libido-basse-homme-causes-solutions/libido-basse-homme-causes-solutions-hero.webp)
+
+En coaching, c'est rarement la première chose qu'on me dit. Ça sort au bout de quelques semaines, souvent au détour d'une question sur le sommeil ou l'énergie : « Et puis, franchement, j'ai plus trop envie. » Parfois en pleine sèche, parfois après une année de boulot épuisante, parfois depuis le début d'un traitement.
+
+La réaction habituelle, c'est de penser testostérone tout de suite. Elle compte, mais c'est une pièce parmi d'autres. Le désir dépend aussi de la dopamine, de la prolactine, de l'œstradiol, du sommeil, de l'énergie disponible, de l'humeur et de la relation. Quand on corrige seulement le chiffre de testostérone sans regarder le reste, on rate souvent la vraie cause.
+
+Dans cet article : la différence entre libido et excitation, les hormones et messagers du désir, les causes dans l'ordre où je les cherche, le bilan à faire, puis les solutions concrètes et les compléments, avec leur niveau de preuve réel.
+
+> **L'essentiel en 30 secondes**
+>
+> - Dans une grande cohorte d'hommes de 40 à 70 ans, **19 %** rapportaient une libido basse. Le lien avec la testostérone est réel à l'échelle d'une population, mais il prédit mal le cas individuel [3].
+> - Une libido basse, des érections matinales rares et une dysfonction érectile ensemble : c'est le trio le plus lié à une testostérone basse (**< 11 nmol/L** de totale et **< 220 pmol/L** de libre) [4].
+> - L'**œstradiol** est aussi nécessaire au désir masculin : en le bloquant, le désir baisse même quand la testostérone est maintenue [5].
+> - Une prépa physique sévère a fait passer la testostérone d'un culturiste naturel de **623 à 173 ng/dL**, avec un retour presque complet à la normale ensuite [18].
+> - Selon la molécule, **25,8 à 80,3 %** des patients sous certains antidépresseurs développent un trouble sexuel ; d'autres molécules ne font pas mieux ou pire que le placebo [14].
+> - Côté compléments, la maca et le fenugrec ont quelques essais positifs sur le désir. Le tribulus ne fait pas monter la testostérone [21][23][24].
+
+## Libido et excitation : deux choses différentes
+
+On mélange souvent les deux, et ça fausse tout le raisonnement.
+
+- **La libido, c'est l'envie.** Penser au sexe, avoir des fantasmes, chercher le contact, avoir envie d'initier. C'est le cerveau qui la gère.
+- **L'excitation, c'est la réponse du corps.** L'érection, la montée de la tension, la sensibilité. C'est la plomberie et les nerfs.
+
+On peut avoir envie mais une érection qui ne suit pas : c'est un problème d'excitation, que je traite dans [Érections matinales et dysfonction érectile](/blog/erections-matinales-dysfonction-erectile). On peut aussi avoir des érections parfaites le matin mais plus aucune envie : c'est un problème de désir. Et les deux s'entretiennent. Après quelques échecs d'érection, beaucoup d'hommes finissent par éviter le sexe, et ce qui ressemble à une libido basse est en fait de l'évitement.
+
+Une libido basse ne devient un vrai sujet que si elle vous gêne, vous ou votre couple. Dans la grande enquête britannique Natsal-3, **41,6 %** des hommes sexuellement actifs rapportaient au moins une difficulté sexuelle sur l'année, mais seulement **9,9 %** se disaient réellement en détresse à cause de leur vie sexuelle. Et **23,4 %** des hommes en couple notaient un décalage d'envie avec leur partenaire [2]. Un décalage n'est pas une maladie. Une chute nette par rapport à votre normal, si.
+
+Ce que ça change pour vous : avant de chercher une cause, posez la bonne question. Est-ce l'envie qui a baissé, la réponse du corps, ou les deux ? Est-ce nouveau, ou est-ce votre niveau habituel ?
+
+## La chimie du désir : accélérateur et frein
+
+Le modèle le plus utile que je connaisse vient des neurosciences du désir : un système d'excitation et un système d'inhibition qui travaillent en même temps [1]. Pensez à une voiture. Vous pouvez manquer d'accélérateur, ou rouler avec le frein à main serré. Chez la plupart des hommes qui me parlent de libido basse, c'est le frein qui est serré.
+
+![Schéma du désir masculin : les accélérateurs (dopamine, testostérone, œstradiol, ocytocine, contexte) face aux freins (prolactine élevée, sérotonine, stress, déficit énergétique, manque de sommeil et conflits)](/images/blog/libido-basse-homme-causes-solutions/libido-basse-homme-causes-solutions-schema-1.webp)
+
+### La dopamine : le moteur de l'envie
+
+Dans le cerveau, les circuits de la dopamine qui relient l'hypothalamus et le système limbique forment le cœur du système d'excitation sexuelle, aidés par les mélanocortines, l'ocytocine et la noradrénaline [1]. La dopamine ne fait pas « plaisir » à proprement parler : elle fait **chercher**. C'est l'anticipation, l'élan vers quelque chose. Quand elle est basse (fatigue, dépression, certains médicaments), plus rien ne donne envie, le sexe comme le reste.
+
+### La prolactine et la sérotonine : le frein
+
+En face, les systèmes opioïdes, endocannabinoïdes et sérotoninergiques s'activent pendant les périodes d'inhibition et empêchent les circuits du désir de s'allumer [1]. C'est ce qui se passe naturellement après l'orgasme : satiété, détente, désintérêt temporaire. J'en parle dans [Orgasme retardé et période réfractaire](/blog/orgasme-retarde-periode-refractaire).
+
+La **prolactine** est fabriquée par l'hypophyse et retenue en permanence par la dopamine. Quand elle est trop haute, elle coupe le désir. Dans une grande série italienne de 4 215 hommes consultant pour un trouble sexuel, 4,2 % avaient une prolactine élevée, avec un effet négatif sur le désir qui augmentait par paliers, et un désir qui revenait quand on normalisait la prolactine. L'effet sur l'érection était beaucoup plus limité [7]. Tout est détaillé ici : [Prolactine élevée chez l'homme : comment la faire baisser](/blog/prolactine-elevee-homme-comment-baisser).
+
+### La testostérone : le carburant, pas le volant
+
+La testostérone entretient le désir, mais la relation n'est pas linéaire. Dans l'étude de Massachusetts, la testostérone et la libido étaient fortement liées à l'échelle de la population, mais l'écart moyen de testostérone entre les hommes à libido basse et les autres était faible. Les auteurs concluaient qu'une libido basse, chez un homme donné, était un indicateur peu fiable de testostérone basse [3].
+
+En pratique : sous un certain seuil, propre à chacun, le désir s'effondre. Au-dessus, ajouter de la testostérone change peu de chose. Dans l'étude EMAS, la baisse du désir faisait partie des trois symptômes sexuels qui signaient une vraie carence, avec des érections matinales rares et une dysfonction érectile [4].
+
+### L'œstradiol : le partenaire oublié
+
+C'est le point le plus contre-intuitif. Dans une étude publiée dans le *New England Journal of Medicine*, 400 hommes de 20 à 50 ans ont eu leur production hormonale coupée, puis ont reçu différentes doses de testostérone, avec ou sans un médicament qui bloque sa transformation en œstradiol. Le désir baissait quand la dose de testostérone baissait. Et le déficit en œstrogènes contribuait lui aussi à la baisse de la fonction sexuelle [5]. Chez des hommes de plus de 65 ans traités par testostérone, l'amélioration du désir suivait la hausse de la testostérone **et** de l'œstradiol [10].
+
+Ce que ça change pour vous : écraser son œstradiol avec un anti-aromatase « pour être sec » ou par peur de la gynécomastie peut faire disparaître la libido. L'œstradiol doit être dans la norme, ni trop haut ni effondré.
+
+### L'ocytocine : le lien
+
+L'ocytocine monte pendant l'excitation et elle est nettement plus haute au moment de l'orgasme, chez l'homme comme chez la femme [6]. Elle participe au sentiment de proximité. C'est une des raisons pour lesquelles le contact physique sans objectif sexuel (se toucher, dormir ensemble, les câlins) entretient le désir dans un couple installé.
+
+## Les causes, dans l'ordre où je les cherche
+
+### 1. Le stress chronique et la fatigue
+
+Le désir est un luxe pour le cerveau. Quand il est en mode survie (charge de travail, soucis d'argent, manque de sommeil), il coupe ce qui n'est pas urgent. Le système d'inhibition prend le dessus [1].
+
+Le sommeil joue aussi sur les hormones : une semaine à 5 heures par nuit a fait baisser la testostérone de jour de 10 à 15 % chez des hommes jeunes en bonne santé [12]. Ajoutez la fatigue, l'irritabilité et le manque de temps à deux, et vous avez la cause la plus fréquente que je vois en coaching.
+
+### 2. Le déficit calorique et la sèche
+
+C'est la cause n°1 chez les pratiquants qui ont un objectif physique. Quand l'énergie disponible devient trop faible par rapport à ce que vous dépensez, le corps met en veille les fonctions qui ne servent pas à survivre : reproduction, libido, thyroïde. Le consensus du Comité international olympique sur le déficit énergétique relatif dans le sport (REDs) le reconnaît aussi chez l'homme [19].
+
+Le cas le plus parlant est celui d'un culturiste naturel suivi pendant 8 mois de préparation. Ses apports sont passés de 3 860 à 1 724 kcal par jour, son taux de gras mesuré au DEXA de 13,8 à 5,1 %. Sa testostérone est tombée de **623 à 173 ng/dL** (soit d'environ 21,6 à 6 nmol/L), sa T3 s'est effondrée. Cinq mois après la compétition, la plupart de ces changements avaient disparu [18].
+
+Ce que ça change pour vous : une libido qui s'éteint en fin de sèche est un signal attendu, pas une panne. Mais si elle dure, ou si elle arrive alors que vous n'êtes pas si sec, votre déficit est probablement trop agressif ou trop long. Les pauses diététiques, un déficit plus modéré et un retour progressif à la maintenance règlent souvent le problème. Mes articles sur la sèche détaillent comment faire.
+
+### 3. Le surentraînement, surtout en endurance
+
+Une enquête auprès de 1 077 hommes qui s'entraînent en endurance montre que ceux qui s'entraînaient au plus haut niveau d'intensité et le plus longtemps avaient plus souvent une libido basse. Ceux à l'intensité la plus faible avaient **6,9 fois** plus de chances d'avoir une libido normale ou haute que ceux à l'intensité maximale [17]. C'est une étude d'observation, mais elle colle à ce que je vois : volume énorme, peu de récupération, déficit chronique, et le désir disparaît.
+
+### 4. La dépression et les antidépresseurs
+
+La dépression et les troubles sexuels s'entretiennent dans les deux sens. Une méta-analyse d'études prospectives montre que la dépression augmente le risque de trouble sexuel d'environ 70 %, et qu'un trouble sexuel multiplie par 3 environ le risque de dépression ensuite [13]. Dans l'enquête Natsal-3, la dépression était l'un des facteurs les plus liés à une vie sexuelle dégradée chez l'homme [2].
+
+Le traitement peut aussi jouer. Selon une méta-analyse, plusieurs antidépresseurs (sertraline, venlafaxine, citalopram, paroxétine, fluoxétine, entre autres) entraînent un trouble sexuel chez **25,8 à 80,3 %** des patients, sur le désir, l'excitation ou l'orgasme. D'autres molécules, comme le bupropion, la mirtazapine ou l'agomélatine, ne faisaient pas significativement plus d'effets sexuels que le placebo [14]. Ne changez jamais de traitement seul : parlez-en à votre médecin, il existe souvent une alternative ou un ajustement.
+
+### 5. Le finastéride et les inhibiteurs de la 5-alpha-réductase
+
+Utilisé contre la chute de cheveux ou la prostate, le finastéride bloque la transformation de la testostérone en DHT. Dans une méta-analyse de 17 essais contrôlés chez des hommes traités pour la prostate (âge moyen 64 ans), ces médicaments augmentaient le risque de baisse du désir de **54 %** et de dysfonction érectile de **47 %** par rapport au placebo [15].
+
+Chez les hommes jeunes traités pour la chute de cheveux, des cas de troubles sexuels qui persistent après l'arrêt ont été décrits. Dans une série de 71 hommes qui s'étaient plaints de ces effets, 94 % rapportaient une baisse de libido, qui persistait en moyenne 40 mois après l'arrêt [16]. Attention à la lecture : il s'agit d'hommes recrutés parce qu'ils avaient des symptômes, ce qui ne dit pas quelle proportion des utilisateurs est concernée. Mais le risque mérite d'être discuté avant de commencer.
+
+### 6. La relation
+
+C'est souvent la cause dont on parle le moins. Dans Natsal-3, une vie sexuelle dégradée chez l'homme était associée au fait de ne pas être heureux dans sa relation (risque multiplié par 2,9), de ne pas réussir à parler de sexe facilement avec sa partenaire (multiplié par 2,4) ou de vivre une rupture [2]. Les conflits non réglés, la routine, le sentiment d'être jugé ou de ne pas être désiré freinent le désir aussi sûrement qu'une hormone basse.
+
+Un point utile : dans les couples installés, le désir spontané (« j'ai envie, d'un coup ») devient souvent plus rare, et le désir apparaît plutôt en réponse au contact, une fois qu'on a commencé. Ce n'est pas une panne, c'est une évolution fréquente. L'attendre pour initier, c'est parfois attendre longtemps.
+
+### 7. Les causes hormonales et médicales
+
+| Cause | Indices | Ce qui la confirme |
+|---|---|---|
+| Testostérone basse | Désir bas + érections matinales rares + fatigue | Testostérone totale basse le matin à jeun, sur 2 prises, testostérone libre [4][11] |
+| Prolactine élevée | Désir très bas, parfois écoulement mammaire, maux de tête | Prolactine à refaire au calme, recherche de macroprolactine [7] |
+| Œstradiol effondré | Prise d'anti-aromatase, articulations sèches | Œstradiol bas sur la prise de sang [5] |
+| Thyroïde | Fatigue, frilosité, prise de poids | TSH, T4 libre |
+| Arrêt de stéroïdes ou de SARMs | Désir effondré des semaines ou des mois après l'arrêt | LH, FSH, testostérone basses |
+| Obésité | Gras abdominal, apnée, testostérone basse | Tour de taille, testostérone, SHBG |
+
+Pour le détail de ce qui fait bouger la testostérone, voyez [Testostérone : ce qui la fait monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser).
+
+## Le bilan à faire
+
+Les recommandations de l'Endocrine Society sont claires : on ne parle de carence en testostérone qu'en présence de symptômes **et** d'une testostérone nettement basse sur au moins deux dosages, le matin à jeun, avec un dosage de testostérone libre si la SHBG est anormale ou si la testostérone totale est limite [11].
+
+| Examen | Pourquoi |
+|---|---|
+| Testostérone totale, le matin à jeun | C'est la condition de référence des recommandations. À refaire si basse [11] |
+| SHBG et testostérone libre (calculée ou mesurée) | Une SHBG haute peut cacher une testostérone libre basse |
+| LH et FSH | Savoir si le problème vient des testicules ou du cerveau |
+| Œstradiol | Ni trop haut, ni effondré [5] |
+| Prolactine | Surtout si le désir est très bas [7] |
+| TSH, T4 libre | Thyroïde |
+| Glycémie, HbA1c, lipides, NFS, ferritine | Énergie, métabolisme, carences |
+
+À côté de la prise de sang, je pose toujours les mêmes questions : combien d'heures de sommeil, quel déficit et depuis quand, quel volume d'entraînement, quel niveau de stress, quels médicaments ou produits, et comment va le couple. Dans la majorité des cas, la réponse est dans ces questions.
+
+> **Faites lire votre bilan sanguin**
+>
+> Si votre libido a chuté, je lis votre bilan avec vous : testostérone totale et libre, SHBG, œstradiol, prolactine, LH, thyroïde. Je vous dis ce qui est normal, ce qui coince, et quoi corriger en priorité, avec le médecin dans la boucle quand il le faut.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+## Les solutions concrètes
+
+### 1. Sortir du déficit et récupérer
+
+Si vous êtes en sèche depuis des mois, c'est la priorité. Remontez progressivement vers la maintenance, faites des pauses diététiques, et acceptez de rester un peu moins sec. Dans le cas du culturiste naturel, la testostérone est revenue quand l'alimentation et le poids sont remontés [18]. Côté entraînement, réduisez le volume d'endurance si vous en faites beaucoup [17], et gardez des séances de force bien récupérées.
+
+### 2. Perdre du gras si vous en avez trop
+
+À l'inverse, chez l'homme en surpoids, perdre du gras fait remonter la testostérone. Une méta-analyse trouve une hausse moyenne de la testostérone totale de **2,9 nmol/L** avec un régime hypocalorique, et de **8,7 nmol/L** après une chirurgie bariatrique. Plus la perte de poids est grande, plus la hausse est importante, et l'œstradiol baisse en parallèle [20]. Le bon déficit, c'est celui qui fait perdre du gras sans vous épuiser.
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+### 3. Dormir
+
+Sept à neuf heures, horaires réguliers, et dépistage d'une apnée si vous ronflez fort avec une fatigue chronique. C'est le levier le plus simple, et l'un des plus sous-estimés [12].
+
+### 4. S'occuper de la tête
+
+Le stress chronique et la dépression ne se règlent pas avec un complément. Une thérapie, un médecin, parfois un changement de traitement font plus pour la libido que n'importe quel produit [13][14]. Si vous êtes sous antidépresseur et que la libido a disparu, parlez-en franchement : c'est un effet fréquent, connu, et souvent gérable.
+
+### 5. S'occuper du couple
+
+Parler du sujet, sans reproche. Recréer du temps à deux qui ne soit pas que de la logistique. Remettre du contact physique sans objectif. Si le dialogue est bloqué, une thérapie de couple ou un sexologue peut débloquer en quelques séances ce qui traîne depuis des années. Natsal-3 montre bien que la capacité à parler de sexe avec sa partenaire est liée à une meilleure vie sexuelle [2].
+
+### 6. Les traitements médicaux, quand il y a une vraie carence
+
+Si votre testostérone est réellement basse sur plusieurs dosages, avec des symptômes, un traitement de testostérone peut se discuter avec un médecin, qui recherchera d'abord la cause [11]. Dans les Testosterone Trials, chez des hommes de 65 ans et plus avec une testostérone basse, le traitement a amélioré l'activité sexuelle, le désir et l'érection, avec un bénéfice qualifié de modéré [9]. Une méta-analyse plus ancienne trouvait une amélioration modérée des pensées sexuelles et de la motivation chez les hommes dont la testostérone de départ était en moyenne sous 12 nmol/L [8].
+
+Deux points importants. Un traitement de testostérone met en pause votre propre production et réduit la fertilité : il ne se commence pas sans y avoir réfléchi, encore moins si vous voulez des enfants [11]. Et une prolactine élevée ou une cause hypophysaire se traitent autrement. Je ne donne aucune posologie : c'est un traitement qui se prescrit et se surveille.
+
+## Les compléments : ce que disent vraiment les études
+
+Les compléments pour la libido sont un marché énorme et des preuves maigres. Voici le tri :
+
+| Complément | Ce que montrent les études | Mon avis |
+|---|---|---|
+| **Maca** | Essai de 12 semaines chez des hommes en bonne santé (1,5 ou 3 g par jour) : désir amélioré à partir de 8 semaines, sans changement de testostérone ni d'œstradiol [21]. Une revue conclut à des preuves limitées, sur peu d'essais [22] | L'option la plus défendable pour le désir lui-même. Ça n'agit pas via les hormones |
+| **Fenugrec (extrait standardisé)** | Un essai sur 60 hommes, 6 semaines : amélioration de certains aspects de la libido (excitation, orgasme), testostérone et prolactine restées dans la norme [23] | Prometteur, mais une seule étude sur un extrait de marque |
+| **Ashwagandha** | Essai chez des hommes de 40 à 70 ans en surpoids : testostérone +14,7 % par rapport au placebo, mais **pas de différence** sur le bien-être sexuel [25] | Utile pour le stress et le sommeil, pas un aphrodisiaque démontré. Voir [Ashwagandha KSM-66](/blog/ashwagandha-ksm66-stress-testosterone-cortisol) |
+| **Tongkat ali (Eurycoma longifolia)** | Méta-analyse de 5 essais : hausse significative de la testostérone totale, surtout chez les hommes hypogonadiques [26] | Peut aider si la testostérone est basse. Effet direct sur le désir moins étudié |
+| **Tribulus** | Revue critique : l'idée qu'il fait monter la testostérone est contredite par les données. Quelques signaux sur le désir et l'érection, mécanisme inconnu [24] | Ne l'achetez pas pour la testostérone |
+| **Zinc, vitamine D, magnésium** | Utiles en cas de carence | Corrigez une carence si le bilan en montre une, sinon ça ne fera pas remonter la libido |
+
+Mon conseil : ne commencez pas par les compléments. Ils viennent après le sommeil, l'alimentation, l'entraînement et le bilan. Et méfiez-vous des « boosters » qui promettent un effet en une prise : certains contiennent des molécules médicamenteuses non déclarées.
+
+## Plan d'action
+
+| Étape | Ce que vous faites |
+|---|---|
+| **1. Clarifier** | Est-ce l'envie ou l'érection ? Depuis quand ? Lié à un événement (sèche, traitement, stress, rupture) ? |
+| **2. Les bases, 4 semaines** | 7 à 9 h de sommeil, pas de déficit agressif, volume d'entraînement raisonnable, au moins un jour sans entraînement par semaine |
+| **3. Le bilan** | Testostérone totale le matin à jeun (à refaire si basse), SHBG, testostérone libre, LH, FSH, œstradiol, prolactine, TSH, glycémie, ferritine |
+| **4. Les médicaments** | Faites la liste avec votre médecin : antidépresseurs, finastéride, anti-aromatase, autres |
+| **5. La tête et le couple** | Parler du sujet, avec votre partenaire et si besoin avec un professionnel |
+| **6. Si un chiffre est anormal** | Consultation médicale pour en trouver la cause, avant tout traitement |
+| **7. En option** | Maca ou fenugrec pendant 8 à 12 semaines, une fois le reste en place |
+
+## FAQ : libido basse chez l'homme
+
+### Pourquoi je n'ai plus de libido alors que ma testostérone est normale ?
+
+Parce que la testostérone n'est qu'une pièce du désir. Le stress, la fatigue, le déficit calorique, la dépression, certains médicaments, une prolactine haute, un œstradiol effondré ou la relation peuvent couper l'envie avec une testostérone parfaitement normale [1][5][7].
+
+### Le régime peut-il faire baisser la libido ?
+
+Oui, surtout un déficit long ou agressif. Chez un culturiste naturel en préparation, la testostérone est passée de 623 à 173 ng/dL, puis est revenue presque à la normale après la compétition [18]. Une baisse de désir en fin de sèche est fréquente et réversible.
+
+### Les antidépresseurs font-ils baisser la libido ?
+
+Plusieurs le font souvent : selon les molécules, 25,8 à 80,3 % des patients ont des effets sexuels [14]. D'autres en ont peu. N'arrêtez rien vous-même, parlez-en à votre médecin pour envisager une alternative.
+
+### Le finastéride fait-il baisser la libido ?
+
+Il augmente le risque de baisse du désir et de dysfonction érectile dans les essais contrôlés [15]. Des cas de symptômes persistants après l'arrêt ont été décrits [16]. C'est un point à discuter avec votre médecin avant de commencer.
+
+### Quelle est la meilleure plante pour la libido masculine ?
+
+La maca a les données les plus directes sur le désir, avec un effet après environ 8 semaines, mais les preuves restent limitées [21][22]. Le fenugrec a un essai positif [23]. Le tribulus ne fait pas monter la testostérone [24].
+
+### L'œstradiol est-il utile pour la libido chez l'homme ?
+
+Oui. Quand on le bloque, le désir baisse même si la testostérone est maintenue [5]. Il doit rester dans la norme : un anti-aromatase pris sans raison peut faire disparaître la libido.
+
+### Quand faut-il consulter pour une libido basse ?
+
+Si la baisse est nette, dure plus de quelques semaines et vous gêne, ou si elle s'accompagne d'érections matinales rares, de fatigue, de maux de tête ou d'un écoulement mammaire. Un bilan hormonal et une discussion sur les médicaments sont alors la base [4][11].
+
+## Verdict
+
+Une libido basse est presque toujours un signal, pas une fatalité. Le plus souvent, le frein est serré : sommeil, stress, déficit, surentraînement, humeur, médicaments, couple. Parfois, l'accélérateur manque : testostérone basse, œstradiol effondré, prolactine trop haute. Le bon ordre, c'est clarifier, corriger les bases, faire un vrai bilan, puis traiter la cause. Les compléments viennent à la fin, et aucun ne rattrapera une sèche trop longue ou des nuits de 5 heures.
+
+> **Travailler avec moi**
+>
+> Si votre libido a décroché en pleine sèche, sous la pression du travail ou sans raison claire, je reprends avec vous le bilan, l'alimentation, l'entraînement et le sommeil. On retrouve un plan qui vous fait progresser sans éteindre le reste.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## À lire aussi
+
+- [Érections matinales et dysfonction érectile : le guide](/blog/erections-matinales-dysfonction-erectile)
+- [Prolactine élevée chez l'homme : comment la faire baisser](/blog/prolactine-elevee-homme-comment-baisser)
+- [Testostérone : ce qui la fait monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser)
+- [Orgasme retardé et période réfractaire](/blog/orgasme-retarde-periode-refractaire)
+
+## Références
+
+1. Pfaus JG. Pathways of sexual desire. *J Sex Med.* 2009;6(6):1506-1533. [doi:10.1111/j.1743-6109.2009.01309.x](https://doi.org/10.1111/j.1743-6109.2009.01309.x)
+2. Mitchell KR, Mercer CH, Ploubidis GB, et al. Sexual function in Britain: findings from the third National Survey of Sexual Attitudes and Lifestyles (Natsal-3). *Lancet.* 2013;382(9907):1817-1829. [doi:10.1016/S0140-6736(13)62366-1](https://doi.org/10.1016/S0140-6736(13)62366-1)
+3. Travison TG, Morley JE, Araujo AB, O'Donnell AB, McKinlay JB. The relationship between libido and testosterone levels in aging men. *J Clin Endocrinol Metab.* 2006;91(7):2509-2513. [doi:10.1210/jc.2005-2508](https://doi.org/10.1210/jc.2005-2508)
+4. Wu FC, Tajar A, Beynon JM, et al. Identification of late-onset hypogonadism in middle-aged and elderly men. *N Engl J Med.* 2010;363(2):123-135. [doi:10.1056/NEJMoa0911101](https://doi.org/10.1056/NEJMoa0911101)
+5. Finkelstein JS, Lee H, Burnett-Bowie SA, et al. Gonadal steroids and body composition, strength, and sexual function in men. *N Engl J Med.* 2013;369(11):1011-1022. [doi:10.1056/NEJMoa1206168](https://doi.org/10.1056/NEJMoa1206168)
+6. Carmichael MS, Humbert R, Dixen J, Palmisano G, Greenleaf W, Davidson JM. Plasma oxytocin increases in the human sexual response. *J Clin Endocrinol Metab.* 1987;64(1):27-31. [doi:10.1210/jcem-64-1-27](https://doi.org/10.1210/jcem-64-1-27)
+7. Corona G, Rastrelli G, Bianchi N, et al. Hyperprolactinemia and male sexual function: focus on erectile dysfunction and sexual desire. *Int J Impot Res.* 2024;36(4):324-332. [doi:10.1038/s41443-023-00717-1](https://doi.org/10.1038/s41443-023-00717-1)
+8. Isidori AM, Giannetta E, Gianfrilli D, et al. Effects of testosterone on sexual function in men: results of a meta-analysis. *Clin Endocrinol (Oxf).* 2005;63(4):381-394. [doi:10.1111/j.1365-2265.2005.02350.x](https://doi.org/10.1111/j.1365-2265.2005.02350.x)
+9. Snyder PJ, Bhasin S, Cunningham GR, et al. Effects of testosterone treatment in older men. *N Engl J Med.* 2016;374(7):611-624. [doi:10.1056/NEJMoa1506119](https://doi.org/10.1056/NEJMoa1506119)
+10. Cunningham GR, Stephens-Shields AJ, Rosen RC, et al. Testosterone treatment and sexual function in older men with low testosterone levels. *J Clin Endocrinol Metab.* 2016;101(8):3096-3104. [doi:10.1210/jc.2016-1645](https://doi.org/10.1210/jc.2016-1645)
+11. Bhasin S, Brito JP, Cunningham GR, et al. Testosterone therapy in men with hypogonadism: an Endocrine Society clinical practice guideline. *J Clin Endocrinol Metab.* 2018;103(5):1715-1744. [doi:10.1210/jc.2018-00229](https://doi.org/10.1210/jc.2018-00229)
+12. Leproult R, Van Cauter E. Effect of 1 week of sleep restriction on testosterone levels in young healthy men. *JAMA.* 2011;305(21):2173-2174. [doi:10.1001/jama.2011.710](https://doi.org/10.1001/jama.2011.710)
+13. Atlantis E, Sullivan T. Bidirectional association between depression and sexual dysfunction: a systematic review and meta-analysis. *J Sex Med.* 2012;9(6):1497-1507. [doi:10.1111/j.1743-6109.2012.02709.x](https://doi.org/10.1111/j.1743-6109.2012.02709.x)
+14. Serretti A, Chiesa A. Treatment-emergent sexual dysfunction related to antidepressants: a meta-analysis. *J Clin Psychopharmacol.* 2009;29(3):259-266. [doi:10.1097/JCP.0b013e3181a5233f](https://doi.org/10.1097/JCP.0b013e3181a5233f)
+15. Corona G, Tirabassi G, Santi D, et al. Sexual dysfunction in subjects treated with inhibitors of 5α-reductase for benign prostatic hyperplasia: a comprehensive review and meta-analysis. *Andrology.* 2017;5(4):671-678. [doi:10.1111/andr.12353](https://doi.org/10.1111/andr.12353)
+16. Irwig MS, Kolukula S. Persistent sexual side effects of finasteride for male pattern hair loss. *J Sex Med.* 2011;8(6):1747-1753. [doi:10.1111/j.1743-6109.2011.02255.x](https://doi.org/10.1111/j.1743-6109.2011.02255.x)
+17. Hackney AC, Lane AR, Register-Mihalik J, O'Leary CB. Endurance exercise training and male sexual libido. *Med Sci Sports Exerc.* 2017;49(7):1383-1388. [doi:10.1249/MSS.0000000000001235](https://doi.org/10.1249/MSS.0000000000001235)
+18. Pardue A, Trexler ET, Sprod LK. Case study: unfavorable but transient physiological changes during contest preparation in a drug-free male bodybuilder. *Int J Sport Nutr Exerc Metab.* 2017;27(6):550-559. [doi:10.1123/ijsnem.2017-0064](https://doi.org/10.1123/ijsnem.2017-0064)
+19. Mountjoy M, Ackerman KE, Bailey DM, et al. 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). *Br J Sports Med.* 2023;57(17):1073-1097. [doi:10.1136/bjsports-2023-106994](https://doi.org/10.1136/bjsports-2023-106994)
+20. Corona G, Rastrelli G, Monami M, et al. Body weight loss reverts obesity-associated hypogonadotropic hypogonadism: a systematic review and meta-analysis. *Eur J Endocrinol.* 2013;168(6):829-843. [doi:10.1530/EJE-12-0955](https://doi.org/10.1530/EJE-12-0955)
+21. Gonzales GF, Córdova A, Vega K, et al. Effect of Lepidium meyenii (MACA) on sexual desire and its absent relationship with serum testosterone levels in adult healthy men. *Andrologia.* 2002;34(6):367-372. [doi:10.1046/j.1439-0272.2002.00519.x](https://doi.org/10.1046/j.1439-0272.2002.00519.x)
+22. Shin BC, Lee MS, Yang EJ, Lim HS, Ernst E. Maca (L. meyenii) for improving sexual function: a systematic review. *BMC Complement Altern Med.* 2010;10:44. [doi:10.1186/1472-6882-10-44](https://doi.org/10.1186/1472-6882-10-44)
+23. Steels E, Rao A, Vitetta L. Physiological aspects of male libido enhanced by standardized Trigonella foenum-graecum extract and mineral formulation. *Phytother Res.* 2011;25(9):1294-1300. [doi:10.1002/ptr.3360](https://doi.org/10.1002/ptr.3360)
+24. Neychev V, Mitev V. Pro-sexual and androgen enhancing effects of Tribulus terrestris L.: fact or fiction. *J Ethnopharmacol.* 2016;179:345-355. [doi:10.1016/j.jep.2015.12.055](https://doi.org/10.1016/j.jep.2015.12.055)
+25. Lopresti AL, Drummond PD, Smith SJ. A randomized, double-blind, placebo-controlled, crossover study examining the hormonal and vitality effects of ashwagandha (Withania somnifera) in aging, overweight males. *Am J Mens Health.* 2019;13(2):1557988319835985. [doi:10.1177/1557988319835985](https://doi.org/10.1177/1557988319835985)
+26. Leisegang K, Finelli R, Sikka SC, Panner Selvam MK. Eurycoma longifolia (Jack) improves serum total testosterone in men: a systematic review and meta-analysis of clinical trials. *Medicina (Kaunas).* 2022;58(8):1047. [doi:10.3390/medicina58081047](https://doi.org/10.3390/medicina58081047)
+`,
+  },
+  {
+    id: "164",
+    slug: "medicaments-perte-de-gras-ce-qui-marche",
+    title: "Médicaments pour perdre du gras : ce qui marche vraiment, ce qui est autorisé, ce qui est dangereux",
+    seoTitle: "Médicaments perte de gras : ce qui marche vraiment",
+    excerpt: "Sémaglutide, tirzépatide, metformine, orlistat, éphédrine, yohimbine, L-carnitine, berbérine : ce que chaque molécule fait vraiment à votre masse grasse, ce qu'elle coûte en effets indésirables et ce que la loi française autorise.",
+    metaDescription: "Médicaments pour perdre du gras : GLP-1, tirzépatide, metformine, orlistat, éphédrine, yohimbine, carnitine. Efficacité, risques et statut en France.",
+    category: "metabolisme",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "18 min",
+    image: "/images/blog/medicaments-perte-de-gras-ce-qui-marche/medicaments-perte-de-gras-ce-qui-marche-hero.webp",
+    content: `# Médicaments pour perdre du gras : ce qui marche vraiment, ce qui est autorisé, ce qui est dangereux
+
+![Gélules orange et blanches renversées d'un flacon de pharmacie sur un fond orange](/images/blog/medicaments-perte-de-gras-ce-qui-marche/medicaments-perte-de-gras-ce-qui-marche-hero.webp)
+
+En salle, la pharmacologie de la sèche se transmet comme une recette de famille. Untel jure par la yohimbine à jeun avant le cardio, un autre a « séché » à l'ECA dans les années 2000, un troisième a trouvé un stylo de rétatrutide sur Telegram. Pendant ce temps, les seuls médicaments qui font réellement perdre 15 à 20 % du poids corporel sont arrivés en pharmacie, et depuis juin 2026 certains sont remboursés en France.
+
+Dans cet article, je passe en revue les **médicaments de la perte de gras** un par un : comment ils agissent, combien ils font perdre dans les essais, ce qu'ils coûtent en effets indésirables et ce que la loi française autorise. Puis la question que personne ne pose au départ : que deviennent votre muscle et votre poids le jour où vous arrêtez ? Vous ne trouverez ici **aucune posologie** : ce sont des décisions qui se prennent avec un médecin.
+
+> **L'essentiel en 30 secondes**
+>
+> - Le sémaglutide a fait perdre en moyenne 14,9 % du poids en 68 semaines contre 2,4 % sous placebo, et le tirzépatide jusqu'à 20,9 % en 72 semaines contre 3,1 % [1][3]. Aucune autre classe n'approche ces chiffres.
+> - La metformine, hors diabète, fait perdre environ 2 % du poids [11]. L'orlistat, 5,8 kg contre 3,0 kg sous placebo en 4 ans, avec seulement 52 % des patients qui sont allés au bout [14].
+> - Éphédrine et caféine : environ 0,9 kg de plus par mois que le placebo, sur 6 mois maximum, avec un risque de palpitations et de troubles psychiatriques multiplié par 2,2 à 3,6 [16].
+> - Yohimbine, L-carnitine, berbérine : des effets de l'ordre de 1 à 2 kg au mieux, sur des études petites ou hétérogènes [19][20][22].
+> - À l'arrêt du tirzépatide, les participants ont repris 14 % de leur poids en un an, contre une perte supplémentaire de 5,5 % chez ceux qui ont continué [9].
+> - En France, Wegovy et Mounjaro sont remboursés depuis le 15 juin 2026 sous conditions strictes. L'éphédra est interdite depuis 2003, l'écorce de yohimbe dans les aliments depuis 2019 [27][28][30].
+
+## Comment un médicament peut faire perdre du gras : 4 leviers, pas plus
+
+![Schéma des six cibles des médicaments de la perte de gras : cerveau, estomac, intestin, foie, tissu adipeux et muscle, avec les molécules associées et leur niveau d'effet](/images/blog/medicaments-perte-de-gras-ce-qui-marche/medicaments-perte-de-gras-ce-qui-marche-schema-1.webp)
+
+Votre masse grasse est un compte en banque d'énergie : pour qu'il baisse, les sorties doivent dépasser les entrées, durablement. Un médicament ne peut agir que sur quatre leviers :
+
+1. **Faire manger moins** (appétit, satiété) : les GLP-1, de loin le levier le plus puissant.
+2. **Faire absorber moins** : l'orlistat, qui bloque une partie de la digestion des graisses.
+3. **Faire dépenser plus** via le système nerveux sympathique : éphédrine, caféine, yohimbine.
+4. **Changer la gestion des carburants** (glucose du foie, oxydation des graisses) : metformine, berbérine, carnitine.
+
+Le piège, c'est de croire que le levier 4 suffit. « Brûler plus de graisses » pendant un cardio ne sert à rien si vous remangez la différence ensuite : seul compte le bilan sur plusieurs semaines. C'est pour ça que les molécules qui agissent sur l'appétit écrasent toutes les autres dans les essais.
+
+## GLP-1 et tirzépatide : les seuls à changer vraiment la donne
+
+### Comment ils agissent
+
+Le GLP-1 est une hormone que votre intestin libère après un repas. Il stimule l'insuline quand la glycémie monte, ralentit la vidange de l'estomac et surtout agit sur les centres de la faim dans le cerveau. Le GLP-1 naturel disparaît en quelques minutes ; le **sémaglutide** (Wegovy pour l'obésité, Ozempic pour le diabète) en est une version modifiée qui reste active une semaine. Le **tirzépatide** (Mounjaro) ajoute une deuxième cible, le récepteur du GIP. Le **rétatrutide** en ajoute une troisième, le glucagon, mais il n'est autorisé nulle part.
+
+Concrètement, ce n'est pas une volonté de fer retrouvée. C'est le **« bruit alimentaire »** qui baisse : on pense moins à manger, on est rassasié avec une demi-assiette. Le déficit devient supportable, et c'est tout le secret.
+
+### Ce que montrent les grands essais
+
+- **STEP 1** (sémaglutide, 1 961 adultes sans diabète, 68 semaines) : −14,9 % du poids contre −2,4 % sous placebo, soit −15,3 kg contre −2,6 kg [1].
+- **SURMOUNT-1** (tirzépatide, 2 539 adultes, 72 semaines) : jusqu'à −20,9 % à la dose la plus élevée contre −3,1 % sous placebo [3].
+- **SURMOUNT-5**, le face-à-face (751 adultes sans diabète, 72 semaines) : −20,2 % sous tirzépatide contre −13,7 % sous sémaglutide, et −18,4 cm de tour de taille contre −13,0 cm [4]. Précision utile : essai ouvert, financé par Lilly, le fabricant du tirzépatide.
+
+Le bénéfice dépasse la balance. Dans **SELECT**, 17 604 personnes en surpoids avec une maladie cardiovasculaire, sans diabète, ont été suivies près de 40 mois. Sous sémaglutide, le risque d'infarctus, d'AVC ou de décès cardiovasculaire a baissé de 20 % (6,5 % contre 8,0 % des participants) [5]. C'est ce qui sépare un médicament de l'obésité d'un simple coupe-faim.
+
+### Les effets indésirables
+
+Ils sont surtout **digestifs**, fréquents, et liés à la montée de dose. Dans les essais STEP, sous sémaglutide 2,4 mg contre placebo : nausées 43,9 % contre 16,1 %, diarrhée 29,7 % contre 15,9 %, vomissements 24,5 % contre 6,3 %, constipation 24,2 % contre 11,1 % [2]. Ils étaient surtout légers à modérés et passagers, et seuls 4,3 % des patients ont arrêté à cause d'eux. La perte de poids était quasiment la même avec ou sans nausées : le médicament ne fait pas maigrir parce qu'il rend malade.
+
+Sur la durée, c'est moins anodin : dans SELECT, 16,6 % des patients sous sémaglutide ont arrêté pour effets indésirables, contre 8,2 % sous placebo [5]. L'Agence européenne du médicament a aussi reconnu en 2025 une atteinte très rare du nerf optique (**NOIAN**), jusqu'à 1 personne sur 10 000 [10] : toute baisse brutale de la vue impose de consulter sans attendre.
+
+### Le rétatrutide : puissant, mais hors du circuit
+
+Le rétatrutide affiche dans ses essais des pertes encore supérieures au tirzépatide. Mais il n'est autorisé nulle part, et l'ANSM l'a cité nommément en 2026 parmi les « peptides » vendus illégalement en ligne, après des signalements dont certains ont conduit à des hospitalisations [29]. Le flacon acheté sur internet n'est pas la molécule des essais : dosage, pureté, stérilité, rien n'est garanti. Tout est détaillé dans [rétatrutide, ce qu'on sait vraiment en 2026](/blog/retatrutide-ce-quon-sait-vraiment-2026).
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+## Metformine : le médicament qu'on surestime pour la sèche
+
+La metformine, traitement de première ligne du diabète de type 2, freine la production de glucose par le foie et améliore la sensibilité à l'insuline. Sur les forums, on la vend comme un « bloqueur de stockage » : moins d'insuline, donc moins de gras. Le raisonnement est séduisant. Les chiffres, beaucoup moins.
+
+Dans le **Diabetes Prevention Program**, la metformine a fait perdre **2,06 % du poids** contre 0,02 % sous placebo, et cette perte d'environ 2 % s'est maintenue une dizaine d'années chez ceux qui continuaient le traitement [11]. Sur 100 kg, ça fait 2 kg. Une méta-analyse de 49 essais chez des personnes en obésité sans diabète confirme : environ 0,56 kg/m² d'IMC en moins par rapport au placebo, pas mieux qu'une modification du mode de vie, moins bien que l'orlistat, avec des essais de qualité faible [12].
+
+Pour un pratiquant, il y a pire que la modestie de l'effet. Chez des adultes de plus de 65 ans suivant 14 semaines de musculation encadrée, ceux sous metformine ont **gagné moins de masse maigre et de muscle de la cuisse** que ceux sous placebo [13]. Les auteurs ont observé une activation de l'AMPK, un capteur d'énergie, et une tendance au freinage de mTORC1, la voie de construction musculaire. C'est une population âgée, mais prendre de la metformine « pour sécher » en cherchant à garder son muscle ne tient pas debout.
+
+En France, elle n'est autorisée que dans le diabète, et l'ANSM a interdit dès 2012 son incorporation dans les préparations magistrales destinées à faire maigrir [27]. Diabétique ou prédiabétique : excellent médicament. Pour une sèche : non.
+
+## Orlistat : efficace sur le papier, pénible dans la vraie vie
+
+L'orlistat bloque les lipases, les enzymes qui découpent les graisses dans l'intestin : une partie des graisses du repas part dans les selles. Dans **XENDOS**, 3 305 personnes en obésité suivies 4 ans ont perdu 5,8 kg sous orlistat contre 3,0 kg sous placebo, avec 37 % de diabètes en moins (6,2 % contre 9,0 %) [14]. Mais le chiffre qui compte est ailleurs : seuls **52 % des patients sous orlistat** sont allés au bout (34 % sous placebo).
+
+La raison, tous ceux qui l'ont essayé la connaissent : si le repas est gras, selles grasses, besoins urgents, fuites huileuses. Le médicament punit les écarts. L'absorption des vitamines A, D, E et K peut aussi baisser. En France, Xenical est sur ordonnance, et Alli, la version vendue sans ordonnance, n'est plus commercialisé depuis 2012 [27]. Pour un pratiquant qui mange déjà peu gras en sèche, l'intérêt est faible.
+
+## Caféine et éphédrine : l'ancien « stack » des sèches
+
+L'éphédrine stimule le système nerveux sympathique, celui du « combat ou fuite » : un peu plus de dépense, moins de faim, plus de graisses libérées par les adipocytes. La caféine freine la dégradation de l'AMPc, le messager qui commande la lipolyse dans la cellule grasse. On les a longtemps associés, d'où le fameux « ECA » (éphédrine, caféine, aspirine) des années 1990-2000.
+
+La méta-analyse de référence conclut à environ **0,9 kg par mois de plus que le placebo**, sur des essais qui n'ont jamais dépassé **6 mois** [16]. Aucune donnée à long terme. En face, le risque de symptômes psychiatriques, digestifs, autonomes et de **palpitations** était multiplié par 2,2 à 3,6 [16]. Pour la caféine seule, une méta-analyse de 13 essais trouve une baisse du poids et de la masse grasse, mais avec des résultats qui partent dans tous les sens d'une étude à l'autre (hétérogénéité supérieure à 90 %) [17].
+
+En France, l'importation, la prescription et la délivrance de l'**éphédra** (ma huang) sont interdites depuis le 8 octobre 2003, à cause d'effets cardiovasculaires et neuropsychiatriques graves, parfois mortels, et l'ANSM en retrouve dans des compléments frelatés [27]. La caféine reste en vente libre : utile pour la performance, petit effet coupe-faim, mais un coup de pouce, pas un moteur. Et si elle abîme votre sommeil, elle vous coûte plus qu'elle ne vous rapporte.
+
+## Yohimbine : la molécule des « graisses tenaces »
+
+Les cellules grasses ont deux types de récepteurs à l'adrénaline : les bêta **accélèrent** la libération des graisses, les **alpha-2** la **freinent**. Certaines zones (bas du ventre chez l'homme, cuisses chez la femme) seraient plus riches en alpha-2, d'où la graisse « tenace ». La yohimbine bloque les alpha-2 : sur le papier, elle lève le frein.
+
+C'est là que ça se gâte. L'essai le plus cité porte sur **20 footballeurs professionnels** pendant **21 jours** : masse grasse passée de 9,3 % à 7,1 % sous yohimbine, sans changement du poids, du muscle ni des performances [19]. Vingt personnes, trois semaines : un signal, pas une preuve. Il n'existe aucun grand essai long.
+
+La yohimbine augmente la tension, la fréquence cardiaque et l'anxiété. Le résumé des caractéristiques du médicament français classe l'insomnie, l'anxiété, l'agitation et l'irritabilité parmi les effets fréquents, les palpitations et la tachycardie parmi les effets peu fréquents, et décrit après des surdosages massifs des convulsions et une fibrillation auriculaire [30]. Elle est contre-indiquée en cas de maladie cardiaque, d'hypertension, d'hypotension ou de trouble panique.
+
+En France, le **chlorhydrate de yohimbine** est un médicament sur ordonnance, inscrit sur la liste I, indiqué comme traitement d'appoint de l'insuffisance érectile [30]. L'**écorce de yohimbe** et ses préparations sont interdites dans tous les aliments de l'Union européenne, compléments compris, depuis le 15 mai 2019 [30]. La gélule de « yohimbine HCl » achetée en ligne n'est donc ni un complément légal, ni un médicament contrôlé.
+
+## L-carnitine : la navette qui ne manque à personne
+
+La carnitine transporte les acides gras jusque dans la mitochondrie, où ils sont brûlés. D'où l'idée : plus de carnitine, plus de graisses brûlées. Sauf que la faire entrer dans le muscle est difficile : il a fallu l'associer à **80 g de glucides deux fois par jour pendant 24 semaines**, pour faire monter l'insuline, afin d'augmenter la carnitine musculaire de 21 % [21]. Plus de 600 kcal de glucides par jour pour un « brûle-graisse » : on voit la contradiction en sèche.
+
+La méta-analyse de 9 essais (911 participants) trouve **1,33 kg** de perte en plus du contrôle, avec un effet qui **diminue avec la durée** [20]. Vendue librement en complément, peu risquée, elle ne fera pas la différence sur votre sèche.
+
+## Berbérine : la « metformine naturelle » ?
+
+La berbérine, alcaloïde de l'épine-vinette ou de l'hydraste, active elle aussi l'AMPK et baisse la glycémie, d'où son surnom. Sur le poids, les méta-analyses se contredisent. L'une, sur 12 essais, trouve **−2,07 kg** et −1,08 cm de tour de taille [22]. Une autre, sur 10 essais, ne trouve **aucun effet significatif sur le poids** (−0,11 kg), mais une petite baisse de l'IMC et du tour de taille [23]. Ce genre de divergence trahit des essais petits et de qualité variable.
+
+Surtout, la berbérine n'est pas anodine. L'ANSES a estimé en 2019 que ses effets pharmacologiques sont avérés aux quantités vendues dans les compléments, a identifié un risque d'**hypoglycémie** et d'interactions médicamenteuses, et déconseille ces produits aux femmes enceintes ou allaitantes, aux personnes diabétiques, à celles qui ont des troubles du foie ou du cœur, ainsi qu'aux enfants et adolescents [24]. Sous traitement, demandez l'avis de votre médecin ou pharmacien. Le détail est dans [berbérine, glycémie et métabolisme](/blog/berberine-glycemie-metabolisme-naturel).
+
+## Ceux qui ont été retirés, et ceux qui tuent
+
+L'histoire des médicaments de l'obésité est une suite de retraits, et plusieurs de ces molécules circulent encore sous le manteau.
+
+- **Sibutramine** : un coupe-faim central. Dans l'essai SCOUT, chez des patients à risque cardiovasculaire, elle a augmenté les infarctus non mortels (4,1 % contre 3,2 %) et les AVC non mortels (2,6 % contre 1,9 %) [25]. Retirée, elle réapparaît, non déclarée, dans des gélules « minceur » frelatées vendues en ligne [27].
+- **Rimonabant** : retiré du marché, son rapport bénéfice-risque s'étant révélé défavorable [27].
+- **Hormones thyroïdiennes** : interdites dans les préparations magistrales en France depuis 2006 [27]. Provoquer une hyperthyroïdie pour maigrir, c'est aussi faire fondre le muscle et fatiguer le cœur (voir [thyroïde, T3 et musculation](/blog/thyroide-t3-tsh-musculation)).
+- **Clenbutérol** : un bêta-agoniste vétérinaire, interdit dans les préparations magistrales amaigrissantes depuis 2012 [27].
+- **2,4-dinitrophénol (DNP)** : il découple les mitochondries, l'énergie part en chaleur. C'est exactement pour ça qu'il tue : hyperthermie, tachycardie, décès. Une revue recensait déjà 62 morts publiées [26]. Aucune façon « prudente » de l'utiliser n'existe.
+
+## Ce qui est autorisé en France, et dans quelles conditions
+
+Depuis le **15 juin 2026**, Wegovy (sémaglutide) et Mounjaro (tirzépatide) peuvent être remboursés à 65 % chez l'adulte, en complément d'un régime et d'une activité physique, dans deux situations [28] :
+
+- un IMC initial d'au moins **40 kg/m²** ;
+- un IMC initial d'au moins **35 kg/m²** avec au moins une comorbidité de la liste officielle (diabète de type 2, hypertension traitée, hypertriglycéridémie sévère, stéatohépatite, syndrome des ovaires polykystiques, etc.).
+
+Il faut aussi un **échec d'une prise en charge nutritionnelle bien conduite** (moins de 5 % de perte à 6 mois), et la première prescription remboursable est réservée à certains spécialistes ; le médecin traitant peut ensuite renouveler [28]. Hors de ces critères, ces médicaments restent prescriptibles, à vos frais. Un pratiquant à 15 % de masse grasse qui vise 10 % pour l'été n'entre dans aucune indication : ces médicaments soignent l'obésité, pas une esthétique.
+
+## Le tableau comparatif : efficacité, risques, statut
+
+| Molécule | Effet sur le poids (essais) | Principaux risques | Statut en France |
+|---|---|---|---|
+| Sémaglutide (Wegovy) | −14,9 % vs −2,4 % en 68 sem. [1] | Troubles digestifs fréquents, NOIAN très rare, reprise à l'arrêt | Ordonnance, remboursé sous conditions depuis juin 2026 |
+| Tirzépatide (Mounjaro) | Jusqu'à −20,9 % vs −3,1 % en 72 sem. [3] | Troubles digestifs fréquents, reprise à l'arrêt | Ordonnance, remboursé sous conditions depuis juin 2026 |
+| Rétatrutide | Très forte dans les essais | Digestifs, dysesthésies, produits illégaux de composition incertaine | Aucune autorisation, alerte ANSM |
+| Metformine | ≈ −2 % (hors diabète) [11] | Troubles digestifs, possible frein à l'hypertrophie [13] | Ordonnance, diabète uniquement |
+| Orlistat (Xenical) | −5,8 kg vs −3,0 kg en 4 ans [14] | Selles grasses, fuites, carences en vitamines liposolubles | Ordonnance ; Alli plus vendu depuis 2012 |
+| Éphédra / éphédrine + caféine | ≈ −0,9 kg/mois vs placebo, ≤ 6 mois [16] | Palpitations, troubles psychiatriques, accidents cardiovasculaires | Éphédra interdite depuis 2003 |
+| Caféine seule | Faible, études très hétérogènes [17] | Sommeil, anxiété, palpitations | Libre |
+| Yohimbine | 1 essai de 20 sportifs sur 21 jours [19] | Tension, tachycardie, anxiété, convulsions en surdosage | Médicament liste I ; yohimbe interdit dans les aliments (UE) |
+| L-carnitine | −1,33 kg, effet qui s'estompe [20] | Faibles | Complément alimentaire |
+| Berbérine | −2,07 kg ou nul selon la méta-analyse [22][23] | Hypoglycémie, interactions médicamenteuses | Complément, déconseillé à plusieurs populations (ANSES) |
+| Sibutramine, DNP, clenbutérol | Hors sujet | Infarctus, AVC, décès | Retirés ou interdits |
+
+## La perte de muscle : le prix caché de toute perte de poids rapide
+
+Quand on perd du poids, on ne perd jamais que du gras. Dans la sous-étude DEXA de SURMOUNT-1, environ **75 % du poids perdu était du gras et 25 % de la masse maigre**, et cette proportion était la même sous tirzépatide et sous placebo [6]. Le médicament ne fait donc pas fondre « plus de muscle » qu'un régime. Il fait perdre beaucoup plus de poids, donc plus de kilos de masse maigre en valeur absolue.
+
+Sur 20 kg perdus, un quart de masse maigre, ça fait 5 kg : de l'eau et du glycogène, mais aussi du muscle. Les chiffres essai par essai, et pourquoi masse maigre ne veut pas dire muscle, sont dans mon article sur [les GLP-1 et la préservation du muscle](/blog/glp-1-semaglutide-tirzepatide-preserver-muscle).
+
+Les leviers pour limiter la casse sont ceux de toute sèche, avec une contrainte en plus : l'appétit est coupé, donc les protéines passent à la trappe. Une revue d'experts recommande pour tous les patients sous ces traitements un apport protéique suffisant et un entraînement en résistance [15].
+
+- **Musculation, deux à trois séances par semaine minimum.** C'est le signal qui dit au corps que le muscle sert encore à quelque chose.
+- **Protéines d'abord dans l'assiette.** Avec une demi-assiette d'appétit, commencez par la viande, le poisson, les œufs, le skyr. Les féculents viennent après.
+- **Mesurer** : tour de taille, charges, et idéalement une DEXA au départ puis tous les quelques mois. Si vos charges s'effondrent pendant que la balance descend, vous perdez trop de muscle.
+
+## L'effet rebond : ce qui se passe quand on arrête
+
+![Graphique de l'essai SURMOUNT-4 : perte de 20,9 % du poids en 36 semaines sous tirzépatide, puis −25,3 % au total chez ceux qui continuent et −9,9 % chez ceux qui passent au placebo](/images/blog/medicaments-perte-de-gras-ce-qui-marche/medicaments-perte-de-gras-ce-qui-marche-schema-2.webp)
+
+C'est la partie que les vidéos « avant/après » ne montrent jamais. L'obésité se comporte comme une maladie chronique : quand on retire le traitement, la faim revient et le corps défend son ancien poids. Les essais d'arrêt sont sans appel :
+
+- **SURMOUNT-4** : 670 adultes ont d'abord perdu 20,9 % de leur poids en 36 semaines sous tirzépatide. Puis tirage au sort : ceux qui ont continué ont encore perdu 5,5 %, ceux passés au placebo ont **repris 14 %** en un an. Au total, −25,3 % d'un côté, −9,9 % de l'autre [9].
+- **STEP 4** : après 20 semaines de sémaglutide, la poursuite a fait perdre encore 7,9 %, le passage au placebo a fait reprendre 6,9 % [7].
+- **Extension de STEP 1** : un an après l'arrêt du sémaglutide, les participants avaient repris **les deux tiers** du poids perdu (11,6 points sur 17,3), et la plupart des améliorations de la tension, de la glycémie et des lipides avaient disparu [8].
+
+Une piste pour faire mieux : après 8 semaines de régime très hypocalorique (−13,1 kg), 195 participants ont été répartis entre placebo, sport, liraglutide (un GLP-1 plus ancien) ou sport plus liraglutide. À un an, la **combinaison** maintenait le mieux la perte, avec une baisse du pourcentage de gras deux fois plus importante que chaque stratégie seule [18].
+
+Ce que ça change pour vous : un GLP-1 n'est pas une cure de trois mois. C'est soit un traitement au long cours décidé avec votre médecin, soit une période pour installer les habitudes (entraînement, protéines, sommeil, NEAT) qui tiendront le poids après. Le muscle gardé pendant cette période est votre meilleure assurance contre une reprise faite surtout de gras.
+
+## Avant de penser médicament : faire un bilan
+
+Quelle que soit la molécule envisagée, je commence par le sang. Une HbA1c en hausse change la discussion avec le médecin. Une TSH anormale peut expliquer une prise de poids que personne n'avait reliée à la thyroïde. Une testostérone basse chez un homme en surpoids remonte souvent avec la perte de gras elle-même ([ce qui fait monter ou baisser la testostérone](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser)). Et sous traitement, un point de départ permet de vérifier que foie, reins et lipides suivent.
+
+> **Faites lire votre bilan sanguin**
+>
+> J'analyse vos marqueurs métaboliques et hormonaux (glycémie, HbA1c, insuline, lipides, foie, thyroïde, testostérone, SHBG...) et je vous dis ce qui freine vraiment votre perte de gras, et quoi corriger en priorité avant même de parler médicament.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+## Plan d'action : la pharmacologie de la perte de gras, dans le bon ordre
+
+| Étape | Ce que vous faites | Pourquoi |
+|---|---|---|
+| 1. Situer votre cas | IMC, tour de taille, comorbidités | Traitement de l'obésité ou simple sèche ? |
+| 2. Faire un bilan | Glycémie, HbA1c, lipides, foie, reins, TSH, hormones selon le contexte | Repérer ce qui doit être traité, avoir un point de départ |
+| 3. Poser les bases | Déficit modéré, protéines à chaque repas, 2 à 4 séances de musculation, pas quotidiens, sommeil | Ce qui fait le travail sans médicament et tient le poids après |
+| 4. IMC ≥ 35 avec comorbidité, ou ≥ 40 | Parlez des GLP-1 avec votre médecin | Les seuls médicaments à l'effet important et prouvé |
+| 5. Sous traitement | Protéines d'abord, musculation, suivi des charges et de la composition corporelle | Limiter la masse maigre perdue |
+| 6. Préparer l'après | Traitement au long cours ou arrêt décidé avec le médecin, entraînement maintenu | Éviter la reprise des deux tiers du poids |
+| À fuir | Éphédra, yohimbine en ligne, clenbutérol, DNP, rétatrutide, « peptides » de recherche | Risques graves, aucun contrôle, illégal |
+
+## FAQ : médicaments pour perdre du gras
+
+### Quel est le médicament le plus efficace pour perdre du gras ?
+
+Dans les essais publiés, c'est le tirzépatide : jusqu'à 20,9 % de perte de poids en 72 semaines, et −20,2 % contre −13,7 % face au sémaglutide en face-à-face. Ce sont des médicaments de l'obésité sur ordonnance, pas des outils de sèche esthétique.
+
+### Peut-on avoir Wegovy ou Mounjaro remboursé en France ?
+
+Oui, depuis le 15 juin 2026, à 65 %, avec un IMC initial d'au moins 40, ou d'au moins 35 avec une comorbidité de la liste officielle, après 6 mois de prise en charge nutritionnelle sans résultat suffisant. La première prescription remboursable vient d'un médecin habilité ; hors critères, le traitement est à vos frais.
+
+### La metformine fait-elle maigrir sans diabète ?
+
+Un peu : environ 2 % du poids, tant que le traitement continue. Elle n'est pas autorisée pour la perte de poids en France, et chez des seniors en musculation, elle a réduit le gain de muscle.
+
+### La yohimbine fait-elle vraiment perdre la graisse du ventre ?
+
+L'idée tient sur le papier, mais les preuves se résument à un essai de 20 footballeurs sur 3 semaines. En France, la yohimbine est un médicament sur ordonnance (liste I) et l'écorce de yohimbe est interdite dans les compléments depuis 2019.
+
+### L'éphédrine est-elle interdite en France ?
+
+L'éphédra (ma huang), la plante qui contient l'éphédrine, est interdite à l'importation, à la prescription et à la délivrance depuis le 8 octobre 2003, après des accidents cardiovasculaires et neuropsychiatriques graves. Les « brûleurs ECA » vendus en ligne sont illégaux, pour environ 0,9 kg de plus par mois que le placebo.
+
+### Est-ce qu'on reprend du poids à l'arrêt du sémaglutide ?
+
+Oui, le plus souvent : un an après l'arrêt, les participants de STEP 1 avaient repris les deux tiers du poids perdu. Garder la musculation et un apport protéique élevé pendant et après le traitement limite les dégâts.
+
+### La L-carnitine ou la berbérine peuvent-elles remplacer un GLP-1 ?
+
+Non. La L-carnitine fait perdre environ 1,3 kg de plus qu'un placebo, la berbérine entre −2 kg et rien selon les méta-analyses. C'est un ordre de grandeur dix fois plus petit que les GLP-1, et la berbérine a ses propres interactions.
+
+## Le verdict : un seul vrai levier, et il ne remplace pas le reste
+
+La pharmacologie de la perte de gras tient en une phrase : **les médicaments qui coupent l'appétit marchent, les autres font de la figuration**. Les GLP-1 et le tirzépatide sont une vraie révolution pour l'obésité, avec un cadre légal et des risques connus. Metformine, orlistat, caféine, carnitine, berbérine jouent dans une autre division. Éphédra, yohimbine de contrebande, clenbutérol, DNP et peptides de recherche n'ont rien à faire dans votre sèche. Et même avec le meilleur médicament, deux questions restent les vôtres : combien de muscle vous gardez, et ce qui tiendra votre poids après. Les réponses s'appellent musculation, protéines et habitudes.
+
+> **Travailler avec moi**
+>
+> Que vous soyez sous traitement prescrit ou en sèche classique, je construis votre plan d'entraînement et de nutrition pour perdre du gras en protégeant votre muscle. On suit vos charges, vos mesures et vos marqueurs, et on ajuste chaque semaine.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## À lire aussi
+
+- [GLP-1 (sémaglutide, tirzépatide) : comment préserver votre muscle pendant la perte de poids](/blog/glp-1-semaglutide-tirzepatide-preserver-muscle)
+- [Rétatrutide : ce qu'on sait vraiment en 2026](/blog/retatrutide-ce-quon-sait-vraiment-2026)
+- [Berbérine : glycémie et métabolisme](/blog/berberine-glycemie-metabolisme-naturel)
+- [Thyroïde, T3 et TSH en musculation](/blog/thyroide-t3-tsh-musculation)
+
+## Références
+
+1. Wilding JPH, et al. Once-weekly semaglutide in adults with overweight or obesity. *N Engl J Med.* 2021;384(11):989-1002. [doi:10.1056/NEJMoa2032183](https://doi.org/10.1056/NEJMoa2032183)
+2. Wharton S, et al. Gastrointestinal tolerability of once-weekly semaglutide 2.4 mg in adults with overweight or obesity, and the relationship between gastrointestinal adverse events and weight loss. *Diabetes Obes Metab.* 2022;24(1):94-105. [doi:10.1111/dom.14551](https://doi.org/10.1111/dom.14551)
+3. Jastreboff AM, et al. Tirzepatide once weekly for the treatment of obesity. *N Engl J Med.* 2022;387(3):205-216. [doi:10.1056/NEJMoa2206038](https://doi.org/10.1056/NEJMoa2206038)
+4. Aronne LJ, et al. Tirzepatide as compared with semaglutide for the treatment of obesity. *N Engl J Med.* 2025;393(1):26-36. [doi:10.1056/NEJMoa2416394](https://doi.org/10.1056/NEJMoa2416394)
+5. Lincoff AM, et al. Semaglutide and cardiovascular outcomes in obesity without diabetes. *N Engl J Med.* 2023;389(24):2221-2232. [doi:10.1056/NEJMoa2307563](https://doi.org/10.1056/NEJMoa2307563)
+6. Look M, et al. Body composition changes during weight reduction with tirzepatide in the SURMOUNT-1 study of adults with obesity or overweight. *Diabetes Obes Metab.* 2025;27(5):2720-2729. [doi:10.1111/dom.16275](https://doi.org/10.1111/dom.16275)
+7. Rubino D, et al. Effect of continued weekly subcutaneous semaglutide vs placebo on weight loss maintenance in adults with overweight or obesity: the STEP 4 randomized clinical trial. *JAMA.* 2021;325(14):1414-1425. [doi:10.1001/jama.2021.3224](https://doi.org/10.1001/jama.2021.3224)
+8. Wilding JPH, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension. *Diabetes Obes Metab.* 2022;24(8):1553-1564. [doi:10.1111/dom.14725](https://doi.org/10.1111/dom.14725)
+9. Aronne LJ, et al. Continued treatment with tirzepatide for maintenance of weight reduction in adults with obesity: the SURMOUNT-4 randomized clinical trial. *JAMA.* 2024;331(1):38-48. [doi:10.1001/jama.2023.24945](https://doi.org/10.1001/jama.2023.24945)
+10. European Medicines Agency. PRAC concludes eye condition NAION is a very rare side effect of semaglutide medicines Ozempic, Rybelsus and Wegovy. Communiqué du 6 juin 2025. [ema.europa.eu](https://www.ema.europa.eu/en/news/prac-concludes-eye-condition-naion-very-rare-side-effect-semaglutide-medicines-ozempic-rybelsus-wegovy)
+11. Diabetes Prevention Program Research Group. Long-term safety, tolerability, and weight loss associated with metformin in the Diabetes Prevention Program Outcomes Study. *Diabetes Care.* 2012;35(4):731-737. [doi:10.2337/dc11-1299](https://doi.org/10.2337/dc11-1299)
+12. Haber R, et al. The impact of metformin on weight and metabolic parameters in patients with obesity: a systematic review and meta-analysis of randomized controlled trials. *Diabetes Obes Metab.* 2024;26(5):1850-1867. [doi:10.1111/dom.15501](https://doi.org/10.1111/dom.15501)
+13. Walton RG, et al. Metformin blunts muscle hypertrophy in response to progressive resistance exercise training in older adults: a randomized, double-blind, placebo-controlled, multicenter trial: the MASTERS trial. *Aging Cell.* 2019;18(6):e13039. [doi:10.1111/acel.13039](https://doi.org/10.1111/acel.13039)
+14. Torgerson JS, et al. XENical in the prevention of diabetes in obese subjects (XENDOS) study: a randomized study of orlistat as an adjunct to lifestyle changes for the prevention of type 2 diabetes in obese patients. *Diabetes Care.* 2004;27(1):155-161. [doi:10.2337/diacare.27.1.155](https://doi.org/10.2337/diacare.27.1.155)
+15. Mechanick JI, et al. Strategies for minimizing muscle loss during use of incretin-mimetic drugs for treatment of obesity. *Obes Rev.* 2025;26(1):e13841. [doi:10.1111/obr.13841](https://doi.org/10.1111/obr.13841)
+16. Shekelle PG, et al. Efficacy and safety of ephedra and ephedrine for weight loss and athletic performance: a meta-analysis. *JAMA.* 2003;289(12):1537-1545. [doi:10.1001/jama.289.12.1537](https://doi.org/10.1001/jama.289.12.1537)
+17. Tabrizi R, et al. The effects of caffeine intake on weight loss: a systematic review and dose-response meta-analysis of randomized controlled trials. *Crit Rev Food Sci Nutr.* 2019;59(16):2688-2696. [doi:10.1080/10408398.2018.1507996](https://doi.org/10.1080/10408398.2018.1507996)
+18. Lundgren JR, et al. Healthy weight loss maintenance with exercise, liraglutide, or both combined. *N Engl J Med.* 2021;384(18):1719-1730. [doi:10.1056/NEJMoa2028198](https://doi.org/10.1056/NEJMoa2028198)
+19. Ostojic SM. Yohimbine: the effects on body composition and exercise performance in soccer players. *Res Sports Med.* 2006;14(4):289-299. [doi:10.1080/15438620600987106](https://doi.org/10.1080/15438620600987106)
+20. Pooyandjoo M, et al. The effect of (L-)carnitine on weight loss in adults: a systematic review and meta-analysis of randomized controlled trials. *Obes Rev.* 2016;17(10):970-976. [doi:10.1111/obr.12436](https://doi.org/10.1111/obr.12436)
+21. Wall BT, et al. Chronic oral ingestion of L-carnitine and carbohydrate increases muscle carnitine content and alters muscle fuel metabolism during exercise in humans. *J Physiol.* 2011;589(Pt 4):963-973. [doi:10.1113/jphysiol.2010.201343](https://doi.org/10.1113/jphysiol.2010.201343)
+22. Asbaghi O, et al. The effect of berberine supplementation on obesity parameters, inflammation and liver function enzymes: a systematic review and meta-analysis of randomized controlled trials. *Clin Nutr ESPEN.* 2020;38:43-49. [doi:10.1016/j.clnesp.2020.04.010](https://doi.org/10.1016/j.clnesp.2020.04.010)
+23. Xiong P, et al. The effect of berberine supplementation on obesity indices: a dose-response meta-analysis and systematic review of randomized controlled trials. *Complement Ther Clin Pract.* 2020;39:101113. [doi:10.1016/j.ctcp.2020.101113](https://doi.org/10.1016/j.ctcp.2020.101113)
+24. ANSES. Avis relatif à la sécurité d'utilisation de plantes contenant de la berbérine dans la composition de compléments alimentaires (saisine 2018-SA-0095), 1er août 2019. [anses.fr](https://www.anses.fr/fr/content/utilisation-de-plantes-base-de-berberine-dans-les-complements-alimentaires)
+25. James WPT, et al. Effect of sibutramine on cardiovascular outcomes in overweight and obese subjects. *N Engl J Med.* 2010;363(10):905-917. [doi:10.1056/NEJMoa1003114](https://doi.org/10.1056/NEJMoa1003114)
+26. Grundlingh J, et al. 2,4-dinitrophenol (DNP): a weight loss agent with significant acute toxicity and risk of death. *J Med Toxicol.* 2011;7(3):205-212. [doi:10.1007/s13181-011-0162-6](https://doi.org/10.1007/s13181-011-0162-6)
+27. ANSM. Évaluation des risques liés à l'utilisation de produits de santé à des fins d'amaigrissement. Rapport, juillet 2015. [ansm.sante.fr](https://ansm.sante.fr/uploads/2021/03/05/rapport-amaigrissement-2015-07072015.pdf)
+28. Assurance Maladie (ameli.fr). Obésité : de nouveaux médicaments peuvent être pris en charge dans des conditions encadrées, 16 juin 2026 ; Ministère de la Santé, Médicaments à base d'analogue du GLP-1 indiqués dans le contrôle du poids, 12 juin 2026. [ameli.fr](https://www.ameli.fr/assure/actualites/obesite-de-nouveaux-medicaments-peuvent-etre-pris-en-charge-dans-des-conditions-encadrees) · [sante.gouv.fr](https://sante.gouv.fr/soins-et-maladies/prises-en-charge-specialisees/obesite/article/medicaments-a-base-d-analogue-du-glp-1-indiques-dans-le-controle-du-poids)
+29. ANSM. « Peptides » vendus en ligne : ne les utilisez pas, ils peuvent être dangereux. Publié le 02/07/2026, mis à jour le 31/08/2026. [ansm.sante.fr](https://ansm.sante.fr/actualites/peptides-vendus-en-ligne-ne-les-utilisez-pas-ils-peuvent-etre-dangereux)
+30. Statut de la yohimbine : Règlement (UE) 2019/650 de la Commission du 24 avril 2019 modifiant l'annexe III du règlement (CE) n° 1925/2006 en ce qui concerne le yohimbe (*Pausinystalia yohimbe*), *JO UE* du 25.4.2019 [eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019R0650) ; ANSM, résumé des caractéristiques du produit Yocoral 5 mg (chlorhydrate de yohimbine), liste I, mis à jour le 22/04/2025 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69816276/extrait)
+
+*Cet article est informatif et ne remplace pas un avis médical. Les médicaments cités sont soumis à prescription : toute décision concernant leur utilisation, leur dose ou leur arrêt relève de votre médecin.*
+`,
+  },
+  {
+    id: "165",
+    slug: "oestrogenes-aromatase-homme",
+    title: "Œstradiol chez l'homme : pourquoi vous en avez besoin, et pourquoi l'écraser est une erreur",
+    seoTitle: "Œstradiol homme : aromatase, taux, symptômes, dosage",
+    excerpt: "L'œstradiol n'est pas l'ennemi de la testostérone : c'est elle qui le fabrique, et vos os, votre libido et votre cerveau en dépendent. Voici comment le lire, le doser et le corriger sans tomber dans le piège de l'écraser.",
+    metaDescription: "Œstradiol chez l'homme : rôle sur os, libido et cerveau, aromatase et gras, causes d'un taux haut ou bas, bon dosage, ce qui marche et ce qui est surcoté.",
+    category: "hormones",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "19 min",
+    image: "/images/blog/oestrogenes-aromatase-homme/oestrogenes-aromatase-homme-hero.webp",
+    content: `# Œstradiol chez l'homme : pourquoi vous en avez besoin, et pourquoi l'écraser est une erreur
+
+![Homme qui fait un curl haltère en salle de musculation, bras contracté au premier plan](/images/blog/oestrogenes-aromatase-homme/oestrogenes-aromatase-homme-hero.webp)
+
+À la salle, « œstrogènes » est presque une insulte : on les accuse du ventre qui ne part pas, des pectoraux qui gonflent, de la rétention d'eau. Résultat, je vois des hommes de 30 ans sous DIM, chrysine, parfois un anti-aromatase acheté sur internet, pour « contrôler leurs œstros », alors que leur œstradiol était parfaitement normal.
+
+Le problème, c'est que l'œstradiol chez l'homme n'est pas un parasite : vos os, votre libido, votre mémoire et votre métabolisme en ont besoin, et il est fabriqué à partir de votre propre testostérone.
+
+Dans cet article, je vous explique ce que fait vraiment l'œstradiol chez l'homme, où agit l'aromatase (l'enzyme qui le fabrique), ce qui le fait monter ou baisser, comment le doser sans vous faire piéger par le labo, ce qui fonctionne pour le corriger, ce qui est surcoté, et pourquoi le faire chuter trop bas est souvent pire que le laisser un peu haut.
+
+> **L'essentiel en 30 secondes**
+>
+> - Chez 400 hommes de 20 à 50 ans privés d'hormones sexuelles, c'est le manque d'œstradiol, pas le manque de testostérone, qui a surtout fait monter le gras ; la baisse de libido venait des deux [1].
+> - Au-delà d'environ **10 pg/mL** d'œstradiol (et 200 ng/dL de testostérone), l'os était en général protégé ; quand l'aromatisation était bloquée, la densité de la colonne chutait quelle que soit la dose de testostérone [2].
+> - Chez 2 639 hommes de 75 ans en moyenne, chaque baisse d'un écart-type de l'œstradiol augmentait le risque de fracture de **34 %**, avec une relation nette sous **16 pg/mL** [9].
+> - Le levier n°1 sur l'aromatase, c'est la perte de gras : dans une méta-analyse de 24 études, maigrir fait baisser l'œstradiol et remonter la testostérone, d'autant plus qu'on perd de poids [19].
+> - La chrysine est très mal absorbée (pic sanguin de 3 à 16 ng/mL après une prise orale de 400 mg) et n'a rien changé à la testostérone chez l'homme [24, 25].
+> - Pour un homme, le bon dosage est un **œstradiol « sensible »**, idéalement en spectrométrie de masse (LC-MS/MS) : les immunoessais classiques sont peu fiables aux faibles concentrations masculines [13].
+
+## Œstradiol chez l'homme : à quoi il sert vraiment
+
+Commençons par l'idée qui change tout : chez l'homme, l'œstradiol n'est pas une hormone « féminine » qui se serait égarée. C'est un produit dérivé de la testostérone, et une bonne partie des effets qu'on attribue à la testostérone passent en réalité par lui.
+
+Les meilleures preuves viennent d'hommes nés sans aromatase ou sans récepteur aux œstrogènes, et d'essais où l'on bloque la fabrication d'œstradiol en contrôlant la testostérone.
+
+### Les os : l'œstradiol fait le gros du travail
+
+En 1994, une équipe décrit un homme de 28 ans dont le récepteur aux œstrogènes ne fonctionne pas. Il mesure 2,04 m et grandit encore, parce que ses cartilages de croissance ne se sont jamais soudés. Sa densité osseuse lombaire est à 3,1 écarts-types sous la moyenne. Sa testostérone est normale et il est normalement viril [3]. Un an plus tard, un autre homme, cette fois sans aromatase : 2,04 m également, testostérone à 2 015 ng/dL (très haute), œstradiol sous 7 pg/mL, et une ostéoporose franche au poignet [4]. Chez un homme déficitaire en aromatase, c'est l'œstradiol, et non la testostérone, qui a permis la maturation osseuse [5, 7].
+
+Autrement dit : une testostérone énorme ne protège pas le squelette si elle n'est pas convertie en œstradiol.
+
+Les données sur des hommes « ordinaires » vont dans le même sens. Chez l'homme adulte, l'œstradiol est plus fortement lié à la densité osseuse et à la perte osseuse que la testostérone [8]. Dans la cohorte suédoise MrOS, l'œstradiol mesuré par spectrométrie de masse prédisait les fractures, y compris les fractures de hanche et de vertèbres, et la relation devenait forte sous 16 pg/mL [9].
+
+L'essai le plus propre est celui de Finkelstein (2016) : environ 400 hommes de 20 à 50 ans, testostérone naturelle coupée puis remise à doses contrôlées, avec ou sans blocage de l'aromatase, pendant 16 semaines. Avec l'aromatase bloquée, la densité osseuse de la colonne chutait dans tous les groupes, quelle que soit la dose de testostérone. Les auteurs concluent que ce sont surtout les œstrogènes qui régulent l'os chez l'homme adulte, et qu'un œstradiol au-dessus de 10 pg/mL suffisait en général à éviter l'emballement de la résorption osseuse [2].
+
+**Ce que ça change pour vous :** si vous faites de la force, de la course ou des sports de contact, votre squelette encaisse. Un œstradiol écrasé, c'est un os qui se renouvelle mal, même si votre testostérone est belle sur le papier.
+
+### La libido et la fonction sexuelle : les deux hormones comptent
+
+Dans l'essai de Finkelstein publié en 2013 (le même protocole, analysé sous l'angle composition corporelle et sexualité), le désir sexuel baissait quand la testostérone baissait, mais la baisse de la fonction sexuelle s'expliquait à la fois par le manque d'androgènes et par le manque d'œstrogènes [1].
+
+En pratique, un homme qui prend un anti-aromatase sans raison finit souvent par se plaindre d'une libido plate et d'articulations sèches, alors que sa testostérone a monté. Et dans un essai chez des hommes de 62 à 74 ans, l'anti-aromatase a fait passer la testostérone totale de 343 à 572 ng/dL en moyenne, sans améliorer ni les scores de fonction érectile ni la qualité de vie [16]. Plus de testostérone affichée ne veut pas dire plus de libido.
+
+### Le cerveau : la mémoire verbale passe par l'aromatisation
+
+Le cerveau fabrique lui-même de l'œstradiol à partir de la testostérone qui lui arrive [12]. Une étude l'illustre bien : 60 hommes de 50 à 90 ans ont reçu de la testostérone seule, de la testostérone avec un anti-aromatase, ou un placebo pendant 6 semaines. Avec la testostérone seule, l'œstradiol montait de 81 % ; avec l'anti-aromatase, il baissait de 50 %. La mémoire spatiale progressait dans les deux groupes traités, mais la mémoire verbale ne progressait que dans le groupe où l'œstradiol avait monté [14].
+
+### Le métabolisme : gras, lipides et sensibilité à l'insuline
+
+Retour à l'essai de 2013 : la perte de masse maigre et de force venait du manque d'androgènes, mais la prise de gras venait surtout du manque d'œstrogènes [1]. C'est un point que peu de pratiquants connaissent : couper l'œstradiol peut vous faire stocker du gras.
+
+Les cas de déficit en aromatase confirment le versant métabolique. Le patient de 1995 avait une hyperinsulinémie, un LDL et des triglycérides élevés et un HDL bas [4]. Celui de 1994 avait une intolérance au glucose [3]. Et dans un autre cas, un homme de 29 ans sans aromatase présentait un diabète de type 2, une stéatohépatite et deux plaques carotidiennes ; le traitement par œstradiol a amélioré la résistance à l'insuline et le foie, et les deux plaques ont disparu [6].
+
+### Le frein de l'axe hormonal
+
+Dernier rôle, et c'est celui que les pratiquants détournent : l'œstradiol est un des principaux freins de la LH et de la FSH, les hormones de l'hypophyse qui commandent aux testicules de produire de la testostérone. Quand on bloque l'aromatase chez des jeunes hommes, la LH et la FSH montent et la testostérone grimpe de 58 % [18]. C'est exactement ce mécanisme qui fait qu'un œstradiol trop haut peut, lui aussi, faire baisser la testostérone.
+
+![Schéma : la testostérone est convertie en œstradiol par l'aromatase, surtout dans le tissu adipeux, puis agit sur l'os, la sexualité, le cerveau, le métabolisme et l'hypophyse](/images/blog/oestrogenes-aromatase-homme/oestrogenes-aromatase-homme-schema-1.webp)
+
+## L'aromatase : où elle agit et pourquoi le gras compte autant
+
+L'aromatase (codée par le gène CYP19A1) est l'enzyme qui transforme la testostérone en œstradiol, et l'androstènedione en œstrone. Chez l'homme, elle ne travaille pas qu'à un seul endroit. On la trouve dans les testicules, mais aussi dans les cellules du tissu adipeux, dans les os (ostéoblastes et chondrocytes), dans la paroi des vaisseaux et dans de nombreuses zones du cerveau [12].
+
+Point que peu de gens connaissent : chez l'homme, une grande partie de l'œstradiol est fabriquée et utilisée sur place. Le taux sanguin reflète cette production locale plus qu'il ne la commande [12]. Votre prise de sang est donc un indicateur utile, pas le thermostat de votre corps.
+
+### Pourquoi le tissu adipeux pèse lourd
+
+Voyez le tissu adipeux comme une usine de conversion : plus il y en a, plus il sort d'œstradiol. Dans le gras, l'aromatase est stimulée par les glucocorticoïdes et par des signaux inflammatoires comme le TNF-alpha [12]. Un excès de gras, surtout abdominal et souvent inflammatoire, augmente donc la conversion.
+
+Cela alimente ce qu'on appelle le cercle hypogonadisme-obésité : plus de gras, plus de conversion et plus d'inflammation, une testostérone qui baisse, ce qui favorise encore le stockage de gras [20]. Et l'inverse fonctionne : dans une méta-analyse de 24 études, la perte de poids, par régime hypocalorique ou par chirurgie bariatrique, faisait monter la testostérone et baisser l'œstradiol. Le meilleur prédicteur de la remontée de testostérone était tout simplement la quantité de poids perdue [19].
+
+**Ce que ça change pour vous :** si vous êtes en surpoids avec un œstradiol un peu haut et une testostérone un peu basse, la première « anti-aromatase » à essayer, c'est votre sèche.
+
+## Œstradiol élevé chez l'homme : causes et symptômes
+
+### Les causes les plus fréquentes
+
+| Cause | Ce qui se passe | Ce qu'on fait |
+|---|---|---|
+| Excès de gras, surtout abdominal | Plus de tissu qui convertit la testostérone | Perte de gras progressive [19, 20] |
+| Testostérone ou androgènes pris de l'extérieur | Plus de matière première à convertir | Revoir le traitement avec le médecin qui le suit |
+| Certains médicaments | Ex. : la spironolactone est connue pour provoquer une gynécomastie | Ne jamais arrêter seul, en parler au prescripteur [26] |
+| Hyperthyroïdie | Déséquilibre androgènes/œstrogènes | Bilan thyroïdien, traitement de la cause [26] |
+| Maladie du foie | Métabolisme hormonal perturbé | Bilan hépatique, réduire l'alcool [26] |
+| Tumeur testiculaire (cellules de Leydig) ou autre source rare | Production directe d'œstrogènes | Examen et échographie si signes d'alerte [26] |
+| Compléments « pro-testo » contenant des précurseurs | Plus de substrat converti en œstradiol | Arrêter : dans un essai, un mélange avec androstènediol a fait monter l'œstradiol de 86 % malgré de la chrysine et de l'indole-3-carbinol dans la formule [28] |
+
+### Les symptômes qui doivent vous faire penser à un excès
+
+- tension, douleur ou petite masse ferme sous le mamelon : c'est le signe le plus spécifique ;
+- libido et fonction érectile en baisse, surtout si la LH et la testostérone sont aussi freinées.
+
+La gynécomastie, justement, vient d'un déséquilibre : les œstrogènes stimulent la glande mammaire, les androgènes la freinent [26]. Ce n'est donc pas forcément un œstradiol « élevé » dans l'absolu, mais un rapport œstradiol/androgènes qui penche du mauvais côté. Je détaille le sujet dans l'article sur la [gynécomastie chez l'homme](/blog/gynecomastie-homme-causes-traitements).
+
+Attention à un piège : la rétention d'eau et le gras abdominal ne sont pas des symptômes fiables d'œstradiol élevé. Le sel, les glucides, le stress, le manque de sommeil et un surplus calorique les expliquent beaucoup plus souvent.
+
+## Œstradiol trop bas chez l'homme : causes et symptômes
+
+### Les causes
+
+- **Un anti-aromatase pris sans indication ou mal surveillé.** C'est de loin la cause la plus fréquente que je vois chez les pratiquants.
+- **Une testostérone basse** (hypogonadisme) : moins de matière première, donc moins d'œstradiol.
+- **Une maigreur extrême ou une sèche très longue et très dure**, avec très peu de tissu adipeux et une testostérone qui s'effondre.
+- **Des causes génétiques rares** (déficit en aromatase), en général découvertes tôt [7].
+
+### Les symptômes
+
+- douleurs articulaires, sensation d'articulations « sèches » ;
+- libido en chute, érections moins fermes, malgré une testostérone correcte ou haute [1] ;
+- fatigue, humeur basse, mémoire moins vive [14] ;
+- prise de gras paradoxale [1] ;
+- à long terme, perte de densité osseuse et risque de fracture [2, 9, 15].
+
+## Œstradiol : trop bas est-il plus dangereux que trop haut ?
+
+Dans la cohorte MrOS (3 014 hommes de 69 à 80 ans), avoir un œstradiol dans le quart le plus bas augmentait le risque de décès de 54 %. Les hommes qui avaient à la fois une testostérone et un œstradiol bas avaient un risque presque doublé [10]. Ce sont des données d'observation : elles ne prouvent pas que l'œstradiol bas tue, mais elles montrent qu'un œstradiol bas n'est jamais un « bon signe ».
+
+Chez 501 hommes atteints d'insuffisance cardiaque, la courbe était en U : la mortalité était la plus basse dans le quintile du milieu (environ 22 à 30 pg/mL en immunoessai), multipliée par 4,17 dans le quintile le plus bas (sous 12,9 pg/mL) et par 2,33 dans le plus haut (au-dessus de 37,4 pg/mL) [11]. Population malade, dosage par immunoessai : je ne transpose pas ces chiffres à un homme en forme de 35 ans. Mais le message tient : on cherche le milieu, pas le minimum.
+
+## Bien doser l'œstradiol chez l'homme
+
+### Immunoessai ou LC-MS/MS : la différence qui compte
+
+La plupart des laboratoires dosent l'œstradiol par **immunoessai** : un anticorps reconnaît l'hormone et produit un signal. Ces tests ont été pensés pour les taux féminins, qui peuvent atteindre plusieurs centaines de pg/mL. Chez l'homme, on est à quelques dizaines : l'anticorps peut se tromper de cible (réactions croisées avec d'autres stéroïdes) et l'erreur devient énorme par rapport à la valeur mesurée.
+
+L'Endocrine Society l'a écrit noir sur blanc : les faibles concentrations qui comptent dans les tissus non reproductifs sont trop basses pour être mesurées de façon précise et juste en routine, et les écarts entre méthodes restent un problème [13].
+
+La **chromatographie liquide couplée à la spectrométrie de masse en tandem (LC-MS/MS)** sépare physiquement les molécules avant de les identifier par leur masse. C'est la méthode de référence pour les faibles taux. Les études les plus solides citées ici (MrOS) ont d'ailleurs utilisé la spectrométrie de masse [9, 10].
+
+### « Œstradiol sensible » : ce que ça veut dire
+
+Sur une ordonnance ou un site de labo, « œstradiol sensible » ou « œstradiol ultrasensible » désigne un dosage conçu pour les faibles concentrations, très souvent en LC-MS/MS. Pour un homme, c'est celui à demander. Si votre labo ne le propose pas, notez au moins la méthode utilisée et refaites toujours le contrôle dans le même labo, avec la même technique.
+
+### Les unités, pour ne pas paniquer pour rien
+
+Les labos rendent l'œstradiol en **pg/mL** (ou ng/L, c'est la même valeur) ou en **pmol/L**. Pour convertir : 1 pg/mL = 3,67 pmol/L. Un œstradiol à 25 pg/mL, c'est donc environ 92 pmol/L. J'ai déjà vu des hommes paniquer devant « 90 » sans voir l'unité.
+
+### Comment faire le prélèvement
+
+| Point | Ce que je conseille |
+|---|---|
+| Moment | Le matin, en même temps que la testostérone totale |
+| Marqueurs associés | Testostérone totale, SHBG, testostérone libre calculée, LH, FSH, prolactine, TSH, bilan hépatique, bilan lipidique |
+| Méthode | Œstradiol « sensible », idéalement LC-MS/MS |
+| Contexte | Pas juste après une maladie, une semaine de nuits courtes ou une sèche extrême |
+| Interprétation | Toujours avec les symptômes et la testostérone, jamais sur un chiffre isolé |
+| Contrôle | Refaire le dosage avant toute décision, dans le même labo |
+
+### Comment lire le chiffre
+
+Les valeurs de référence varient selon la méthode et le labo, donc je me base d'abord sur l'intervalle imprimé sur votre résultat. Pour situer : dans les essais chez des hommes de plus de 60 ans, l'œstradiol de départ tournait autour de 15 à 27 pg/mL selon la population [15, 16]. Côté os, le seuil d'environ 10 pg/mL est celui sous lequel la résorption s'emballe [2], et la relation avec les fractures devient nette sous 16 pg/mL chez l'homme âgé [9].
+
+Ce qui compte aussi, c'est le contexte :
+
+- **œstradiol haut + testostérone haute** : souvent logique (plus de matière première), surtout sous traitement ;
+- **œstradiol haut + testostérone basse + LH basse** : on pense surpoids, foie, médicaments, source anormale ;
+- **œstradiol bas + testostérone basse** : c'est la testostérone qu'il faut explorer ;
+- **œstradiol bas + testostérone haute** : on cherche un anti-aromatase ou un complément qui bloque la conversion.
+
+La SHBG brouille aussi la lecture, puisqu'elle transporte la testostérone et, dans une moindre mesure, l'œstradiol. Une SHBG haute était d'ailleurs, avec l'œstradiol libre bas, liée au risque de fracture dans MrOS [9]. Je l'explique en détail dans [SHBG chez l'homme : interpréter son résultat](/blog/shbg-homme-interpreter-son-resultat).
+
+> **Faites lire votre bilan sanguin**
+>
+> Un œstradiol ne se lit jamais seul : je regarde votre testostérone, votre SHBG, votre LH, votre prolactine, votre thyroïde et la méthode de dosage du labo. Je vous dis si votre œstradiol pose vraiment problème et quoi corriger en priorité, sans vous pousser vers un anti-aromatase inutile.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+## Ce qui fait baisser l'aromatase : le tri par niveau de preuve
+
+Je classe ici les leviers qu'on voit passer partout, de ce qui a des données humaines solides à ce qui relève du marketing.
+
+| Levier | Effet démontré chez l'homme | Niveau de preuve | Mon avis |
+|---|---|---|---|
+| Perte de gras | Baisse de l'œstradiol, hausse de la testostérone [19] | Élevé (méta-analyse) | Le levier n°1 si vous êtes en surpoids |
+| Réduire l'alcool | 40 g/jour pendant 3 semaines : testostérone −6,8 %, œstradiol inchangé [21] | Moyen (petit essai) | Utile pour la testo, le foie et le gras, pas comme anti-aromatase direct |
+| Corriger une carence en zinc | Restriction : testostérone de 39,9 à 10,6 nmol/L ; supplémentation chez des carencés : de 8,3 à 16,0 nmol/L [22] | Faible (très petits effectifs) | Utile si carence, aucune preuve humaine d'effet anti-aromatase |
+| Crucifères, I3C, DIM | Modifient le métabolisme de l'œstradiol (2-hydroxylation de 29 à 46 %), pas sa production [23] | Faible pour l'aromatase | Mangez des brocolis, ne comptez pas sur une gélule |
+| Chrysine | Pas d'effet sur la testostérone en 21 jours [24] ; très faible biodisponibilité [25] | Très faible | Surcotée |
+| Anti-aromatase sur ordonnance | Baisse nette de l'œstradiol, hausse de la testostérone [15, 16] | Élevé | Uniquement sur indication médicale, voir plus bas |
+
+### La perte de gras : le seul « anti-aromatase naturel » sérieux
+
+C'est le levier le plus solide, et de loin. Moins de tissu adipeux, c'est moins d'usines de conversion, moins d'inflammation, une meilleure sensibilité à l'insuline, et une testostérone qui remonte [19, 20]. Concrètement, une sèche progressive avec un déficit modéré, des protéines élevées, de la musculation lourde et du NEAT (les pas, les déplacements, tout ce qui n'est pas du sport) fera plus pour votre ratio testostérone/œstradiol que n'importe quel complément. Mon [guide de la sèche](/blog/guide-seche-cutting) détaille la méthode.
+
+Un bémol : une sèche trop rapide ou trop longue peut faire chuter la testostérone, donc l'œstradiol avec. Le but est de perdre du gras, pas d'atteindre un taux de gras de scène qu'on tient six mois.
+
+### L'alcool : un problème de foie et de gras plus que d'aromatase
+
+L'idée que l'alcool « transforme la testostérone en œstrogènes » est très répandue. Dans un essai à alimentation contrôlée, 40 g d'alcool par jour (environ quatre verres) pendant trois semaines ont baissé la testostérone de 6,8 % chez l'homme, sans changer l'œstradiol [21]. L'alcool joue surtout à long terme, via les calories, le gras abdominal, le sommeil et, quand la consommation est lourde, le foie, qui est une cause classique de déséquilibre hormonal et de gynécomastie [26].
+
+### Le zinc : utile si vous en manquez, pas un bloqueur d'œstrogènes
+
+Le zinc compte pour la testostérone. Dans une petite étude, quatre jeunes hommes mis en restriction de zinc pendant 20 semaines ont vu leur testostérone s'effondrer, et neuf hommes âgés carencés ont presque doublé la leur après supplémentation [22]. En revanche, je n'ai trouvé aucune étude humaine montrant que le zinc baisse l'activité de l'aromatase. Végétarien, en sèche longue ou gros transpirant : vérifiez vos apports. Plus de détails dans mon article sur le [zinc et la testostérone](/blog/zinc-immunite-testosterone-sante).
+
+### Crucifères et DIM : ils changent le devenir de l'œstradiol, pas sa fabrication
+
+Les brocolis, choux, choux de Bruxelles contiennent de l'indole-3-carbinol (I3C), qui se transforme en DIM dans l'estomac. Chez l'humain, l'I3C augmente la proportion d'œstradiol éliminée par une voie appelée 2-hydroxylation, de 29 % à 46 % en une semaine dans l'étude de référence [23]. C'est une modification du métabolisme de l'œstradiol, pas une baisse de sa production par l'aromatase.
+
+Et quand on teste ces molécules dans un « stack » pro-testostérone, ça ne bloque pas l'œstradiol : un complément associant androstènediol, chrysine, indole-3-carbinol et d'autres plantes a fait monter l'œstradiol de 86 % et baisser le HDL chez des hommes de 30 à 58 ans [28]. Mangez vos légumes, ils sont bons pour vous. Mais un pot de DIM ne remplace ni une sèche ni un diagnostic.
+
+### La chrysine : l'exemple type du complément surcoté
+
+La chrysine, présente dans la propolis et le miel, bloque l'aromatase dans une éprouvette. Dans le corps, c'est une autre histoire. Après une prise orale de 400 mg chez sept volontaires, la chrysine n'atteignait que 3 à 16 ng/mL dans le sang, parce qu'elle est massivement transformée et rejetée dans l'intestin [25]. Et 21 jours de propolis et de miel riches en chrysine n'ont rien changé à la testostérone urinaire d'hommes volontaires [24]. Je ne vois aucune raison de la payer.
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+## Anti-aromatases et SERM : des médicaments, pas des compléments
+
+### Les anti-aromatases
+
+L'anastrozole, le létrozole et l'exémestane bloquent l'aromatase. Ce sont des médicaments sur ordonnance, développés pour certains cancers du sein. Chez l'homme, leur usage est hors AMM : il faut un médecin, une vraie indication (par exemple une gynécomastie liée à une surproduction d'œstrogènes [26]) et une surveillance biologique. Les essais chez l'homme montrent surtout leurs limites :
+
+- chez 69 hommes de plus de 60 ans, un an d'anastrozole a fait passer la testostérone de 319 à 524 ng/dL à 3 mois, l'œstradiol de 15 à 12 pg/mL, et a **fait baisser** la densité osseuse de la colonne par rapport au placebo [15] ;
+- chez 43 hommes de 65 à 82 ans, la testostérone en gel a amélioré la densité osseuse lombaire à 12 mois, alors que l'anti-aromatase non, malgré une testostérone remontée elle aussi au-dessus de 500 ng/dL ; les auteurs concluent que l'aromatisation est nécessaire pour maintenir l'os [17] ;
+- chez des hommes de 62 à 74 ans, la testostérone a monté sans gain sur la fonction érectile ni la qualité de vie [16].
+
+Je ne donne volontairement aucune posologie. Un anti-aromatase acheté sur internet et pris « à la sensation » est exactement le scénario qui mène à un œstradiol effondré.
+
+### Les SERM
+
+Les modulateurs sélectifs du récepteur aux œstrogènes (clomifène, tamoxifène, enclomifène selon les pays) ne baissent pas l'œstradiol : ils bloquent son action à certains endroits, notamment au niveau de l'hypophyse, ce qui relance la LH et la FSH. Dans une méta-analyse de 19 études (1 642 hommes), le clomifène augmentait la testostérone, la LH, la FSH, la SHBG, et aussi l'œstradiol [27]. C'est un traitement hors AMM chez l'homme, parfois choisi pour préserver la fertilité, qui se décide avec un endocrinologue ou un andrologue. Le tamoxifène peut aussi être utilisé par un médecin dans certaines gynécomasties [26].
+
+Si votre testostérone est basse, l'article [testostérone : ce qui la fait monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser) vous aidera à préparer la discussion.
+
+## Le vrai danger : écraser son œstradiol
+
+C'est l'erreur la plus coûteuse que je vois. Un œstradiol trop bas, c'est un os qui se dégrade même avec une testostérone haute [2, 15, 17], une libido et une fonction sexuelle en baisse [1], plus de gras [1], un profil métabolique qui se détériore [4, 6] et, chez l'homme âgé, un risque de mortalité plus élevé dans les études d'observation [10, 11].
+
+L'analogie que j'utilise avec mes clients : l'œstradiol, c'est le sel dans un plat. Trop, c'est immangeable. Pas du tout, aussi. Et on ne corrige pas un plat trop salé en vidant la salière dans l'évier.
+
+## Plan d'action
+
+| Étape | Quoi faire | Pourquoi |
+|---|---|---|
+| 1. Arrêter de deviner | Ne prenez rien « contre les œstrogènes » sans dosage | La rétention d'eau et le gras ne sont pas des preuves |
+| 2. Faire un bilan propre | Œstradiol sensible (LC-MS/MS si possible), testostérone totale, SHBG, LH, FSH, prolactine, TSH, bilan hépatique et lipidique, le matin | Un œstradiol seul ne veut rien dire [13] |
+| 3. Recontrôler | Un deuxième dosage avant toute décision, même labo, même méthode | Variabilité et limites des dosages [13] |
+| 4. Si surpoids | Sèche progressive, musculation lourde, protéines élevées, NEAT en hausse | Levier le plus solide sur l'aromatase [19, 20] |
+| 5. Hygiène de base | Alcool réduit, sommeil de 7 à 9 h, apport en zinc correct par l'alimentation | Testostérone et foie en meilleure forme [21, 22] |
+| 6. Faire le ménage dans les compléments | Stop aux précurseurs hormonaux et à la chrysine, prudence avec les « boosters » | Peu ou pas d'effet, parfois l'inverse [24, 25, 28] |
+| 7. Consulter si signes d'alerte | Masse au sein, testicule anormal, libido effondrée, œstradiol haut avec testostérone basse | Causes médicales à éliminer [26] |
+| 8. Médicaments | Anti-aromatase ou SERM seulement sur prescription, avec suivi | Éviter l'œstradiol effondré [15, 17] |
+
+Déjà sous testostérone prescrite avec un œstradiol qui monte ? Ne bricolez pas : c'est au médecin qui vous suit d'ajuster le traitement.
+
+## FAQ : œstradiol chez l'homme
+
+### Quel est le taux normal d'œstradiol chez l'homme ?
+
+Il dépend de la méthode et du labo, donc référez-vous à l'intervalle imprimé sur votre résultat. Dans les essais chez des hommes de plus de 60 ans, l'œstradiol tournait autour de 15 à 27 pg/mL [15, 16]. Sous environ 10 pg/mL, l'os n'est plus protégé [2], et chez l'homme âgé le risque de fracture monte nettement sous 16 pg/mL [9].
+
+### Comment baisser naturellement ses œstrogènes quand on est un homme ?
+
+Si votre œstradiol est réellement haut, le levier le mieux prouvé est la perte de gras, qui baisse l'œstradiol et relève la testostérone [19]. Ajoutez moins d'alcool, un bon sommeil et l'arrêt des précurseurs hormonaux. Les compléments « anti-œstrogènes » comme la chrysine n'ont pas montré d'effet chez l'homme [24, 25, 28].
+
+### Le DIM fait-il baisser l'œstradiol ?
+
+Le DIM et l'I3C des crucifères modifient la façon dont l'œstradiol est éliminé (plus de 2-hydroxylation), mais ils ne bloquent pas sa fabrication par l'aromatase [23]. Il n'y a pas de preuve solide qu'ils corrigent un œstradiol élevé chez l'homme. Mangez des crucifères pour leurs autres bénéfices.
+
+### Œstradiol trop bas chez l'homme : quels symptômes ?
+
+Douleurs articulaires, libido en baisse, érections moins fermes, fatigue, humeur basse et prise de gras sont les plaintes classiques [1]. À long terme, la densité osseuse diminue [2, 15]. La cause la plus fréquente chez les pratiquants est un anti-aromatase pris sans suivi.
+
+### Pourquoi doser l'œstradiol sensible chez l'homme ?
+
+Parce que les immunoessais classiques sont pensés pour les taux féminins, bien plus élevés, et deviennent imprécis aux faibles valeurs masculines [13]. Le dosage « sensible », souvent en LC-MS/MS, est plus fiable. Gardez ensuite le même labo et la même méthode pour comparer vos résultats.
+
+### Un œstradiol élevé fait-il baisser la testostérone ?
+
+Il peut, parce que l'œstradiol freine la LH et la FSH qui commandent les testicules [18]. C'est l'un des mécanismes du cercle surpoids-testostérone basse [20]. Mais un œstradiol haut avec une testostérone haute est souvent juste la conséquence logique d'une testostérone élevée.
+
+### Faut-il prendre un anti-aromatase sous testostérone ?
+
+Pas de façon systématique, et jamais sans prescription ni dosages : un anti-aromatase peut faire baisser la densité osseuse chez l'homme [15, 17]. Si l'œstradiol monte sous traitement, c'est au médecin d'ajuster, souvent le protocole de testostérone lui-même.
+
+## Verdict
+
+L'œstradiol chez l'homme n'est ni un ennemi ni un détail : il protège vos os, soutient votre libido et votre mémoire, et vous aide à ne pas stocker de gras. Le bon réflexe, c'est un dosage sensible, une lecture avec la testostérone et la SHBG, puis la perte de gras si vous en avez à perdre. Les gélules « anti-œstrogènes » sont surcotées, et les anti-aromatases se décident avec un médecin. Ce qui abîme vraiment, c'est de vouloir mettre l'œstradiol à zéro.
+
+> **Travailler avec moi**
+>
+> Si votre œstradiol, votre testostérone et votre composition corporelle tirent dans le mauvais sens, je construis avec vous une sèche, un entraînement et une hygiène de vie qui corrigent le terrain, avec des bilans pour suivre ce qui bouge vraiment. Pas de recette magique, un plan adapté à vos chiffres.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## À lire aussi
+
+- [Gynécomastie chez l'homme : causes et traitements](/blog/gynecomastie-homme-causes-traitements)
+- [Testostérone : ce qui la fait monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser)
+- [SHBG chez l'homme : interpréter son résultat](/blog/shbg-homme-interpreter-son-resultat)
+- [Testostérone basse : lire son bilan sanguin](/blog/testosterone-basse-lire-son-bilan-sanguin)
+
+## Références
+
+1. Finkelstein JS, Lee H, Burnett-Bowie SA, et al. Gonadal steroids and body composition, strength, and sexual function in men. *N Engl J Med.* 2013;369(11):1011-1022. [doi:10.1056/NEJMoa1206168](https://doi.org/10.1056/NEJMoa1206168)
+2. Finkelstein JS, Lee H, Leder BZ, et al. Gonadal steroid-dependent effects on bone turnover and bone mineral density in men. *J Clin Invest.* 2016;126(3):1114-1125. [doi:10.1172/JCI84137](https://doi.org/10.1172/JCI84137)
+3. Smith EP, Boyd J, Frank GR, et al. Estrogen resistance caused by a mutation in the estrogen-receptor gene in a man. *N Engl J Med.* 1994;331(16):1056-1061. [doi:10.1056/NEJM199410203311604](https://doi.org/10.1056/NEJM199410203311604)
+4. Morishima A, Grumbach MM, Simpson ER, et al. Aromatase deficiency in male and female siblings caused by a novel mutation and the physiological role of estrogens. *J Clin Endocrinol Metab.* 1995;80(12):3689-3698. [doi:10.1210/jcem.80.12.8530621](https://doi.org/10.1210/jcem.80.12.8530621)
+5. Carani C, Qin K, Simoni M, et al. Effect of testosterone and estradiol in a man with aromatase deficiency. *N Engl J Med.* 1997;337(2):91-95. [doi:10.1056/NEJM199707103370204](https://doi.org/10.1056/NEJM199707103370204)
+6. Maffei L, Murata Y, Rochira V, et al. Dysmetabolic syndrome in a man with a novel mutation of the aromatase gene: effects of testosterone, alendronate, and estradiol treatment. *J Clin Endocrinol Metab.* 2004;89(1):61-70. [doi:10.1210/jc.2003-030313](https://doi.org/10.1210/jc.2003-030313)
+7. Rochira V, Carani C. Aromatase deficiency in men: a clinical perspective. *Nat Rev Endocrinol.* 2009;5(10):559-568. [doi:10.1038/nrendo.2009.176](https://doi.org/10.1038/nrendo.2009.176)
+8. Vandenput L, Ohlsson C. Estrogens as regulators of bone health in men. *Nat Rev Endocrinol.* 2009;5(8):437-443. [doi:10.1038/nrendo.2009.112](https://doi.org/10.1038/nrendo.2009.112)
+9. Mellström D, Vandenput L, Mallmin H, et al. Older men with low serum estradiol and high serum SHBG have an increased risk of fractures. *J Bone Miner Res.* 2008;23(10):1552-1560. [doi:10.1359/jbmr.080518](https://doi.org/10.1359/jbmr.080518)
+10. Tivesten A, Vandenput L, Labrie F, et al. Low serum testosterone and estradiol predict mortality in elderly men. *J Clin Endocrinol Metab.* 2009;94(7):2482-2488. [doi:10.1210/jc.2008-2650](https://doi.org/10.1210/jc.2008-2650)
+11. Jankowska EA, Rozentryt P, Ponikowska B, et al. Circulating estradiol and mortality in men with systolic chronic heart failure. *JAMA.* 2009;301(18):1892-1901. [doi:10.1001/jama.2009.639](https://doi.org/10.1001/jama.2009.639)
+12. Simpson ER. Sources of estrogen and their importance. *J Steroid Biochem Mol Biol.* 2003;86(3-5):225-230. [doi:10.1016/s0960-0760(03)00360-1](https://doi.org/10.1016/s0960-0760(03)00360-1)
+13. Rosner W, Hankinson SE, Sluss PM, et al. Challenges to the measurement of estradiol: an Endocrine Society position statement. *J Clin Endocrinol Metab.* 2013;98(4):1376-1387. [doi:10.1210/jc.2012-3780](https://doi.org/10.1210/jc.2012-3780)
+14. Cherrier MM, Matsumoto AM, Amory JK, et al. The role of aromatization in testosterone supplementation: effects on cognition in older men. *Neurology.* 2005;64(2):290-296. [doi:10.1212/01.WNL.0000149639.25136.CA](https://doi.org/10.1212/01.WNL.0000149639.25136.CA)
+15. Burnett-Bowie SA, McKay EA, Lee H, et al. Effects of aromatase inhibition on bone mineral density and bone turnover in older men with low testosterone levels. *J Clin Endocrinol Metab.* 2009;94(12):4785-4792. [doi:10.1210/jc.2009-0739](https://doi.org/10.1210/jc.2009-0739)
+16. Leder BZ, Rohrer JL, Rubin SD, et al. Effects of aromatase inhibition in elderly men with low or borderline-low serum testosterone levels. *J Clin Endocrinol Metab.* 2004;89(3):1174-1180. [doi:10.1210/jc.2003-031467](https://doi.org/10.1210/jc.2003-031467)
+17. Dias JP, Melvin D, Simonsick EM, et al. Effects of aromatase inhibition vs. testosterone in older men with low testosterone: randomized-controlled trial. *Andrology.* 2016;4(1):33-40. [doi:10.1111/andr.12126](https://doi.org/10.1111/andr.12126)
+18. Mauras N, O'Brien KO, Klein KO, et al. Estrogen suppression in males: metabolic effects. *J Clin Endocrinol Metab.* 2000;85(7):2370-2377. [doi:10.1210/jcem.85.7.6676](https://doi.org/10.1210/jcem.85.7.6676)
+19. Corona G, Rastrelli G, Monami M, et al. Body weight loss reverts obesity-associated hypogonadotropic hypogonadism: a systematic review and meta-analysis. *Eur J Endocrinol.* 2013;168(6):829-843. [doi:10.1530/EJE-12-0955](https://doi.org/10.1530/EJE-12-0955)
+20. Kelly DM, Jones TH. Testosterone and obesity. *Obes Rev.* 2015;16(7):581-606. [doi:10.1111/obr.12282](https://doi.org/10.1111/obr.12282)
+21. Sierksma A, Sarkola T, Eriksson CJ, et al. Effect of moderate alcohol consumption on plasma dehydroepiandrosterone sulfate, testosterone, and estradiol levels in middle-aged men and postmenopausal women: a diet-controlled intervention study. *Alcohol Clin Exp Res.* 2004;28(5):780-785. [doi:10.1097/01.alc.0000125356.70824.81](https://doi.org/10.1097/01.alc.0000125356.70824.81)
+22. Prasad AS, Mantzoros CS, Beck FW, et al. Zinc status and serum testosterone levels of healthy adults. *Nutrition.* 1996;12(5):344-348. [doi:10.1016/s0899-9007(96)80058-x](https://doi.org/10.1016/s0899-9007(96)80058-x)
+23. Michnovicz JJ, Bradlow HL. Induction of estradiol metabolism by dietary indole-3-carbinol in humans. *J Natl Cancer Inst.* 1990;82(11):947-949. [doi:10.1093/jnci/82.11.947](https://doi.org/10.1093/jnci/82.11.947)
+24. Gambelunghe C, Rossi R, Sommavilla M, et al. Effects of chrysin on urinary testosterone levels in human males. *J Med Food.* 2003;6(4):387-390. [doi:10.1089/109662003772519967](https://doi.org/10.1089/109662003772519967)
+25. Walle T, Otake Y, Brubaker JA, et al. Disposition and metabolism of the flavonoid chrysin in normal volunteers. *Br J Clin Pharmacol.* 2001;51(2):143-146. [doi:10.1111/j.1365-2125.2001.01317.x](https://doi.org/10.1111/j.1365-2125.2001.01317.x)
+26. Narula HS, Carlson HE. Gynaecomastia: pathophysiology, diagnosis and treatment. *Nat Rev Endocrinol.* 2014;10(11):684-698. [doi:10.1038/nrendo.2014.139](https://doi.org/10.1038/nrendo.2014.139)
+27. Huijben M, Lock MTWT, de Kemp VF, et al. Clomiphene citrate for men with hypogonadism: a systematic review and meta-analysis. *Andrology.* 2022;10(3):451-469. [doi:10.1111/andr.13146](https://doi.org/10.1111/andr.13146)
+28. Brown GA, Vukovich MD, Martini ER, et al. Endocrine and lipid responses to chronic androstenediol-herbal supplementation in 30 to 58 year old men. *J Am Coll Nutr.* 2001;20(5):520-528. [doi:10.1080/07315724.2001.10719061](https://doi.org/10.1080/07315724.2001.10719061)
+`,
+  },
+  {
+    id: "166",
+    slug: "prolactine-elevee-homme-comment-baisser",
+    title: "Prolactine élevée chez l'homme : ce qu'elle casse, ce qui la fait monter et comment la faire baisser",
+    seoTitle: "Prolactine élevée chez l'homme : causes et solutions",
+    excerpt: "Une prolactine haute peut couper la libido et faire chuter la testostérone, mais une bonne partie des résultats « hauts » sont des faux positifs. Voici comment faire le tri, et ce qui la fait réellement baisser.",
+    metaDescription: "Prolactine élevée chez l'homme : valeurs normales, symptômes (libido, érections, fertilité), causes, bon dosage et ce qui la fait vraiment baisser.",
+    category: "hormones",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "17 min",
+    image: "/images/blog/prolactine-elevee-homme-comment-baisser/prolactine-elevee-homme-comment-baisser-hero.webp",
+    content: `# Prolactine élevée chez l'homme : ce qu'elle casse, ce qui la fait monter et comment la faire baisser
+
+![Prise de sang au pli du coude avec garrot, pour doser la prolactine](/images/blog/prolactine-elevee-homme-comment-baisser/prolactine-elevee-homme-comment-baisser-hero.webp)
+
+La prolactine, la plupart des hommes l'ignorent : « hormone de l'allaitement », ligne suivante. Puis un jour, la libido disparaît sans raison, la testostérone sort basse alors que tout le reste est carré, et quelqu'un coche enfin la case prolactine. Résultat : 38 ng/mL, « au-dessus des normes ». Et là, panique.
+
+Deux erreurs reviennent sans arrêt. Ignorer la prolactine chez un homme à libido en berne ou testostérone basse inexpliquée, et rater une cause simple, parfois un adénome de l'hypophyse. Ou l'inverse : partir en guerre contre un chiffre un peu haut, pris après une nuit courte, voire acheter de la cabergoline sur un forum.
+
+Ici : le rôle de la prolactine chez l'homme, les valeurs normales, ce qu'un excès provoque vraiment, les causes dans l'ordre, un dosage fiable, et ce qui la fait baisser avec le niveau de preuve. Puis un point méconnu : trop basse, ce n'est pas mieux.
+
+> **L'essentiel en 30 secondes**
+>
+> - La norme dépend du labo, en général **sous 25 ng/mL**, plus basse chez l'homme que chez la femme. **1 ng/mL = 21,2 mUI/L** [1].
+> - Le symptôme le plus fiable d'une prolactine haute chez l'homme, c'est la **baisse de libido**. L'effet sur les érections est plus faible et moins constant [6].
+> - Chez des hommes suivis pour infertilité, ceux qui avaient une prolactine haute avaient **5 fois moins de spermatozoïdes mobiles** (7,0 contre 34,7 millions) [7].
+> - Avant de conclure : refaire le dosage au calme, chercher la **macroprolactine** (forme peu active qui fausse le résultat), et vérifier médicaments, thyroïde et reins [1][3].
+> - Vitamine B6 et zinc : **aucun effet démontré** chez l'homme qui a une prolactine haute. Le traitement de référence d'un prolactinome, c'est la cabergoline, prescrite et suivie par un médecin [1][17][18][22].
+> - Une prolactine **sous 5 ng/mL** est associée à plus de syndrome métabolique, de dysfonction érectile d'origine vasculaire et d'éjaculation précoce [27].
+
+## La prolactine chez l'homme : à quoi elle sert vraiment
+
+La prolactine est fabriquée par des cellules de l'hypophyse, les cellules lactotropes. Sa particularité, c'est qu'elle fonctionne à l'envers des autres hormones hypophysaires. La LH ou la TSH attendent un signal pour être libérées. La prolactine, elle, est libérée en continu, et c'est le cerveau qui la retient en permanence avec un frein : la **dopamine** envoyée par l'hypothalamus vers l'hypophyse [1].
+
+Gardez cette image du frein à main, elle explique presque tout :
+
+- si le frein lâche (un médicament qui bloque la dopamine, une tige hypophysaire comprimée), la prolactine monte toute seule ;
+- si quelque chose appuie sur l'accélérateur (la TRH en cas d'hypothyroïdie, les œstrogènes, une tumeur qui fabrique de la prolactine), elle monte aussi [1].
+
+Chez l'homme, son rôle physiologique reste en partie mal compris [29]. Trois choses sont bien établies :
+
+- **Elle grimpe après l'orgasme.** Dans une étude où des hommes étaient prélevés en continu, la prolactine augmentait pendant l'orgasme et restait élevée 30 minutes après, alors que les autres hormones mesurées ne bougeaient pas [13]. Après un rapport sexuel, elle restait encore haute une heure plus tard [14]. Les chercheurs y voient un rôle possible dans la période réfractaire, sans certitude.
+- **Elle grimpe pendant le sommeil.** Ses valeurs les plus hautes sur 24 heures sont mesurées pendant le sommeil [12].
+- **Elle grimpe avec le stress et l'effort.** Stress, exercice, rapport sexuel et sommeil font partie des causes physiologiques d'élévation listées par l'Endocrine Society [1].
+
+Ce que ça change pour vous : une prolactine est un chiffre qui bouge vite. Un seul résultat un peu haut ne raconte pas grand-chose tant qu'on ne connaît pas les conditions du prélèvement.
+
+## Valeurs normales de la prolactine chez l'homme
+
+Chaque laboratoire a sa norme, selon sa technique de dosage. Les recommandations de l'Endocrine Society donnent le cadre général : des normes plus hautes chez la femme que chez l'homme, en général sous 25 ng/mL (25 µg/L) [1].
+
+Attention aux unités. En France, beaucoup de labos rendent la prolactine en mUI/L. Avec l'étalon de l'OMS (84/500), 1 ng/mL correspond à 21,2 mUI/L [1]. Un résultat de 400 mUI/L fait donc environ 19 ng/mL, pas 400.
+
+| Prolactine (homme) | En ng/mL | En mUI/L (environ) | Ce que ça suggère |
+|---|---|---|---|
+| Très basse | < 5 | < 106 | Zone associée à plus de troubles métaboliques et sexuels dans les études de Corona [27] |
+| Normale | Selon le labo, en général sous 20 à 25 | Sous 425 à 530 | Rien à faire si vous n'avez pas de symptômes |
+| Modérément élevée | 25 à 100 | 530 à 2 120 | Stress de la prise de sang, médicament, macroprolactine, hypothyroïdie, micro-adénome : on refait et on cherche [1][3] |
+| Franchement élevée | 100 à 250 | 2 120 à 5 300 | Prolactinome possible, mais certains médicaments montent jusque-là [1][3] |
+| Très élevée | > 250 | > 5 300 | Prolactinome très probable [1][3] |
+| Extrême | > 500 | > 10 600 | Diagnostic de macroprolactinome [1] |
+
+Ces seuils sont des repères, pas des verdicts. Jusqu'à 25 % des micro-prolactinomes (ou des macro-prolactinomes kystiques) s'accompagnent d'une prolactine sous 100 ng/mL [3]. Et à l'inverse, certains médicaments comme la rispéridone ou le métoclopramide peuvent faire dépasser 200 ng/mL sans aucune tumeur [1].
+
+![Schéma : la dopamine freine la prolactine, ce qui la fait monter et ce qu'une prolactine élevée provoque chez l'homme](/images/blog/prolactine-elevee-homme-comment-baisser/prolactine-elevee-homme-comment-baisser-schema-1.webp)
+
+## Prolactine élevée chez l'homme : les symptômes
+
+### Libido : le signe le plus fiable
+
+Une équipe de Florence a analysé plus de 4 200 hommes consultant pour un trouble sexuel, puis compilé 25 études en méta-analyse. Conclusion : plus la prolactine monte, plus le désir sexuel baisse, de façon progressive. Et quand on normalise la prolactine, la libido revient [6].
+
+Le mécanisme ne passe pas seulement par la testostérone : beaucoup d'hommes concernés ont une testostérone normale, et la prolactine agit probablement aussi sur les circuits cérébraux du désir [5].
+
+### Érections : un lien réel mais plus faible
+
+C'est plus nuancé qu'on ne le lit. Dans la même analyse, prolactine haute et testostérone basse étaient chacune associées à la dysfonction érectile, mais la normalisation de la prolactine ne restaurait les érections que partiellement [6]. Et chez des hommes qui consultent pour une dysfonction érectile, la prolactine haute est rare, autour de 2 % [6]. Dans une compilation plus ancienne de plus de 3 200 patients, une prolactine franchement élevée (au-dessus de 35 ng/mL) ne concernait que 0,76 % d'entre eux, et un adénome 0,4 % [5].
+
+Ce que ça change pour vous : si vos érections flanchent mais que votre envie est intacte, la prolactine n'est probablement pas la première piste. Si c'est l'envie qui a disparu, elle mérite d'être dosée.
+
+### Testostérone et fertilité
+
+La prolactine en excès freine la GnRH, l'hormone de l'hypothalamus qui commande la LH. Moins de LH, moins de stimulation des testicules, donc moins de testostérone et une production de spermatozoïdes qui ralentit [1][9].
+
+Les chiffres d'une cohorte de 3 101 hommes vus pour infertilité sont parlants. Les 2,1 % qui avaient une prolactine élevée avaient une testostérone plus basse (médiane 280 contre 313 ng/dL) et surtout un nombre total de spermatozoïdes mobiles très inférieur : 7,0 millions contre 34,7 millions. 43 % d'entre eux avaient une oligospermie, contre 21,5 % des autres [7]. Et 17 % de ces hommes à prolactine haute avaient en fait un prolactinome [7].
+
+La bonne nouvelle, c'est que c'est réversible. Chez 51 hommes avec un prolactinome traités 24 mois par cabergoline, la testostérone s'est normalisée chez environ 60 % d'entre eux dès 6 mois, et le volume et le nombre de spermatozoïdes se sont normalisés chez tous ceux dont la testostérone était revenue [8].
+
+### Gynécomastie et écoulement mammaire
+
+En salle, tout le monde l'associe à la prolactine. Chez l'homme, c'est plutôt une conséquence indirecte. Le tissu mammaire grossit quand l'équilibre penche vers les œstrogènes et loin des androgènes [15]. Une prolactine haute fait chuter la testostérone, donc déplace cet équilibre. La galactorrhée (écoulement de lait par le mamelon) existe aussi chez l'homme, mais elle est plus rare : dans la série de Colao, 19,5 % des hommes porteurs d'un macro-prolactinome en avaient une, aucun de ceux qui avaient un micro-adénome [8].
+
+Ce que ça change pour vous : une gynécomastie ne veut pas dire « prolactine ». Elle veut dire qu'il faut regarder testostérone, œstradiol, LH et prolactine ensemble. Je détaille les autres causes dans l'article sur la [gynécomastie chez l'homme](/blog/gynecomastie-homme-causes-traitements).
+
+### Os, sang, vision
+
+Sur la durée, la baisse des hormones sexuelles fragilise les os [1]. Un prolactinome s'accompagne aussi plus souvent d'anémie et de syndrome métabolique, et s'il est gros, de maux de tête ou d'une baisse du champ visuel [8][9].
+
+## Les causes d'une prolactine élevée chez l'homme
+
+L'ordre dans lequel on cherche compte. Les recommandations demandent d'écarter les médicaments, l'insuffisance rénale, l'hypothyroïdie et les masses de la région hypophysaire avant de parler d'hyperprolactinémie « vraie » [1].
+
+### 1. Le stress, le sommeil et l'effort
+
+Ce sont des causes physiologiques, et elles expliquent une bonne partie des chiffres légèrement hauts que je vois passer [1]. Après 5 heures de sommeil, une séance de jambes la veille et une peur bleue des aiguilles, votre prolactine n'est pas « de repos ». C'est pour cette raison que l'Endocrine Society précise qu'un résultat n'est valable que si la prise de sang a été faite sans stress excessif lié à la ponction [1].
+
+### 2. Les médicaments : la cause non tumorale numéro un
+
+Les médicaments sont la cause la plus fréquente de prolactine élevée en dehors des tumeurs [1]. Leur point commun : ils bloquent la dopamine, donc ils lâchent le frein.
+
+| Famille | Exemples | Ce qu'il faut savoir |
+|---|---|---|
+| Antipsychotiques classiques | Halopéridol, phénothiazines | 40 à 90 % des patients ont une prolactine haute [1] |
+| Antipsychotiques récents | Rispéridone, palipéridone, amisulpride | Les plus « prolactinémiants ». Rispéridone : 50 à 100 % des patients [1][10] |
+| Antipsychotiques peu prolactinémiants | Aripiprazole, quétiapine | Le meilleur profil. L'aripiprazole peut même la faire baisser [10] |
+| Antiémétiques | Métoclopramide, dompéridone | Bloquent les récepteurs D2. Le métoclopramide peut faire dépasser 200 ng/mL [1] |
+| Autres | Opiacés, cocaïne, vérapamil, certains antidépresseurs | Élévation souvent modérée. Vérapamil : 8,5 % des patients [1] |
+
+Après l'arrêt d'un médicament responsable, la prolactine revient en général à la normale en 3 jours environ [1]. Mais je le dis clairement : on n'arrête jamais un antipsychotique de soi-même. Les recommandations insistent sur ce point, l'arrêt ou le changement se décide avec le médecin qui le prescrit [1]. Il existe souvent une alternative moins gênante pour la prolactine, et c'est à lui d'en parler avec vous.
+
+### 3. L'hypothyroïdie
+
+Quand la thyroïde tourne au ralenti, l'hypothalamus produit plus de TRH pour la relancer. Or la TRH stimule aussi la prolactine [1]. Dans une étude turque, 36 % des patients avec une hypothyroïdie franche et 22 % de ceux avec une hypothyroïdie fruste avaient une prolactine haute, et elle s'est normalisée chez tous une fois la TSH corrigée par lévothyroxine [11]. L'échantillon était surtout féminin, mais le mécanisme est le même chez l'homme.
+
+Ce que ça change pour vous : une prolactine haute sans TSH sur le même bilan, c'est un bilan incomplet.
+
+### 4. Les reins et le foie
+
+La prolactine est en partie éliminée par les reins. En cas d'insuffisance rénale, environ un tiers des patients ont une prolactine élevée, par baisse de l'élimination et hausse de la production [1]. La cirrhose figure aussi parmi les causes reconnues [1].
+
+### 5. Le prolactinome
+
+C'est un adénome bénin de l'hypophyse qui fabrique de la prolactine. Les prolactinomes représentent environ 40 % de toutes les tumeurs hypophysaires [1]. La particularité chez l'homme, c'est qu'on les découvre souvent tard, quand ils sont déjà gros : la baisse de libido passe pour « la fatigue » ou « l'âge » pendant des années [9]. Dans une série de 46 hommes, la prolactine moyenne était de 99 ng/mL en cas de micro-adénome, et de 1 415 ng/mL en cas de macro-adénome [1].
+
+Piège technique : **l'effet crochet** (« hook effect »). Une prolactine énorme peut saturer les anticorps du test et ressortir faussement modérée. Grosse masse à l'IRM et prolactine moyenne : le labo doit refaire le dosage dilué au 1/100 [1][3].
+
+### 6. La macroprolactine : le faux positif
+
+C'est la cause la plus oubliée, et celle qui évite le plus d'IRM inutiles. Dans le sang, la prolactine circule surtout sous sa forme simple, active. Mais une partie peut s'agglomérer avec des anticorps et former de grosses molécules, la macroprolactine. Elle est détectée par les dosages de routine, mais elle a peu ou pas d'activité biologique [4].
+
+Résultat : votre bilan affiche une prolactine haute, alors que la prolactine qui agit réellement sur votre corps est normale. Selon les séries, la macroprolactinémie représente une part importante des hyperprolactinémies : environ 10 % dans les données compilées chez l'homme par Buvat [5], jusqu'à 40 % dans certaines séries rétrospectives citées par l'Endocrine Society [1]. C'est la troisième cause d'hyperprolactinémie non physiologique, après les médicaments et les prolactinomes [3].
+
+La recherche se fait par une technique simple et peu coûteuse, la précipitation au polyéthylène glycol (PEG) [1][4]. Les recommandations la proposent au minimum quand la prolactine est haute sans symptômes [1], et plusieurs experts la demandent pour tout résultat élevé sans cause évidente [3][4]. Nuance importante : jusqu'à 40 % des patients avec une macroprolactinémie ont malgré tout des symptômes [3]. Il faut alors chercher ailleurs ce qui les explique.
+
+### 7. Nandrolone, trenbolone et autres stéroïdes
+
+La question revient tout le temps en salle, je reste factuel. La trenbolone et la nandrolone sont des dérivés « 19-nor » de la testostérone. Pour la trenbolone, on a des données de laboratoire : sa forme active se fixe sur le récepteur de la progestérone (testé sur un récepteur bovin) un peu plus fortement que la progestérone elle-même [16]. C'est de là que vient la réputation de ces produits sur la prolactine et la gynécomastie. Par ailleurs, les œstrogènes stimulent la production de prolactine [1], et beaucoup d'androgènes se transforment en partie en œstrogènes.
+
+Ce qu'on n'a pas, ce sont des études humaines solides mesurant l'effet de ces produits sur la prolactine : les forums relèvent de l'observation. Et la cabergoline prise « pour contrer » expose à l'excès inverse (voir la prolactine trop basse). Le plus utile reste d'en parler franchement à un médecin et de faire un bilan complet.
+
+## Comment bien faire le dosage de prolactine
+
+Un dosage mal fait coûte cher : IRM, traitements et angoisse pour rien. Voici ma méthode.
+
+| Étape | Ce qu'il faut faire | Pourquoi |
+|---|---|---|
+| Avant | Nuit normale, pas d'éjaculation ni d'entraînement intense la veille au soir, pas de séance le matin | Sommeil, orgasme et effort font monter la prolactine [1][12][13] |
+| Le jour J | Arriver sans courir, rester assis au calme un bon quart d'heure avant la piqûre | Le stress de la ponction fausse le résultat [1] |
+| Sur l'ordonnance | Prolactine + TSH + T4 libre + testostérone totale + LH + créatinine | Pour écarter thyroïde et reins, et voir l'impact sur l'axe [1] |
+| Si c'est modérément haut | Refaire un dosage un autre jour. Si le doute persiste, prélèvements répétés à 15-20 minutes d'intervalle | La prolactine est pulsatile [1] |
+| Si c'est confirmé | Demander la recherche de macroprolactine (PEG) | Éviter de traiter un faux positif [1][3][4] |
+| Si ça reste haut sans cause | IRM hypophysaire, avec le médecin | Chercher un adénome [1][2] |
+
+L'Endocrine Society précise que le prélèvement peut se faire à n'importe quelle heure [1]. En pratique, je préfère quand même un prélèvement le matin, quelques heures après le réveil et au calme : c'est plus reproductible d'un bilan à l'autre, et ça se cale avec la testostérone qu'on dose de toute façon le matin.
+
+> **Faites lire votre bilan sanguin**
+>
+> Une prolactine isolée ne veut rien dire : il faut la lire avec la TSH, la LH, la testostérone, la SHBG et l'œstradiol, et savoir dans quelles conditions elle a été prélevée. J'analyse l'ensemble de vos marqueurs et je vous dis ce qu'il faut corriger en priorité, et ce qu'il faut montrer à votre médecin.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+## Comment faire baisser la prolactine : ce qui marche, avec le niveau de preuve
+
+Trois catégories : corriger la cause, le traitement médical, et les compléments dont on parle beaucoup.
+
+| Option | Niveau de preuve chez l'homme | Mon avis |
+|---|---|---|
+| Refaire un dosage propre | Recommandation officielle [1] | Toujours la première étape |
+| Corriger une hypothyroïdie | Normalisation chez tous les patients d'une étude [11] | Indispensable si la TSH est haute |
+| Changer un médicament responsable | Recommandation officielle, avec le médecin [1] | Très efficace, jamais seul |
+| Sommeil, stress, horaires de prise de sang | Causes physiologiques reconnues [1][12] | Corrige les « faux hauts », pas un adénome |
+| Cabergoline, bromocriptine | Forte, traitement de référence [1][2] | Uniquement sur prescription et avec suivi |
+| Vitamine B6 | Négatif chez les patients à prolactine haute [17][18] | Pas utile pour ça, attention aux doses |
+| Zinc | Positif seulement chez l'insuffisant rénal [21][22] | Utile si carence, pas comme « anti-prolactine » |
+| Vitex (gattilier) | Faible, effet qui dépend de la dose [23][24] | Je ne le conseille pas à un homme |
+| Mucuna | Faible, une étude chez des hommes infertiles [25] | Intéressant sur le papier, trop peu de données |
+
+### Corriger la cause : sommeil, stress, thyroïde, médicaments
+
+C'est là que se règle la majorité des cas qui ne sont pas des tumeurs.
+
+**Le sommeil.** Il ne fait pas « baisser » une prolactine pathologique. En revanche, il change la valeur que vous mesurez. La prolactine est la plus haute pendant la nuit [12] : un prélèvement fait après une nuit écourtée, ou à l'aube chez un travailleur de nuit, peut ressortir plus haut que votre vraie valeur de base. Des horaires de sommeil réguliers, des nuits complètes et un prélèvement fait à distance du réveil donnent un chiffre honnête. Si vous dormez mal, commencez par là : j'ai détaillé les leviers dans l'article sur le [sommeil profond](/blog/5-facons-optimiser-sommeil-profond).
+
+**Le stress.** Même logique : le stress aigu fait monter la prolactine [1]. Le gérer aide, mais ne fera pas disparaître une prolactine à 80 ng/mL.
+
+**La thyroïde.** Si votre TSH est haute, la prolactine peut redescendre une fois la thyroïde traitée par votre médecin [11].
+
+**Les médicaments.** Si vous prenez un antipsychotique, du métoclopramide, de la dompéridone ou un opiacé au long cours, parlez-en à votre prescripteur. Pour les antipsychotiques, il existe des molécules beaucoup moins prolactinémiantes, comme l'aripiprazole [1][10]. Quand on ne peut pas changer et que la prolactine ne donne aucun symptôme, les recommandations conseillent même de ne pas la traiter [1].
+
+### Cabergoline et bromocriptine : le traitement médical
+
+Ce sont des agonistes de la dopamine : ils remettent le frein. C'est le traitement de première intention des prolactinomes, y compris des gros adénomes, et la cabergoline est préférée à la bromocriptine car elle normalise plus souvent la prolactine et réduit plus souvent la tumeur [1][2]. Chez l'homme, la cabergoline normalise la prolactine dans environ 80 % des cas [9], et dans l'étude de Colao, la taille maximale de la tumeur a diminué d'environ 73 % en 24 mois [8]. Six mois de cabergoline ont aussi permis de restaurer les érections nocturnes et la qualité du sperme chez des hommes hyperprolactinémiques [1].
+
+Je ne donne volontairement aucune posologie : ces médicaments se prescrivent après diagnostic, avec dosages de contrôle, IRM de suivi et surveillance de la tolérance (nausées, vertiges, valves cardiaques). Une méta-analyse retrouve un risque plus élevé de fuite légère à modérée de la valve tricuspide chez les patients hyperprolactinémiques sous cabergoline [30]. Aux doses habituelles pour un prolactinome, l'Endocrine Society juge qu'une échographie cardiaque régulière n'est en général pas nécessaire, mais elle la recommande quand les doses sont élevées et prolongées [1]. Cet arbitrage se fait avec un endocrinologue, pas avec un fournisseur en ligne.
+
+### Vitamine B6 : la réputation dépasse les données
+
+La B6 est partout présentée comme « anti-prolactine ». Les données humaines disent autre chose. Chez neuf patients à prolactine élevée de causes variées, 300 mg de pyridoxine en intraveineuse n'ont eu aucun effet [17]. Chez des patients dont la prolactine était montée sous neuroleptiques, ni des prises uniques jusqu'à 1 200 mg, ni une semaine à 300 mg par jour n'ont fait baisser la prolactine [18]. Les résultats positifs viennent surtout de cellules hypophysaires en culture, à des concentrations pharmacologiques [19].
+
+Et la B6 n'est pas anodine à forte dose. L'EFSA a fixé en 2023 la limite supérieure de sécurité à 12 mg par jour chez l'adulte, à cause du risque de neuropathie périphérique (atteinte des nerfs) [20]. Beaucoup de produits « boosters » dépassent largement ce chiffre.
+
+### Zinc : utile en cas de carence, pas comme frein
+
+Le zinc et la dopamine partagent des mécanismes communs dans le freinage de la prolactine, ce qui explique l'intérêt qu'on lui porte [22]. Chez l'humain, le tableau est plus mince. Chez des hommes dialysés, souvent carencés en zinc, ceux qui recevaient 50 mg de zinc par jour avaient une prolactine moyenne de 11 ng/mL contre 29 ng/mL chez les autres [21]. Mais chez sept hommes en bonne santé, trois mois de zinc n'ont modifié ni la prolactine de base, ni sa réponse au métoclopramide [22].
+
+Ce que ça change pour vous : corriger un manque de zinc a du sens (voir le [guide sur le zinc](/blog/zinc-immunite-testosterone-sante)), mais n'attendez pas de lui qu'il fasse baisser une prolactine élevée.
+
+### Vitex (gattilier) : effet dépendant de la dose, et pensé pour les femmes
+
+Le Vitex agnus-castus a des effets dopaminergiques. Chez la femme, une revue d'essais contrôlés trouve des résultats encourageants dans l'hyperprolactinémie dite latente, avec un essai où il faisait jeu égal avec la bromocriptine [24]. Chez l'homme, la seule étude contrôlée que je connaisse a testé trois doses sur 20 hommes en bonne santé pendant 14 jours : la plus faible dose a **augmenté** la prolactine sur 24 heures, les plus fortes l'ont légèrement diminuée [23]. Je ne le conseille pas à un homme.
+
+### Mucuna pruriens : de la L-dopa en poudre
+
+Le mucuna est une légumineuse dont les graines sont riches en L-dopa, le précurseur de la dopamine [26]. Il est donc logique qu'il agisse sur le frein de la prolactine. Dans une étude indienne chez 75 hommes infertiles, la prise de mucuna a fait baisser la prolactine et la FSH, remonté la testostérone et la LH, et amélioré le nombre et la mobilité des spermatozoïdes [25]. C'est intéressant, mais c'est une étude sans placebo, dans une population précise.
+
+Et la L-dopa n'est pas anodine : interactions possibles avec antidépresseurs, antipsychotiques ou traitements de la maladie de Parkinson. Montrez le produit à votre médecin avant de commencer.
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+## Prolactine trop basse : l'autre problème dont personne ne parle
+
+En salle, on pense souvent que moins il y a de prolactine, mieux c'est. Les données disent le contraire.
+
+L'équipe de Corona a suivi 2 531 hommes consultant pour un trouble sexuel. Ceux du quart le plus bas (prolactine sous 5 ng/mL) avaient un risque de syndrome métabolique environ 1,7 fois plus élevé, de dysfonction érectile d'origine vasculaire environ 1,4 fois plus élevé, et d'éjaculation précoce environ 1,4 fois plus élevé (odds ratios ajustés), ainsi que plus de symptômes d'anxiété [27]. Dans l'étude européenne EMAS, menée chez 2 948 hommes de 40 à 79 ans dans la population générale, une prolactine basse était associée à un orgasme vécu comme moins satisfaisant, à un profil métabolique moins bon, à moins d'activité physique et à plus de symptômes dépressifs [28]. D'autres travaux relient la prolactine basse à un volume d'éjaculat plus faible chez des hommes infertiles, et à plus d'accidents cardiovasculaires sur plus de 4 ans de suivi [29].
+
+Deux précisions honnêtes. D'abord, ce sont des associations : la prolactine basse est peut-être un reflet de l'équilibre dopamine-sérotonine dans le cerveau plutôt qu'une cause directe [29]. Ensuite, il n'existe pas de traitement validé pour « remonter » une prolactine basse.
+
+Ce que ça change pour vous : prendre de la cabergoline sans suivi « par précaution » peut faire passer la prolactine sous la norme, une zone associée dans ces études à l'éjaculation précoce et à un orgasme moins satisfaisant. Visez la norme, pas le plus bas possible.
+
+## Plan d'action : prolactine élevée chez l'homme
+
+**Étape 1 : vérifier que le chiffre est vrai.**
+Refaites le dosage dans de bonnes conditions (nuit normale, pas d'éjaculation ni de séance intense la veille, assis au calme avant la prise de sang). Ajoutez TSH, T4 libre, testostérone totale, LH et créatinine.
+
+**Étape 2 : faire l'inventaire de ce que vous prenez.**
+Listez tous les médicaments, y compris ceux « pour l'estomac » (métoclopramide, dompéridone), les antidouleurs opiacés, les antidépresseurs, et tout ce que vous prenez en dehors d'une ordonnance. Ne stoppez rien de vous-même, montrez la liste au médecin.
+
+**Étape 3 : si la prolactine reste haute, demander la macroprolactine.**
+La recherche au PEG évite de traiter un faux positif.
+
+**Étape 4 : si elle reste haute sans explication, consulter un endocrinologue.**
+Il décidera de l'IRM hypophysaire. Consultez sans attendre si vous avez des maux de tête inhabituels, une baisse de vision sur les côtés, ou un écoulement par le mamelon.
+
+**Étape 5 : traiter la cause, pas le chiffre.**
+Thyroïde corrigée, médicament adapté, ou agoniste dopaminergique prescrit si c'est un prolactinome. Avec des contrôles de prolactine et de testostérone ensuite.
+
+**Étape 6 : soigner les bases et recontrôler.**
+Sommeil régulier, entraînement bien dosé, zinc suffisant dans l'assiette, alcool limité. Ça ne guérit pas un adénome, mais ça met l'axe hormonal dans de bonnes conditions. Recontrôlez ensuite avec la même méthode de prélèvement.
+
+## FAQ : prolactine élevée chez l'homme
+
+### Quel est le taux normal de prolactine chez l'homme ?
+
+Il dépend du laboratoire, mais la norme est en général sous 25 ng/mL, et plus basse chez l'homme que chez la femme [1]. Si votre labo rend le résultat en mUI/L, divisez par 21,2 pour obtenir des ng/mL [1]. Regardez toujours la norme imprimée à côté de votre résultat.
+
+### Est-ce qu'une prolactine élevée fait baisser la testostérone ?
+
+Souvent, oui. La prolactine en excès freine la GnRH, donc la LH, donc la production de testostérone par les testicules [1]. Mais beaucoup d'hommes avec une prolactine haute gardent une testostérone normale et perdent quand même leur libido, car la prolactine agit aussi directement sur le cerveau [5].
+
+### Le stress peut-il faire monter la prolactine ?
+
+Oui. Le stress, l'effort physique, le sommeil et l'activité sexuelle font partie des causes physiologiques d'élévation [1]. C'est pour ça qu'un résultat modérément haut doit être refait au calme avant de lancer des examens plus lourds.
+
+### Prolactine élevée : faut-il faire une IRM ?
+
+Pas d'emblée. On commence par refaire le dosage, écarter les médicaments, l'hypothyroïdie, l'insuffisance rénale et la macroprolactine [1][3]. Si la prolactine reste haute sans explication, l'IRM de l'hypophyse devient nécessaire pour chercher un adénome [1][2].
+
+### Comment faire baisser la prolactine naturellement ?
+
+En corrigeant ce qui la fait monter : dormir correctement, faire la prise de sang au calme, traiter une hypothyroïdie, revoir avec le médecin un médicament en cause [1][11]. Les compléments souvent cités (B6, zinc, Vitex) n'ont pas montré d'effet fiable chez l'homme qui a une vraie hyperprolactinémie [17][18][22][23]. Un prolactinome se traite médicalement.
+
+### La prolactine haute peut-elle rendre infertile ?
+
+Elle peut réduire nettement la qualité du sperme : chez des hommes vus pour infertilité, ceux qui avaient une prolactine haute avaient environ cinq fois moins de spermatozoïdes mobiles [7]. Quand la prolactine et la testostérone se normalisent sous traitement, le sperme se normalise aussi dans la plupart des cas [8].
+
+## Mon verdict
+
+Une prolactine élevée chez l'homme se prend au sérieux, dans le bon ordre : vérifier le chiffre, chercher une cause banale (prélèvement stressant, médicament, thyroïde, macroprolactine), puis seulement penser adénome. Si c'est un prolactinome, la bonne nouvelle est qu'il se traite très bien avec un médicament prescrit, et que libido, testostérone et fertilité reviennent dans la majorité des cas. Ce qui ne marche pas, c'est de bricoler avec de la B6 à haute dose ou de la cabergoline achetée sans suivi : vous risquez soit de passer à côté du problème, soit de créer le problème inverse.
+
+> **Travailler avec moi**
+>
+> Si votre libido, votre énergie ou vos résultats en salle ont décroché et que vous voulez comprendre ce qui coince, je reprends avec vous bilan, entraînement, nutrition et sommeil. On corrige les vraies causes, et on garde le médecin dans la boucle quand c'est nécessaire.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## À lire aussi
+
+- [Testostérone basse : comment lire son bilan sanguin](/blog/testosterone-basse-lire-son-bilan-sanguin)
+- [Testostérone : ce qui la fait monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser)
+- [Gynécomastie chez l'homme : causes et traitements](/blog/gynecomastie-homme-causes-traitements)
+- [Libido basse chez l'homme : causes et solutions](/blog/libido-basse-homme-causes-solutions)
+
+## Références
+
+1. Melmed S, Casanueva FF, Hoffman AR, et al. Diagnosis and treatment of hyperprolactinemia: an Endocrine Society clinical practice guideline. *J Clin Endocrinol Metab.* 2011;96(2):273-288. [doi:10.1210/jc.2010-1692](https://doi.org/10.1210/jc.2010-1692)
+2. Petersenn S, Fleseriu M, Casanueva FF, et al. Diagnosis and management of prolactin-secreting pituitary adenomas: a Pituitary Society international Consensus Statement. *Nat Rev Endocrinol.* 2023;19(12):722-740. [doi:10.1038/s41574-023-00886-5](https://doi.org/10.1038/s41574-023-00886-5)
+3. Vilar L, Vilar CF, Lyra R, Freitas MDC. Pitfalls in the diagnostic evaluation of hyperprolactinemia. *Neuroendocrinology.* 2019;109(1):7-19. [doi:10.1159/000499694](https://doi.org/10.1159/000499694)
+4. Fahie-Wilson M, Smith TP. Determination of prolactin: the macroprolactin problem. *Best Pract Res Clin Endocrinol Metab.* 2013;27(5):725-742. [doi:10.1016/j.beem.2013.07.002](https://doi.org/10.1016/j.beem.2013.07.002)
+5. Buvat J. Hyperprolactinemia and sexual function in men: a short review. *Int J Impot Res.* 2003;15(5):373-377. [doi:10.1038/sj.ijir.3901043](https://doi.org/10.1038/sj.ijir.3901043)
+6. Corona G, Rastrelli G, Bianchi N, et al. Hyperprolactinemia and male sexual function: focus on erectile dysfunction and sexual desire. *Int J Impot Res.* 2024;36(4):324-332. [doi:10.1038/s41443-023-00717-1](https://doi.org/10.1038/s41443-023-00717-1)
+7. Ambulkar SS, Darves-Bornoz AL, Fantus RJ, et al. Prevalence of hyperprolactinemia and clinically apparent prolactinomas in men undergoing fertility evaluation. *Urology.* 2022;159:114-119. [doi:10.1016/j.urology.2021.03.007](https://doi.org/10.1016/j.urology.2021.03.007)
+8. Colao A, Vitale G, Cappabianca P, et al. Outcome of cabergoline treatment in men with prolactinoma: effects of a 24-month treatment on prolactin levels, tumor mass, recovery of pituitary function, and semen analysis. *J Clin Endocrinol Metab.* 2004;89(4):1704-1711. [doi:10.1210/jc.2003-030979](https://doi.org/10.1210/jc.2003-030979)
+9. Duskin-Bitan H, Shimon I. Prolactinomas in males: any differences? *Pituitary.* 2020;23(1):52-57. [doi:10.1007/s11102-019-01009-y](https://doi.org/10.1007/s11102-019-01009-y)
+10. Peuskens J, Pani L, Detraux J, De Hert M. The effects of novel and newly approved antipsychotics on serum prolactin levels: a comprehensive review. *CNS Drugs.* 2014;28(5):421-453. [doi:10.1007/s40263-014-0157-3](https://doi.org/10.1007/s40263-014-0157-3)
+11. Hekimsoy Z, Kafesçiler S, Güçlü F, Ozmen B. The prevalence of hyperprolactinaemia in overt and subclinical hypothyroidism. *Endocr J.* 2010;57(12):1011-1015. [doi:10.1507/endocrj.k10e-215](https://doi.org/10.1507/endocrj.k10e-215)
+12. Sassin JF, Frantz AG, Weitzman ED, Kapen S. Human prolactin: 24-hour pattern with increased release during sleep. *Science.* 1972;177(4055):1205-1207. [doi:10.1126/science.177.4055.1205](https://doi.org/10.1126/science.177.4055.1205)
+13. Krüger T, Exton MS, Pawlak C, et al. Neuroendocrine and cardiovascular response to sexual arousal and orgasm in men. *Psychoneuroendocrinology.* 1998;23(4):401-411. [doi:10.1016/s0306-4530(98)00007-9](https://doi.org/10.1016/s0306-4530(98)00007-9)
+14. Exton MS, Krüger TH, Koch M, et al. Coitus-induced orgasm stimulates prolactin secretion in healthy subjects. *Psychoneuroendocrinology.* 2001;26(3):287-294. [doi:10.1016/s0306-4530(00)00053-6](https://doi.org/10.1016/s0306-4530(00)00053-6)
+15. Narula HS, Carlson HE. Gynaecomastia: pathophysiology, diagnosis and treatment. *Nat Rev Endocrinol.* 2014;10(11):684-698. [doi:10.1038/nrendo.2014.139](https://doi.org/10.1038/nrendo.2014.139)
+16. Bauer ER, Daxenberger A, Petri T, et al. Characterisation of the affinity of different anabolics and synthetic hormones to the human androgen receptor, human sex hormone binding globulin and to the bovine progestin receptor. *APMIS.* 2000;108(12):838-846. [doi:10.1111/j.1600-0463.2000.tb00007.x](https://doi.org/10.1111/j.1600-0463.2000.tb00007.x)
+17. Spiegel AM, Rosen SW, Weintraub BD, Marynick SP. Effect of intravenous pyridoxine on plasma prolactin in hyperprolactinemic subjects. *J Clin Endocrinol Metab.* 1978;46(4):686-688. [doi:10.1210/jcem-46-4-686](https://doi.org/10.1210/jcem-46-4-686)
+18. Brambilla F, Penati G, Freni S, et al. Failure of pyridoxine to effect neuroleptic-induced hyperprolactinemia in psychotic patients. *J Endocrinol Invest.* 1979;2(3):299-302. [doi:10.1007/BF03350421](https://doi.org/10.1007/BF03350421)
+19. Ren SG, Melmed S. Pyridoxal phosphate inhibits pituitary cell proliferation and hormone secretion. *Endocrinology.* 2006;147(8):3936-3942. [doi:10.1210/en.2005-1219](https://doi.org/10.1210/en.2005-1219)
+20. EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA), Turck D, Bohn T, et al. Scientific opinion on the tolerable upper intake level for vitamin B6. *EFSA J.* 2023;21(5):e08006. [doi:10.2903/j.efsa.2023.8006](https://doi.org/10.2903/j.efsa.2023.8006)
+21. Mahajan SK, Hamburger RJ, Flamenbaum W, et al. Effect of zinc supplementation on hyperprolactinaemia in uraemic men. *Lancet.* 1985;2(8458):750-751. [doi:10.1016/s0140-6736(85)90630-0](https://doi.org/10.1016/s0140-6736(85)90630-0)
+22. Castro AV, Mendonça BB, Bloise W, et al. Zinc supplementation does not inhibit basal and metoclopramide-stimulated prolactinemia secretion in healthy men. *J Trace Elem Med Biol.* 2002;16(2):69-73. [doi:10.1016/S0946-672X(02)80031-1](https://doi.org/10.1016/S0946-672X(02)80031-1)
+23. Merz PG, Gorkow C, Schrödter A, et al. The effects of a special Agnus castus extract (BP1095E1) on prolactin secretion in healthy male subjects. *Exp Clin Endocrinol Diabetes.* 1996;104(6):447-453. [doi:10.1055/s-0029-1211483](https://doi.org/10.1055/s-0029-1211483)
+24. van Die MD, Burger HG, Teede HJ, Bone KM. Vitex agnus-castus extracts for female reproductive disorders: a systematic review of clinical trials. *Planta Med.* 2013;79(7):562-575. [doi:10.1055/s-0032-1327831](https://doi.org/10.1055/s-0032-1327831)
+25. Shukla KK, Mahdi AA, Ahmad MK, et al. Mucuna pruriens improves male fertility by its action on the hypothalamus-pituitary-gonadal axis. *Fertil Steril.* 2009;92(6):1934-1940. [doi:10.1016/j.fertnstert.2008.09.045](https://doi.org/10.1016/j.fertnstert.2008.09.045)
+26. Lampariello LR, Cortelazzo A, Guerranti R, et al. The magic velvet bean of Mucuna pruriens. *J Tradit Complement Med.* 2012;2(4):331-339. [doi:10.1016/s2225-4110(16)30119-5](https://doi.org/10.1016/s2225-4110(16)30119-5)
+27. Corona G, Mannucci E, Jannini EA, et al. Hypoprolactinemia: a new clinical syndrome in patients with sexual dysfunction. *J Sex Med.* 2009;6(5):1457-1466. [doi:10.1111/j.1743-6109.2008.01206.x](https://doi.org/10.1111/j.1743-6109.2008.01206.x)
+28. Corona G, Wu FC, Rastrelli G, et al. Low prolactin is associated with sexual dysfunction and psychological or metabolic disturbances in middle-aged and elderly men: the European Male Aging Study (EMAS). *J Sex Med.* 2014;11(1):240-253. [doi:10.1111/jsm.12327](https://doi.org/10.1111/jsm.12327)
+29. Rastrelli G, Corona G, Maggi M. The role of prolactin in andrology: what is new? *Rev Endocr Metab Disord.* 2015;16(3):233-248. [doi:10.1007/s11154-015-9322-3](https://doi.org/10.1007/s11154-015-9322-3)
+30. De Vecchis R, Esposito C, Ariano C. Cabergoline use and risk of fibrosis and insufficiency of cardiac valves. Meta-analysis of observational studies. *Herz.* 2013;38(8):868-880. [doi:10.1007/s00059-013-3816-0](https://doi.org/10.1007/s00059-013-3816-0)
+`,
+  },
+  {
+    id: "167",
+    slug: "shbg-homme-interpreter-son-resultat",
+    title: "SHBG chez l'homme : comment interpréter son résultat (et ce que ça change pour votre testostérone)",
+    seoTitle: "SHBG homme : interpréter son résultat de prise de sang",
+    excerpt: "La SHBG décide de la part de testostérone réellement disponible. Voici comment la lire, pourquoi elle monte ou baisse, et comment interpréter un bilan chiffré sans se tromper.",
+    metaDescription: "SHBG chez l'homme : normes, testostérone totale, libre et biodisponible, causes de SHBG haute ou basse, cas chiffrés et quoi faire selon votre profil.",
+    category: "hormones",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "16 min",
+    image: "/images/blog/shbg-homme-interpreter-son-resultat/shbg-homme-interpreter-son-resultat-hero.webp",
+    content: `# SHBG chez l'homme : comment interpréter son résultat (et ce que ça change pour votre testostérone)
+
+![Main gantée tenant un portoir de tubes d'échantillons dans un laboratoire d'analyses médicales](/images/blog/shbg-homme-interpreter-son-resultat/shbg-homme-interpreter-son-resultat-hero.webp)
+
+Chaque semaine, je reçois le même message : « Ma testostérone est normale, mais je suis à plat, plus de libido, plus de force. » Dans une bonne partie de ces bilans, la réponse est sur la ligne que personne ne regarde : la SHBG. À l'inverse, d'autres hommes paniquent devant une testostérone totale « basse » alors que la part qui compte vraiment est correcte.
+
+Je vous explique ici ce qu'est la SHBG, comment passer de la testostérone totale à la libre et à la biodisponible (calcul de Vermeulen), quelles normes regarder, ce qui la fait monter ou baisser, puis comment lire sept bilans chiffrés et quoi faire dans chaque cas.
+
+> **L'essentiel en 30 secondes**
+>
+> - **La SHBG est une protéine du foie qui « bloque » la testostérone.** À testostérone totale égale (15 nmol/L), la libre calculée passe de 443 à 147 pmol/L quand la SHBG monte de 15 à 90 nmol/L.
+> - **La testostérone libre doit être calculée (Vermeulen), pas dosée par immunodosage direct**, qui ne donne qu'une fraction de la vraie valeur [1].
+> - **Normes courantes chez l'homme : 16,5 à 55,9 nmol/L avant 50 ans, 19,3 à 76,4 nmol/L après** (technique Roche) [2].
+> - **SHBG haute** : âge (+1,2 % par an entre 40 et 70 ans [3]), hyperthyroïdie, foie malade, déficit calorique prolongé, certains antiépileptiques.
+> - **SHBG basse** : insulinorésistance, graisse abdominale, foie gras, hypothyroïdie, androgènes exogènes. Les hommes avec la SHBG la plus haute avaient environ 10 fois moins de risque de diabète de type 2 que ceux avec la plus basse [4].
+> - **Une libre basse avec une totale normale donne bien des symptômes**, d'après une cohorte de 3 334 hommes européens [5].
+
+## La SHBG, c'est quoi exactement ?
+
+La SHBG (*sex hormone-binding globulin*) est une protéine fabriquée surtout par le foie. Elle transporte les hormones sexuelles et s'accroche plus fort aux androgènes qu'à l'estradiol [6]. Votre testostérone circule sous trois formes :
+
+- **liée à la SHBG** : liaison très forte, testostérone en réserve, peu disponible ;
+- **liée à l'albumine** : liaison faible, elle se décroche facilement au passage dans les tissus ;
+- **libre** : environ 1 à 3 % du total, c'est elle qui entre dans les cellules.
+
+L'analogie que j'utilise avec mes élèves : la totale, c'est votre patrimoine. La libre, c'est le liquide en poche, la part liée à l'albumine le compte courant, la part liée à la SHBG un placement bloqué. Même patrimoine, fins de mois très différentes.
+
+L'idée que seule la fraction libre agit s'appelle l'hypothèse de l'hormone libre. Une étude de 2026 sur 20 hommes avec une SHBG au-dessus de 100 nmol/L lui donne un appui clinique fort : parmi 15 hommes en hypogonadisme avéré (libre nettement basse, symptômes, LH ou FSH élevées), 4 avaient une totale au-dessus de la norme haute (plus de 916 ng/dL, soit environ 31,8 nmol/L) [7]. L'hypophyse réagit à la libre, pas à la totale.
+
+**Ce que ça change pour vous** : une totale « dans les normes » ne prouve rien tant que vous n'avez pas regardé la SHBG à côté.
+
+## Testostérone totale, libre, biodisponible : qui mesure quoi
+
+### La testostérone totale
+
+C'est la somme des trois formes et le premier examen à faire, le matin, à jeun, et à répéter avant de conclure [8]. L'horaire compte : entre 30 et 40 ans, la testostérone est 20 à 25 % plus basse à 16 h qu'à 8 h, alors que la SHBG varie très peu dans la journée [9]. Chez l'homme de 19 à 39 ans non obèse, l'intervalle harmonisé de Travison (9 054 hommes) va de 264 à 916 ng/dL, soit environ 9,2 à 31,8 nmol/L [10].
+
+Conversion utile : **nmol/L ÷ 3,467 = ng/mL**. 15 nmol/L = 4,3 ng/mL.
+
+### La testostérone libre
+
+| Méthode | Fiabilité | Verdict |
+|---|---|---|
+| Dialyse à l'équilibre | Référence | Peu disponible, coûteuse |
+| **Calcul de Vermeulen** (totale + SHBG + albumine) | Quasi identique à la dialyse | **La méthode à demander** |
+| Immunodosage direct « analogue » | Mauvaise | Donne une fraction de la vraie valeur, qui varie avec la SHBG [1] |
+| Index de testostérone libre (100 × T/SHBG) | Mauvaise chez l'homme | Son rapport à la vraie libre varie avec la SHBG [1] |
+
+Sur des sérums allant de SHBG très basse à très haute, la libre calculée et la libre par dialyse étaient presque identiques, sauf pendant la grossesse ; le dosage direct et l'index se trompaient d'autant plus que la SHBG s'écartait de la moyenne [1].
+
+Une limite : une variante du gène SHBG (rs6258) modifie son affinité pour la testostérone et peut fausser le calcul [11]. Si le résultat ne colle ni avec les symptômes ni avec la LH, la dialyse garde sa place.
+
+### La testostérone biodisponible
+
+C'est la libre + la part liée à l'albumine, donc tout ce que la SHBG ne bloque pas. Exemple : totale 20 nmol/L, SHBG 35 nmol/L, albumine 45 g/L. Le calcul donne une libre d'environ 405 pmol/L et une biodisponible d'environ 9,9 nmol/L. À peu près la moitié de la testostérone est disponible.
+
+### Le calcul de Vermeulen en pratique
+
+La formule applique la loi d'action de masse : la testostérone se répartit entre SHBG, albumine et forme libre selon la quantité de chaque transporteur et la force de chaque liaison (constantes d'affinité de 1 × 10⁹ L/mol pour la SHBG et 3,6 × 10⁴ L/mol pour l'albumine) [1]. Il vous faut trois chiffres du même prélèvement : testostérone totale (nmol/L), SHBG (nmol/L) et albumine (g/L ; à défaut, les calculateurs prennent 43 g/L). Un calculateur en ligne fait le reste.
+
+![Graphique : pour une testostérone totale fixée à 15 nmol/L, la testostérone libre calculée passe de 443 pmol/L avec une SHBG à 15 nmol/L à 147 pmol/L avec une SHBG à 90 nmol/L, sous le seuil EMAS de 220 pmol/L dès 60 nmol/L](/images/blog/shbg-homme-interpreter-son-resultat/shbg-homme-interpreter-son-resultat-schema-1.webp)
+
+Même totale, mais à 15 nmol/L de SHBG, cet homme a trois fois plus de testostérone libre qu'à 90 nmol/L.
+
+## Valeurs de référence : quelles normes regarder
+
+### SHBG
+
+Les normes dépendent de la technique du laboratoire. Avec la technique Roche Cobas, un laboratoire du NHS donne 16,5 à 55,9 nmol/L entre 18 et 49 ans, et 19,3 à 76,4 nmol/L à partir de 50 ans [2]. Fiez-vous aux normes imprimées sur votre compte rendu.
+
+En gros : sous 15-20 nmol/L, la SHBG est basse ; au-delà de 55-60 nmol/L chez un homme jeune, elle est haute. Elle monte avec l'âge : dans la Massachusetts Male Aging Study, +1,2 % par an entre 39 et 70 ans, pendant que la libre baissait de 1,2 % par an et la totale de seulement 0,4 % par an [3]. Voilà pourquoi la totale « vieillit bien » sur le papier alors que la libre baisse trois fois plus vite.
+
+Piège pratique : la biotine à forte dose (plus de 5 mg par jour, fréquente dans les compléments « cheveux et ongles ») perturbe certains dosages. Attendez au moins 8 heures après la dernière prise [2].
+
+### Testostérone libre calculée
+
+Le repère le plus utilisé est **220 pmol/L (environ 63 pg/mL)**, seuil de l'étude européenne EMAS. Chez 3 334 hommes de 40 à 79 ans, ceux qui avaient une totale normale (au moins 10,5 nmol/L) mais une libre sous 220 pmol/L étaient plus âgés, avaient une SHBG et une LH plus hautes et plus de symptômes sexuels et physiques. À l'inverse, ceux qui avaient une totale basse mais une libre normale étaient plus jeunes, plus en surpoids, avec une SHBG basse et sans signes de déficit androgénique [5].
+
+### Le tableau de lecture rapide
+
+| Totale | SHBG | Libre calculée | Lecture la plus probable |
+|---|---|---|---|
+| Normale | Normale | Normale | Rien à corriger côté androgènes |
+| Normale ou haute | **Haute** | **Basse** | Déficit masqué : chercher pourquoi la SHBG monte |
+| **Basse** | **Basse** | Normale | Profil métabolique, souvent pas de vrai déficit |
+| Basse | Basse | Basse | Surpoids important, axe central freiné ou androgènes exogènes |
+| Basse | Normale ou haute | Basse | Vrai déficit probable : avis médical, LH et FSH |
+
+## Les causes de SHBG élevée
+
+### L'âge
+
+La cause la plus banale. Dans EMAS, la libre baisse d'environ 3 pmol/L par année d'âge, avec une LH qui monte [12]. Une SHBG à 60 nmol/L à 60 ans est banale, mais peut suffire à faire passer la libre sous le seuil.
+
+### L'hyperthyroïdie
+
+Les hommes hyperthyroïdiens ont une testostérone totale et une SHBG élevées, souvent avec un estradiol plus haut [13]. Une cohorte de 2026 avec dosages par spectrométrie de masse montre que quand on traite l'hyperthyroïdie, la SHBG et la totale redescendent, et la libre ne bouge pas [14]. La totale haute de l'hyperthyroïdien est donc surtout un effet SHBG. Une SHBG très haute sans explication doit faire doser la TSH.
+
+### Le foie malade et l'alcool
+
+La SHBG est régulièrement élevée chez l'homme cirrhotique. Dans une étude de 33 patients, la totale était comparable à celle des témoins, mais l'estradiol était plus haut (152 contre 96 pmol/L) et la libre plus basse [6]. Pour l'alcool, c'est surtout le buveur chronique au foie abîmé qui voit sa SHBG monter. À dose modérée, une petite étude anglaise associe même l'alcool à une SHBG un peu plus basse [15]. Une SHBG haute chez quelqu'un qui boit deux bières le week-end doit faire chercher une autre cause.
+
+### Le déficit calorique, le jeûne et la maigreur
+
+C'est la cause que je vois le plus chez les pratiquants. L'insuline freine la production de SHBG par le foie [16]. Quand l'énergie manque (déficit, jeûne prolongé, alimentation très pauvre en glucides), l'insuline baisse, la SHBG monte, la libre baisse.
+
+- **Restriction calorique au long cours** : des hommes en restriction depuis 7,4 ans en moyenne avaient une SHBG plus haute et une testostérone plus basse que des coureurs d'endurance aussi secs qu'eux [17]. C'est le manque d'énergie qui compte, pas seulement la faible masse grasse.
+- **Déficit sévère** : chez des élèves Rangers de l'armée américaine (1 000 à 1 200 kcal de déficit par jour pendant 8 semaines), la testostérone est tombée à 4,5 nmol/L en moyenne dans le groupe le plus restreint, et la part biodisponible était encore réduite par la hausse des protéines de liaison, liée à la chute de l'insuline. La réalimentation l'a fait remonter rapidement [18].
+
+**Ce que ça change pour vous** : un bilan en fin de sèche montrera souvent une SHBG plus haute et une libre plus basse. C'est un état, pas un diagnostic. Le vrai test, c'est le contrôle après quelques semaines à maintenance.
+
+### Le tabac
+
+Dans EMAS, les fumeurs avaient 5,96 nmol/L de SHBG en plus et une totale plus haute de 1,31 nmol/L, sans gain de libre [12]. Encore une totale flatteuse qui ne veut rien dire.
+
+### Certains médicaments
+
+Chez des hommes épileptiques, la SHBG était nettement plus haute sous carbamazépine et phénytoïne que sous lamotrigine ou sans traitement. La testostérone biodisponible était sous les valeurs des témoins chez 48 % des hommes sous carbamazépine, contre 12 % sous lamotrigine [19]. On ne touche jamais seul à un traitement : on en parle à son médecin.
+
+## Les causes de SHBG basse
+
+### L'insulinorésistance et le diabète
+
+C'est la cause numéro un dans la population générale. L'insuline freine la production de SHBG [16], et une SHBG basse est un marqueur sensible du syndrome métabolique [20]. Chez les hommes de la Physicians' Health Study II, le quartile de SHBG le plus haut avait un risque de diabète de type 2 dix fois plus faible que le plus bas (odds ratio 0,10), et les variantes génétiques qui modifient la SHBG modifiaient le risque de diabète dans le même sens [4].
+
+### La graisse abdominale et le foie gras
+
+Le chef d'orchestre semble être la graisse du foie. Chez 225 personnes avec graisse hépatique mesurée par IRM, le lien entre SHBG et sensibilité à l'insuline disparaissait quand on tenait compte de cette graisse [21]. Le mécanisme est connu : quand le foie transforme beaucoup de sucres (glucose, fructose) en graisse, il réduit un facteur de transcription, HNF-4α, qui pilote le gène de la SHBG [20].
+
+Attention, l'obésité ne fait pas que baisser la SHBG. Dans EMAS, un IMC de 30 ou plus allait avec une totale plus basse de 5,09 nmol/L et une libre plus basse de 53,7 pmol/L, avec une LH normale ou basse [12]. « SHBG basse » ne veut donc pas dire « tout va bien » : calculez la libre. Bonne nouvelle, c'est réversible : dans la méta-analyse de Corona (24 études), la perte de poids fait monter la testostérone, d'autant plus que la perte est importante [22].
+
+### L'hypothyroïdie
+
+C'est le miroir de l'hyperthyroïdie : chez les hommes hypothyroïdiens, la SHBG remonte sous lévothyroxine [14], et la libre, réduite avant traitement, se normalise [13]. Je détaille la lecture TSH, T4 et T3 dans l'article sur [la thyroïde en musculation](/blog/thyroide-t3-tsh-musculation).
+
+### Les androgènes exogènes
+
+Testostérone et stéroïdes anabolisants font chuter la SHBG, si régulièrement qu'on s'en sert comme test médical : chez des sujets témoins, trois jours de stanozolol l'ont fait descendre à environ 52 % de sa valeur de départ [23]. Une SHBG très basse avec une LH et une FSH effondrées chez un homme mince et musclé doit faire poser la question franchement.
+
+### La prolactine et la génétique
+
+La prolactine freine aussi la production de SHBG par les cellules du foie en culture [16]. Et une part de votre SHBG est héréditaire : les hommes porteurs de trois allèles de risque ou plus sur le gène SHBG avaient un risque 6,5 fois plus élevé d'avoir une totale basse [11]. Certains ont une SHBG basse « de famille » et une libre parfaitement normale.
+
+![Schéma en deux colonnes : causes de SHBG haute (âge, hyperthyroïdie, maladie du foie, déficit calorique, insuline basse, tabac, antiépileptiques, œstrogènes et alimentation végétalienne) et causes de SHBG basse (insulinorésistance, surpoids, foie gras, excès de sucres, hypothyroïdie, androgènes exogènes, prolactine élevée, génétique)](/images/blog/shbg-homme-interpreter-son-resultat/shbg-homme-interpreter-son-resultat-schema-2.webp)
+
+## Ce qui fait varier la SHBG : alimentation, compléments, entraînement
+
+| Levier | Effet sur la SHBG | Niveau de preuve | Ce que j'en retiens |
+|---|---|---|---|
+| Perte de graisse en cas de surpoids | Remonte, testostérone en hausse | Élevé (méta-analyse de 24 études) [22] | Le levier numéro un si la SHBG est basse |
+| Déficit calorique long ou sévère | Hausse | Moyen (observation, terrain) [17][18] | Le prix d'une sèche longue, réversible |
+| Plus de protéines, moins de glucides | Baisse | Faible à moyen [24][25] | Réel, mais la totale baisse aussi |
+| Sucres rapides, fructose en excès | Baisse via le foie gras | Mécanisme solide, données humaines indirectes [20][21] | À limiter si SHBG basse et ventre |
+| Fibres, alimentation végétalienne | Hausse | Observationnel [25][15] | Un facteur de lecture, pas un problème |
+| Régime pauvre en graisses | Pas d'effet net | Méta-analyse de 6 essais [26] | La testostérone baisse un peu, mais pas via la SHBG |
+| Bore | Baisse aiguë rapportée | Faible (8 hommes, sans placebo) [27] | Piste, pas preuve |
+| Magnésium | Moins de liaison T-SHBG in vitro | Très faible chez l'humain [28][29] | Corriger un manque, oui ; miracle, non |
+| Sport juste avant la prise de sang | Hausse transitoire de 19 % | Petit essai [30] | Pas de bilan juste après l'entraînement |
+
+### Protéines et glucides : un équilibre, pas un interrupteur
+
+L'étude d'Anderson est souvent citée à moitié. Sept hommes ont suivi dix jours de régime riche en glucides puis dix jours riche en protéines, à calories et graisses égales. Sous régime protéiné, la SHBG était plus basse (23,4 contre 32,5 nmol/L), mais la totale aussi (371 contre 468 ng/dL), et le cortisol plus haut [24]. Baisser la SHBG en faisant chuter la totale n'est pas une victoire.
+
+Chez 1 552 hommes de 40 à 70 ans, plus de protéines allait avec une SHBG plus basse et plus de fibres avec une SHBG plus haute ; les calories, graisses et glucides n'y étaient pas liés [25].
+
+**Ce que ça change pour vous** : SHBG haute, vérifiez d'abord que vous n'êtes pas en déficit chronique et que vos protéines sont suffisantes (j'utilise 1,6 à 2,2 g/kg chez les pratiquants). SHBG basse, regardez votre tour de taille et vos sucres liquides avant de toucher aux protéines.
+
+### Bore et magnésium : les compléments « anti-SHBG »
+
+Pour le bore, les données humaines tiennent en une étude : 8 hommes, 10 mg par jour pendant une semaine, sans groupe placebo. La SHBG a baissé dans les heures suivant la première prise, et au bout d'une semaine la libre avait augmenté et l'estradiol baissé [27]. C'est une piste, pas une preuve, et il ne traite pas la cause d'une SHBG haute.
+
+Pour le magnésium, l'argument « il libère la testostérone » vient d'une expérience de chromatographie sans humains, où il diminuait légèrement la liaison testostérone-SHBG [28]. Un essai de quatre semaines chez des sportifs et des sédentaires a montré une hausse de la testostérone libre et totale, mais sans mesurer la SHBG [29]. Si vous manquez de magnésium (sèche, forte transpiration, peu de végétaux), corrigez-le. N'en attendez pas plus.
+
+## Cas pratiques : 7 bilans chiffrés et leur lecture
+
+Libres calculées avec la formule de Vermeulen à partir des chiffres indiqués. Ce sont des profils types, proches de ce que je vois en suivi. Repère : libre sous 220 pmol/L = zone à surveiller [5].
+
+| Cas | Profil | Totale | SHBG (nmol/L) | Libre calculée | Autres indices | Lecture |
+|---|---|---|---|---|---|---|
+| 1 | 35 ans, en forme, à maintenance | 20 nmol/L (5,8 ng/mL) | 35 | 405 pmol/L | LH normale | Bilan de référence |
+| 2 | 26 ans, 3e sèche de l'année, 1 700 kcal | 15 nmol/L (4,3 ng/mL) | 75 | **169 pmol/L** | LH basse-normale, T3 basse | Déficit énergétique, SHBG gonflée |
+| 3 | 44 ans, IMC 31, tour de taille 106 cm | **9,5 nmol/L (2,7 ng/mL)** | **15** | 270 pmol/L | Insuline à jeun et GGT hautes | Profil métabolique, libre préservée |
+| 4 | 58 ans, fatigue, libido en baisse | 16 nmol/L (4,6 ng/mL) | 72 | **193 pmol/L** | LH haute | Déficit lié à l'âge, masqué |
+| 5 | 33 ans, perte de poids, palpitations | **32 nmol/L (9,2 ng/mL)** | **110** | 294 pmol/L | TSH effondrée | Hyperthyroïdie probable |
+| 6 | 29 ans, « je ne prends rien » | **6 nmol/L (1,7 ng/mL)** | **8** | 192 pmol/L | LH et FSH quasi nulles, hématocrite 53 % | Androgènes exogènes ou arrêt récent |
+| 7 | 31 ans, végétalien, mince, en forme | 22 nmol/L (6,3 ng/mL) | 60 | 314 pmol/L | Aucun symptôme | SHBG haute sans conséquence |
+
+**Cas 1, le bilan de référence.** C'est ce qu'on veut voir, et le point de comparaison des autres.
+
+**Cas 2, le pratiquant en fin de sèche.** 4,3 ng/mL ferait dire « normal » à beaucoup de médecins. Mais avec 75 de SHBG, la libre tombe à 169 pmol/L. LH basse-normale et T3 basse racontent un manque d'énergie, comme chez les Rangers [18]. **Quoi faire** : maintenance pendant quelques semaines, volume d'entraînement réduit si besoin, sommeil, puis contrôle à 8-12 semaines. Pas de « booster » : la cause est dans l'assiette.
+
+**Cas 3, le surpoids qui croit manquer de testostérone.** Totale sous la limite de Travison, mais libre normale grâce à une SHBG écrasée par l'insuline. C'est le groupe « totale basse, libre normale » d'EMAS, sans signes de déficit [5]. **Quoi faire** : viser l'insulinorésistance et la graisse du foie (perte de 5 à 10 % du poids, musculation, pas quotidiens, moins de sucres liquides). Contrôle à 3-6 mois avec glycémie, HbA1c, insuline à jeun et bilan hépatique.
+
+**Cas 4, l'homme de 58 ans « normal sur le papier ».** Totale correcte, SHBG haute mais cohérente avec l'âge, libre à 193 pmol/L et LH haute. C'est le profil « totale normale, libre basse » qu'EMAS associe à plus de symptômes [5]. **Quoi faire** : confirmer sur un second prélèvement du matin [8], vérifier TSH et bilan hépatique, puis consulter un endocrinologue ou un andrologue avec les chiffres et les symptômes.
+
+**Cas 5, la totale « de rêve » qui cache une thyroïde.** 9,2 ng/mL chez un homme qui maigrit sans le vouloir, avec des palpitations, ce n'est pas une bonne nouvelle. La SHBG à 110 explique la totale, la libre est simplement normale, la TSH effondrée oriente vers une hyperthyroïdie [14]. **Quoi faire** : médecin rapidement, avec TSH, T4 libre et T3 libre.
+
+**Cas 6, le « je ne prends rien ».** SHBG à 8, LH et FSH indétectables, hématocrite haut chez un homme jeune et très musclé : schéma typique d'un apport d'androgènes ou d'un arrêt récent [23], parfois via un complément contaminé. **Quoi faire** : en parler honnêtement à un médecin. L'axe peut mettre du temps à repartir, et l'hématocrite doit être suivi.
+
+**Cas 7, la SHBG haute sans problème.** Végétalien, bien nourri, aucun symptôme, libre à 314 pmol/L. Les végétaliens ont en moyenne 23 % de SHBG en plus que les omnivores, sans différence nette de testostérone libre [15]. **Quoi faire** : rien. Une SHBG isolée ne se traite pas.
+
+## Que faire selon votre résultat
+
+### D'abord, un prélèvement propre
+
+1. **Le matin, avant 10 h, à jeun**, après une nuit normale [9][8].
+2. **Pas d'entraînement juste avant** : chez des hommes de 66 à 76 ans, une heure de vélo a fait monter la SHBG de 19 % et la testostérone de 39 % pendant l'effort, en partie par hémoconcentration [30].
+3. **Pas de biotine à forte dose dans les 8 heures précédentes** [2].
+4. **Demander ensemble** : testostérone totale, SHBG, albumine, LH, FSH, estradiol, prolactine, TSH, et selon le profil glycémie, HbA1c, insuline à jeun, ALAT, GGT.
+5. **Répéter** un résultat anormal avant de conclure [8].
+
+> **Faites lire votre bilan sanguin**
+>
+> Une SHBG ne se lit jamais seule : je croise votre testostérone totale, votre libre calculée, LH, FSH, estradiol, prolactine, thyroïde et marqueurs métaboliques pour trouver d'où vient le déséquilibre. Vous savez ensuite quoi corriger en priorité, et quand en parler à votre médecin.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+### Si votre SHBG est haute
+
+- **Libre normale** : rien à faire, notez le chiffre pour le suivi.
+- **Libre basse** : cherchez la cause dans cet ordre : déficit calorique ou surentraînement, protéines trop basses, thyroïde, foie et alcool, médicaments, âge. Corrigez-la, contrôlez à 8-12 semaines, et voyez un médecin si la libre reste basse avec des symptômes.
+
+### Si votre SHBG est basse
+
+- **Libre normale, pas de symptômes** : le problème est métabolique. Perte de graisse progressive, musculation 3 à 4 fois par semaine, pas quotidiens, moins de sucres rapides, sommeil [22].
+- **LH et FSH effondrées** : pensez aux androgènes exogènes, y compris cachés dans un complément.
+- **Fatigue, frilosité, prise de poids** : vérifiez la thyroïde.
+
+Vous vous renseignez sur les peptides pour accompagner une perte de gras ? Faites-le avec méthode et avec votre médecin.
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+## Plan d'action
+
+| Étape | Quand | Quoi |
+|---|---|---|
+| 1. Prélèvement propre | Maintenant | Matin, à jeun, sans sport ni biotine avant ; totale, SHBG, albumine, LH, FSH, estradiol, prolactine, TSH |
+| 2. Calcul | Jour du résultat | Testostérone libre calculée (Vermeulen), jamais le dosage direct |
+| 3. Classement | Jour du résultat | SHBG haute, normale ou basse ? Libre au-dessus ou sous 220 pmol/L ? |
+| 4. Cause | Semaine 1 | Haute : déficit, protéines, thyroïde, foie, médicaments. Basse : tour de taille, insuline, HbA1c, foie, androgènes |
+| 5. Action | Semaines 1 à 12 | Maintenance et protéines si SHBG haute par déficit ; perte de graisse, musculation, pas, moins de sucres si basse |
+| 6. Contrôle | 8 à 12 semaines | Même labo, même horaire, mêmes conditions |
+| 7. Médecin | Dès que nécessaire | Libre basse confirmée avec symptômes, LH ou TSH anormale, suspicion de maladie du foie, SHBG extrême sans cause |
+
+## FAQ : SHBG chez l'homme
+
+### Quel est le taux normal de SHBG chez l'homme ?
+
+Il dépend de la technique du laboratoire. Avec la technique Roche, la norme va de 16,5 à 55,9 nmol/L entre 18 et 49 ans, et de 19,3 à 76,4 nmol/L à partir de 50 ans [2]. Comparez toujours avec les normes de votre compte rendu.
+
+### SHBG élevée chez l'homme : est-ce grave ?
+
+Pas en soi. Elle devient un problème quand elle fait tomber la testostérone libre sous les seuils, avec des symptômes. Il faut alors chercher la cause : déficit calorique, thyroïde, foie, médicaments ou âge.
+
+### SHBG basse chez l'homme : que faire ?
+
+Calculez d'abord la testostérone libre. Si elle est normale, la SHBG basse est surtout un signal métabolique, souvent lié à l'insulinorésistance et à la graisse du foie [21]. Perte de graisse, musculation et moins de sucres rapides sont les leviers qui la font remonter.
+
+### Comment calculer sa testostérone libre ?
+
+Avec la formule de Vermeulen, à partir de la testostérone totale, de la SHBG et de l'albumine du même prélèvement. Un calculateur en ligne le fait en quelques secondes, avec des valeurs quasi identiques à la dialyse à l'équilibre [1].
+
+### Pourquoi ma testostérone est normale mais je n'ai aucune énergie ?
+
+Une SHBG élevée peut masquer une libre basse. Dans EMAS, les hommes avec une totale normale mais une libre basse avaient plus de symptômes sexuels et physiques [5]. Faites calculer votre libre et vérifiez aussi la thyroïde, la ferritine et votre apport calorique.
+
+### Une sèche peut-elle faire monter la SHBG ?
+
+Oui. Un déficit long ou sévère fait baisser l'insuline, qui freinait la production de SHBG [16][18]. La libre baisse même si la totale paraît correcte, puis remonte en général après un retour à maintenance.
+
+## Verdict
+
+La SHBG est un indicateur, pas une ennemie. Haute, elle parle de manque d'énergie, de thyroïde ou de foie. Basse, d'insuline et de graisse abdominale. Lisez-la avec la totale et la libre calculée, et corrigez la cause plutôt que le chiffre.
+
+> **Travailler avec moi**
+>
+> SHBG haute après des mois de sèche, ou SHBG basse avec un tour de taille qui grimpe : je construis avec vous un plan nutrition et entraînement qui traite la cause. On suit ensuite vos marqueurs et vos sensations jusqu'à ce que les chiffres suivent.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## À lire aussi
+
+- [Testostérone basse : comment lire son bilan sanguin (totale, libre, SHBG, LH, FSH)](/blog/testosterone-basse-lire-son-bilan-sanguin)
+- [Testostérone : ce qui la fait monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser)
+- [Thyroïde, T3 et TSH en musculation](/blog/thyroide-t3-tsh-musculation)
+- [Œstrogènes et aromatase chez l'homme](/blog/oestrogenes-aromatase-homme)
+
+## Références
+
+1. Vermeulen A, Verdonck L, Kaufman JM. A critical evaluation of simple methods for the estimation of free testosterone in serum. *J Clin Endocrinol Metab.* 1999;84(10):3666-72. [doi:10.1210/jcem.84.10.6079](https://doi.org/10.1210/jcem.84.10.6079)
+2. University Hospitals Sussex NHS Foundation Trust, Pathology User Guide. SHBG : intervalles de référence (Roche Cobas) et interférence de la biotine. Consulté en décembre 2026. [pathology.uhsussex.nhs.uk](https://pathology.uhsussex.nhs.uk/pug/biochemistry-immunology/biochemistry-tests/445-shbg)
+3. Gray A, Feldman HA, McKinlay JB, Longcope C. Age, disease, and changing sex hormone levels in middle-aged men: results of the Massachusetts Male Aging Study. *J Clin Endocrinol Metab.* 1991;73(5):1016-25. [doi:10.1210/jcem-73-5-1016](https://doi.org/10.1210/jcem-73-5-1016)
+4. Ding EL, Song Y, Manson JE, et al. Sex hormone-binding globulin and risk of type 2 diabetes in women and men. *N Engl J Med.* 2009;361(12):1152-63. [doi:10.1056/NEJMoa0804381](https://doi.org/10.1056/NEJMoa0804381)
+5. Antonio L, Wu FC, O'Neill TW, et al. Low free testosterone is associated with hypogonadal signs and symptoms in men with normal total testosterone. *J Clin Endocrinol Metab.* 2016;101(7):2647-57. [doi:10.1210/jc.2015-4106](https://doi.org/10.1210/jc.2015-4106)
+6. Luppa PB, Thaler M, Schulte-Frohlinde E, et al. Unchanged androgen-binding properties of sex hormone-binding globulin in male patients with liver cirrhosis. *Clin Chem Lab Med.* 2006;44(8):967-73. [doi:10.1515/CCLM.2006.186](https://doi.org/10.1515/CCLM.2006.186)
+7. Gagliano-Jucá T, Puri I, Ramirez-Rivera G, et al. Hormonal profiles of men with highly elevated SHBG and primary testicular dysfunction support free hormone hypothesis. *J Endocr Soc.* 2026;10(9):bvag185. [doi:10.1210/jendso/bvag185](https://doi.org/10.1210/jendso/bvag185)
+8. Bhasin S, Brito JP, Cunningham GR, et al. Testosterone therapy in men with hypogonadism: an Endocrine Society clinical practice guideline. *J Clin Endocrinol Metab.* 2018;103(5):1715-1744. [doi:10.1210/jc.2018-00229](https://doi.org/10.1210/jc.2018-00229)
+9. Brambilla DJ, Matsumoto AM, Araujo AB, McKinlay JB. The effect of diurnal variation on clinical measurement of serum testosterone and other sex hormone levels in men. *J Clin Endocrinol Metab.* 2009;94(3):907-13. [doi:10.1210/jc.2008-1902](https://doi.org/10.1210/jc.2008-1902)
+10. Travison TG, Vesper HW, Orwoll E, et al. Harmonized reference ranges for circulating testosterone levels in men of four cohort studies in the United States and Europe. *J Clin Endocrinol Metab.* 2017;102(4):1161-1173. [doi:10.1210/jc.2016-2935](https://doi.org/10.1210/jc.2016-2935)
+11. Ohlsson C, Wallaschofski H, Lunetta KL, et al. Genetic determinants of serum testosterone concentrations in men. *PLoS Genet.* 2011;7(10):e1002313. [doi:10.1371/journal.pgen.1002313](https://doi.org/10.1371/journal.pgen.1002313)
+12. Wu FC, Tajar A, Pye SR, et al. Hypothalamic-pituitary-testicular axis disruptions in older men are differentially linked to age and modifiable risk factors: the European Male Aging Study. *J Clin Endocrinol Metab.* 2008;93(7):2737-45. [doi:10.1210/jc.2007-1972](https://doi.org/10.1210/jc.2007-1972)
+13. Meikle AW. The interrelationships between thyroid dysfunction and hypogonadism in men and boys. *Thyroid.* 2004;14(Suppl 1):S17-25. [doi:10.1089/105072504323024552](https://doi.org/10.1089/105072504323024552)
+14. van Otzel RP, Somers S, Narinx N, et al. Primary thyroid dysfunction and changes in the gonadal axis and SHBG in adult men: a prospective cohort study. *Eur Thyroid J.* 2026;15(5):ETJ-26-0111. [doi:10.1530/ETJ-26-0111](https://doi.org/10.1530/ETJ-26-0111)
+15. Key TJ, Roe L, Thorogood M, Moore JW, Clark GM, Wang DY. Testosterone, sex hormone-binding globulin, calculated free testosterone, and oestradiol in male vegans and omnivores. *Br J Nutr.* 1990;64(1):111-9. [doi:10.1079/bjn19900014](https://doi.org/10.1079/bjn19900014)
+16. Plymate SR, Matej LA, Jones RE, Friedl KE. Inhibition of sex hormone-binding globulin production in the human hepatoma (Hep G2) cell line by insulin and prolactin. *J Clin Endocrinol Metab.* 1988;67(3):460-4. [doi:10.1210/jcem-67-3-460](https://doi.org/10.1210/jcem-67-3-460)
+17. Cangemi R, Friedmann AJ, Holloszy JO, Fontana L. Long-term effects of calorie restriction on serum sex-hormone concentrations in men. *Aging Cell.* 2010;9(2):236-42. [doi:10.1111/j.1474-9726.2010.00553.x](https://doi.org/10.1111/j.1474-9726.2010.00553.x)
+18. Friedl KE, Moore RJ, Hoyt RW, Marchitelli LJ, Martinez-Lopez LE, Askew EW. Endocrine markers of semistarvation in healthy lean men in a multistressor environment. *J Appl Physiol.* 2000;88(5):1820-30. [doi:10.1152/jappl.2000.88.5.1820](https://doi.org/10.1152/jappl.2000.88.5.1820)
+19. Herzog AG, Drislane FW, Schomer DL, et al. Differential effects of antiepileptic drugs on sexual function and hormones in men with epilepsy. *Neurology.* 2005;65(7):1016-20. [doi:10.1212/01.wnl.0000178988.78039.40](https://doi.org/10.1212/01.wnl.0000178988.78039.40)
+20. Selva DM, Hogeveen KN, Innis SM, Hammond GL. Monosaccharide-induced lipogenesis regulates the human hepatic sex hormone-binding globulin gene. *J Clin Invest.* 2007;117(12):3979-87. [doi:10.1172/JCI32249](https://doi.org/10.1172/JCI32249)
+21. Peter A, Kantartzis K, Machann J, et al. Relationships of circulating sex hormone-binding globulin with metabolic traits in humans. *Diabetes.* 2010;59(12):3167-73. [doi:10.2337/db10-0179](https://doi.org/10.2337/db10-0179)
+22. Corona G, Rastrelli G, Monami M, et al. Body weight loss reverts obesity-associated hypogonadotropic hypogonadism: a systematic review and meta-analysis. *Eur J Endocrinol.* 2013;168(6):829-43. [doi:10.1530/EJE-12-0955](https://doi.org/10.1530/EJE-12-0955)
+23. Sinnecker G, Köhler S. Sex hormone-binding globulin response to the anabolic steroid stanozolol: evidence for its suitability as a biological androgen sensitivity test. *J Clin Endocrinol Metab.* 1989;68(6):1195-200. [doi:10.1210/jcem-68-6-1195](https://doi.org/10.1210/jcem-68-6-1195)
+24. Anderson KE, Rosner W, Khan MS, et al. Diet-hormone interactions: protein/carbohydrate ratio alters reciprocally the plasma levels of testosterone and cortisol and their respective binding globulins in man. *Life Sci.* 1987;40(18):1761-8. [doi:10.1016/0024-3205(87)90086-5](https://doi.org/10.1016/0024-3205(87)90086-5)
+25. Longcope C, Feldman HA, McKinlay JB, Araujo AB. Diet and sex hormone-binding globulin. *J Clin Endocrinol Metab.* 2000;85(1):293-6. [doi:10.1210/jcem.85.1.6291](https://doi.org/10.1210/jcem.85.1.6291)
+26. Whittaker J, Wu K. Low-fat diets and testosterone in men: systematic review and meta-analysis of intervention studies. *J Steroid Biochem Mol Biol.* 2021;210:105878. [doi:10.1016/j.jsbmb.2021.105878](https://doi.org/10.1016/j.jsbmb.2021.105878)
+27. Naghii MR, Mofid M, Asgari AR, Hedayati M, Daneshpour MS. Comparative effects of daily and weekly boron supplementation on plasma steroid hormones and proinflammatory cytokines. *J Trace Elem Med Biol.* 2011;25(1):54-8. [doi:10.1016/j.jtemb.2010.10.001](https://doi.org/10.1016/j.jtemb.2010.10.001)
+28. Excoffon L, Guillaume YC, Woronoff-Lemsi MC, André C. Magnesium effect on testosterone-SHBG association studied by a novel molecular chromatography approach. *J Pharm Biomed Anal.* 2009;49(2):175-80. [doi:10.1016/j.jpba.2008.10.041](https://doi.org/10.1016/j.jpba.2008.10.041)
+29. Cinar V, Polat Y, Baltaci AK, Mogulkoc R. Effects of magnesium supplementation on testosterone levels of athletes and sedentary subjects at rest and after exhaustion. *Biol Trace Elem Res.* 2011;140(1):18-23. [doi:10.1007/s12011-010-8676-3](https://doi.org/10.1007/s12011-010-8676-3)
+30. Zmuda JM, Thompson PD, Winters SJ. Exercise increases serum testosterone and sex hormone-binding globulin levels in older men. *Metabolism.* 1996;45(8):935-9. [doi:10.1016/s0026-0495(96)90258-9](https://doi.org/10.1016/s0026-0495(96)90258-9)
+`,
+  },
+  {
+    id: "168",
+    slug: "testosterone-ce-qui-la-fait-monter-ou-baisser",
+    title: "Testostérone : ce qui la fait vraiment monter ou baisser (et pourquoi)",
+    seoTitle: "Testostérone : ce qui la fait monter ou baisser",
+    excerpt: "Avant d'acheter un booster, comprenez la machine. L'axe HPG expliqué simplement, puis tout ce qui fait monter ou baisser la testostérone, classé selon la solidité des preuves.",
+    metaDescription: "Testostérone : l'axe HPG expliqué, puis sommeil, sèche, graisse, alcool, stress, zinc, plantes, opioïdes, finastéride classés selon le niveau de preuve.",
+    category: "hormones",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "18 min",
+    image: "/images/blog/testosterone-ce-qui-la-fait-monter-ou-baisser/testosterone-ce-qui-la-fait-monter-ou-baisser-hero.webp",
+    content: `# Testostérone : ce qui la fait vraiment monter ou baisser (et pourquoi)
+
+![Athlète qui saisit une barre olympique chargée sur le sol d'une salle de musculation](/images/blog/testosterone-ce-qui-la-fait-monter-ou-baisser/testosterone-ce-qui-la-fait-monter-ou-baisser-hero.webp)
+
+On me demande sans arrêt quel complément « booste la testostérone ». Je réponds par une autre question : qu'est-ce qui la fait baisser chez vous ? Dans la grande majorité des cas que je vois, le problème n'est pas un manque de tongkat ali. C'est une dette de sommeil, une sèche trop longue, 8 cm de tour de taille en plus ou trois verres tous les soirs.
+
+La **testostérone** n'est pas un réservoir qu'on remplit. C'est la sortie d'un système de régulation. Tant que vous ne le comprenez pas, vous achetez des produits au hasard. Une fois compris, vous savez où agir.
+
+Je vous explique d'abord l'axe hormonal qui pilote votre testostérone, puis tout ce qui la fait monter ou baisser, avec pour chaque levier l'ampleur de l'effet et la solidité des preuves. Si vous cherchez plutôt à interpréter une prise de sang, j'ai écrit un guide dédié : [testostérone basse, comment lire son bilan sanguin](/blog/testosterone-basse-lire-son-bilan-sanguin).
+
+> **L'essentiel en 30 secondes**
+>
+> - Une semaine à 5 h de sommeil par nuit a fait baisser la testostérone diurne de 10 à 15 % chez des hommes jeunes en bonne santé, alors que le vieillissement fait perdre 1 à 2 % par an [1].
+> - Un déficit calorique extrême (1 000 à 1 200 kcal/j pendant 8 semaines, chez des élèves Rangers) a fait tomber la testostérone à 4,5 nmol/L en moyenne, presque un niveau de castration, et elle est remontée vite à la réalimentation [4].
+> - Chez l'homme en surpoids, perdre du poids fait remonter la testostérone totale : +2,9 nmol/L en moyenne avec un régime hypocalorique, +8,7 nmol/L après chirurgie bariatrique [3].
+> - Le zinc et la vitamine D ne font monter la testostérone que si vous êtes carencé : chez les hommes qui ne le sont pas, les essais ne montrent pas d'effet [8][10].
+> - L'ashwagandha a l'essai le plus propre parmi les plantes (+14,7 % de testostérone salivaire contre placebo en 8 semaines), mais l'effet reste modeste [11].
+> - Les opioïdes au long cours et la testostérone exogène sont parmi les freins les plus puissants : ils coupent le signal à la source, dans le cerveau [20][24].
+
+## Comment votre corps fabrique la testostérone : l'axe HPG
+
+![Schéma de l'axe hypothalamo-hypophyso-gonadique avec la GnRH, la LH, la FSH, les cellules de Leydig et le rétrocontrôle négatif](/images/blog/testosterone-ce-qui-la-fait-monter-ou-baisser/testosterone-ce-qui-la-fait-monter-ou-baisser-schema-1.webp)
+
+L'axe hypothalamo-hypophyso-gonadique, qu'on abrège en axe HPG, fonctionne comme le chauffage d'une maison. Le thermostat mesure la température, la chaudière chauffe, et quand il fait assez chaud, le thermostat coupe. Votre testostérone suit exactement cette logique, avec trois étages.
+
+### 1. L'hypothalamus : le thermostat
+
+Tout part de neurones situés à la base du cerveau, qui produisent la **GnRH** (gonadolibérine) sous le contrôle de la **kisspeptine**, l'interrupteur principal du système [21]. Point capital : la GnRH est libérée par pulses. Des pulses normaux font tourner la machine ; une GnRH continue ou absente la met à l'arrêt.
+
+C'est aussi là que le cerveau intègre votre vie : réserves d'énergie, sommeil, stress, maladie, médicaments. S'il juge le moment mal choisi pour investir dans la reproduction, il ralentit les pulses. Logique de survie, pas panne.
+
+### 2. L'hypophyse : le relais
+
+La GnRH stimule l'hypophyse, glande de la taille d'un petit pois juste en dessous, qui libère deux hormones : la **LH** (hormone lutéinisante), qui ordonne aux cellules de Leydig du testicule de fabriquer de la testostérone, et la **FSH** (hormone folliculostimulante), qui stimule les cellules de Sertoli, responsables des spermatozoïdes.
+
+### 3. Le testicule : l'usine
+
+Les **cellules de Leydig** transforment le cholestérol en testostérone : c'est là qu'est produite l'immense majorité de la vôtre. Juste à côté, les cellules de Sertoli assurent la spermatogenèse, grâce à la FSH et à une forte concentration locale de testostérone. Elles sécrètent aussi l'inhibine B.
+
+Dans le sang, la testostérone circule surtout liée à la SHBG et à l'albumine ; une petite fraction reste libre. Une partie devient de la **DHT** (5-alpha-réductase), une autre de l'**œstradiol** (aromatase, très présente dans le tissu adipeux). Détails dans mes articles sur la [DHT et la 5-alpha-réductase](/blog/dht-5-alpha-reductase-guide) et sur les [œstrogènes et l'aromatase chez l'homme](/blog/oestrogenes-aromatase-homme).
+
+### Le rétrocontrôle : pourquoi « plus » n'est pas toujours mieux
+
+La testostérone, l'œstradiol et l'inhibine B remontent au cerveau et freinent la GnRH, la LH et la FSH : quand le niveau suffit, le thermostat coupe. L'œstradiol freine la LH jusque dans l'hypothalamus : quand on bloque l'aromatase chez l'homme, la fréquence des pulses de LH augmente [22].
+
+Ce que ça change pour vous :
+
+- **Testostérone apportée de l'extérieur** (TRT, stéroïdes) : le cerveau coupe la LH et la FSH, la production naturelle et la spermatogenèse s'effondrent. Ce frein est si efficace que l'OMS a testé la testostérone comme contraceptif masculin [24].
+- **Testostérone basse avec LH haute** : le cerveau accélère, le testicule ne suit pas. C'est l'hypogonadisme primaire.
+- **Testostérone basse avec LH basse ou « normale »** : le cerveau n'envoie pas assez de signal. C'est l'hypogonadisme secondaire, où se logent la plupart des causes liées au mode de vie (obésité, déficit calorique, opioïdes, prolactine élevée).
+
+Gardez cette distinction en tête : elle éclaire tout le reste.
+
+## Ce qui fait baisser la testostérone : les freins prouvés
+
+### Le manque de sommeil
+
+L'essentiel de la testostérone quotidienne est libéré pendant le sommeil. À Chicago, dix hommes de 24 ans en moyenne ont passé trois nuits à 10 h au lit, puis huit nuits à 5 h [1]. Leur testostérone diurne est passée de 18,4 à 16,5 nmol/L (17,9 contre 15,5 l'après-midi et le soir) : une baisse de 10 à 15 %, quand le vieillissement fait perdre 1 à 2 % par an. Leur vigueur a chuté en parallèle.
+
+Le cortisol, lui, n'avait pas bougé : la baisse ne semblait pas passer par le stress, mais par la perte du temps de sommeil pendant lequel la machine tourne.
+
+**Ce que ça change pour vous** : si vous dormez 5 h 30 parce que vous vous entraînez à 6 h, votre meilleur « booster » est une heure de sommeil en plus. Et si vous ronflez fort et vous réveillez fatigué malgré 8 h au lit, pensez à l'apnée du sommeil.
+
+**Niveau de preuve : bon** (essai contrôlé en laboratoire, petit effectif, effet cohérent avec les études d'observation).
+
+### Le déficit calorique sévère et la sèche prolongée
+
+C'est le frein le plus spectaculaire, et celui que je vois le plus chez les pratiquants avancés : un corps qui a faim ralentit la GnRH.
+
+Exemple extrême, le cours des Rangers américains : 8 semaines à 1 000-1 200 kcal de déficit par jour, peu de sommeil, effort énorme [4]. À la fin, testostérone à 4,5 nmol/L en moyenne (proche de la castration), LH supprimée, T3 sous la normale, IGF-1 divisé par deux. À la réalimentation, même avec les autres stress, la testostérone remontait vite.
+
+Plus proche de vous : un culturiste naturel passé de 14,8 % à 4,5 % de masse grasse a vu sa testostérone chuter de 9,22 à 2,27 ng/mL, puis revenir à 9,91 ng/mL après la compétition [5].
+
+**Ce que ça change pour vous** : une testostérone basse en fin de sèche est une réponse attendue, pas une maladie. Pas de « relance » farfelue : des sèches à durée limitée, un déficit raisonnable, des phases de maintenance. Et ne faites pas votre bilan de référence au fond d'une sèche. Chez le sportif, cette baisse est en général transitoire, même si une forme plus durable existe chez certains athlètes d'endurance [17].
+
+**Niveau de preuve : bon** (mécanisme clair, données cohérentes chez le militaire et le sportif).
+
+### Le surpoids et la graisse viscérale
+
+Le tissu adipeux contient de l'aromatase, qui convertit une partie de la testostérone en œstradiol, lequel freine la LH. Ajoutez la résistance à l'insuline et l'inflammation de bas grade de la graisse viscérale, et vous obtenez un cercle vicieux : moins de testostérone, plus de graisse abdominale, encore moins de testostérone.
+
+Ce cercle se casse dans les deux sens. Dans une méta-analyse de 24 études, la perte de poids fait remonter la testostérone totale et libre : +2,87 nmol/L en moyenne avec un régime hypocalorique, +8,73 nmol/L après chirurgie bariatrique [3]. Le meilleur prédicteur était le nombre de kilos perdus. L'œstradiol baissait et les gonadotrophines remontaient : le frein central se relâche.
+
+**Ce que ça change pour vous** : avec du ventre et une testostérone basse ou limite, la perte de gras est le premier traitement, avant tout complément ou TRT. C'est le levier naturel qui fait bouger le chiffre le plus franchement.
+
+**Niveau de preuve : élevé** (méta-analyse, effet dose-dépendant).
+
+### La résistance à l'insuline et le diabète de type 2
+
+L'insuline n'agit pas seulement via la graisse. Une équipe de Boston a mesuré la sensibilité à l'insuline de 21 hommes par clamp, puis testé chaque étage de l'axe [18]. Plus ils étaient résistants à l'insuline, plus leur testostérone était basse, avec pourtant une LH et une réponse hypophysaire normales. Mais stimulés directement, les testicules des plus résistants produisaient moins de testostérone (r = 0,73). La résistance à l'insuline abîme donc l'usine elle-même.
+
+**Ce que ça change pour vous** : marche quotidienne, musculation, moins de sucres liquides. Si votre glycémie à jeun ou votre HbA1c dérivent, traitez-les en même temps que la testostérone, pas après.
+
+**Niveau de preuve : bon** (mécanisme démontré chez l'homme, cohérence avec les études d'observation).
+
+### L'alcool
+
+Dans un essai néerlandais à alimentation contrôlée, des hommes d'âge moyen ont bu 3 semaines de la bière, puis 3 semaines de la bière sans alcool [19]. Avec 40 g d'alcool par jour (environ 4 verres standard), la testostérone a baissé de 6,8 %. Modeste, mais en trois semaines seulement.
+
+À plus forte dose, l'alcool est toxique pour les cellules de Leydig et perturbe le foie, qui gère la SHBG. Et les soirées arrosées ajoutent la nuit gâchée.
+
+**Ce que ça change pour vous** : un verre de temps en temps ne ruinera pas vos hormones. Quatre par jour, si.
+
+**Niveau de preuve : bon pour un effet modéré** (essai contrôlé, petit effectif), plus net aux fortes doses.
+
+### Le stress chronique et le cortisol
+
+Le cortisol a un effet direct sur le testicule. Dans une étude ancienne mais très claire, l'élévation brutale du cortisol, par une hypoglycémie provoquée ou une injection d'hydrocortisone, a fait chuter rapidement la testostérone sans que la LH ne bouge [23]. Le frein s'applique donc au niveau de l'usine, pas seulement au niveau du cerveau.
+
+Dans la vraie vie, le stress vient avec le mauvais sommeil, l'alcool du soir et moins d'activité. C'est ce cocktail qui pèse.
+
+**Ce que ça change pour vous** : avant d'acheter un adaptogène, regardez l'heure à laquelle vous vous couchez.
+
+**Niveau de preuve : modéré** (mécanisme démontré à court terme, effet du stress psychologique chronique plus difficile à chiffrer).
+
+### Les régimes très pauvres en graisses
+
+Une méta-analyse de 6 essais (206 hommes) a comparé des régimes pauvres en graisses à des régimes plus riches [6]. Les régimes pauvres en graisses faisaient baisser la testostérone totale et libre, avec une taille d'effet modeste (différence standardisée d'environ −0,38). L'effet semblait plus net chez les hommes d'origine européenne et nord-américaine.
+
+**Ce que ça change pour vous** : en sèche à 30 g de lipides par jour depuis des mois, vous cumulez deux freins. Gardez des lipides suffisants, autour de 25 à 35 % des calories dans la plupart des cas.
+
+**Niveau de preuve : modéré** (peu d'essais, effet modeste).
+
+## Les médicaments et substances qui coupent l'axe
+
+### Les opioïdes
+
+Frein puissant et sous-estimé : les opioïdes réduisent les pulses de GnRH. Une méta-analyse de 17 études (2 769 participants) retrouve une testostérone nettement plus basse chez les hommes sous opioïdes réguliers, quel que soit l'opioïde, méthadone comprise [20]. Études hétérogènes, signal constant.
+
+**Ce que ça change pour vous** : sous antidouleur opioïde au long cours (codéine, tramadol, oxycodone…) avec baisse de libido ou fatigue, parlez-en à votre médecin. Ne l'arrêtez jamais seul.
+
+**Niveau de preuve : bon.**
+
+### La testostérone exogène et les stéroïdes anabolisants
+
+Cas d'école du rétrocontrôle : la testostérone ou ses dérivés apportés de l'extérieur font chuter la LH et la FSH, donc la production propre et la spermatogenèse [24]. À l'arrêt, l'axe redémarre lentement, et pas toujours complètement. Voilà pourquoi une TRT ne se commence pas « pour voir ».
+
+### Le finastéride
+
+Le finastéride (chute de cheveux, hypertrophie bénigne de la prostate) bloque la 5-alpha-réductase de type 2, qui convertit la testostérone en DHT. À 1 mg par jour, il fait baisser la DHT sanguine d'environ 71 % [25]. La testostérone elle-même n'est pas la cible : le médicament agit en aval, sur sa conversion.
+
+Ce qui inquiète, ce sont les effets sexuels : dans le grand essai de 1992, baisse de libido et troubles de l'érection et de l'éjaculation étaient plus fréquents sous finastéride que sous placebo [26]. La plupart des hommes n'en ont pas, certains si : parlez-en honnêtement avec le prescripteur. Je détaille tout ça dans mon [guide sur la DHT](/blog/dht-5-alpha-reductase-guide).
+
+### Les autres médicaments à connaître
+
+Les corticoïdes au long cours, certains médicaments qui augmentent la prolactine (notamment des antipsychotiques) et les anti-androgènes peuvent aussi faire baisser la testostérone ou ses effets. Une **prolactine élevée** est une cause classique de testostérone basse avec LH basse : voir mon article sur la [prolactine élevée chez l'homme](/blog/prolactine-elevee-homme-comment-baisser). Si votre testostérone a baissé après un nouveau traitement, signalez-le à votre médecin, sans rien arrêter vous-même.
+
+## Les perturbateurs endocriniens : réels, mais à remettre à leur place
+
+Certains phtalates (plastiques souples, emballages, cosmétiques), le bisphénol A et certains pesticides peuvent interférer avec le système hormonal. L'Endocrine Society les considère comme une vraie préoccupation de santé publique, avec des effets démontrés chez l'animal et des associations chez l'humain [16].
+
+Chez l'homme adulte, les données restent observationnelles. Dans l'enquête américaine NHANES 2011-2012, des métabolites de phtalates étaient associés à une testostérone plus basse, mais chez l'adulte, seulement de façon nette chez les 40-60 ans ; l'effet le plus marqué concernait les garçons de 6 à 12 ans [15].
+
+**Ce que ça change pour vous** : ne réchauffez pas vos plats dans du plastique, préférez le verre ou l'inox, limitez l'ultra-transformé emballé. Mais ne vous racontez pas que vos gourdes expliquent votre testostérone basse si vous dormez 6 h avec 100 cm de tour de taille.
+
+**Niveau de preuve : faible à modéré chez l'homme adulte** (associations, causalité non établie à ces doses).
+
+## Ce qui fait monter la testostérone : les leviers d'entraînement et de vie
+
+### La musculation
+
+Une grosse séance de jambes provoque une hausse aiguë et brève de la testostérone. Dans une étude canadienne, les participants ont entraîné un bras suivi d'une grosse séance de jambes (pic de testostérone, GH, IGF-1) et l'autre bras sans pic hormonal [14]. Après 15 semaines, prise de muscle identique (+12 % contre +10 %, différence non significative). Les pics après la séance ne font pas grossir le muscle.
+
+Son vrai bénéfice est indirect : composition corporelle, sensibilité à l'insuline, sommeil.
+
+### Le surentraînement et l'endurance excessive
+
+À l'inverse, un gros volume d'entraînement sans apport énergétique suffisant fait baisser la testostérone : c'est le déficit énergétique relatif dans le sport (RED-S), qui touche aussi les hommes [17]. Coureurs de fond, cyclistes et pratiquants qui empilent CrossFit, course et restriction calorique sont les premiers concernés.
+
+**Ce que ça change pour vous** : 3 à 5 séances de musculation par semaine, du NEAT, du cardio raisonnable. Si vos performances chutent et que votre libido disparaît, mangez plus et récupérez au lieu d'ajouter une séance.
+
+**Niveau de preuve : bon** pour l'effet indirect de la musculation et l'effet négatif du déficit énergétique ; **nul** pour l'idée que les pics hormonaux après la séance font progresser.
+
+## Faire le point avant de chercher la solution
+
+Avant tout complément, faites un audit honnête (sommeil, tour de taille, alcool, déficit) puis un bilan sanguin le matin à jeun, répété si le premier chiffre est bas, avec SHBG, LH, FSH, œstradiol et prolactine. Sans LH, impossible de savoir si le problème vient du cerveau ou du testicule. Sans SHBG, impossible de savoir ce que vaut votre testostérone totale : voir mon article sur la [SHBG chez l'homme](/blog/shbg-homme-interpreter-son-resultat).
+
+> **Faites lire votre bilan sanguin**
+>
+> J'analyse vos marqueurs hormonaux (testostérone totale et libre, SHBG, LH, FSH, œstradiol, prolactine, thyroïde, glycémie) et je vous dis d'où vient le problème : cerveau, testicule ou mode de vie. Vous savez ensuite quoi corriger en priorité, et quand voir un médecin.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+## Les micronutriments : utiles seulement en cas de carence
+
+C'est là que le marketing ment le plus. Corriger une carence fait remonter la testostérone. Ajouter un nutriment qui ne manque pas ne fait rien.
+
+### Le zinc
+
+Le zinc est indispensable aux cellules de Leydig. En 1996, 20 semaines de restriction en zinc chez quatre jeunes hommes ont fait passer leur testostérone de 39,9 à 10,6 nmol/L ; chez neuf hommes âgés légèrement carencés, 6 mois de supplémentation l'ont fait passer de 8,3 à 16,0 nmol/L [9]. Mais chez des sportifs déjà couverts, le ZMA n'a rien changé [10].
+
+**Ce que ça change pour vous** : avec de la viande rouge, des fruits de mer, des œufs et des laitages, vous êtes probablement couvert. Les profils à risque : végétaliens, gros transpirants, régimes très restrictifs, troubles digestifs. Le zinc à forte dose prolongée peut créer une carence en cuivre. Détails dans mon article sur le [zinc et la testostérone](/blog/zinc-immunite-testosterone-sante).
+
+**Niveau de preuve : bon en cas de carence, nul sinon.**
+
+### La vitamine D
+
+Deux essais autrichiens résument la situation. Chez des hommes en surpoids carencés (moins de 50 nmol/L) avec une testostérone en bas de la norme, un an de vitamine D l'a fait passer de 10,7 à 13,4 nmol/L, sans changement sous placebo [7]. Chez 98 hommes en bonne santé à testostérone normale, 12 semaines n'ont eu aucun effet [8].
+
+**Ce que ça change pour vous** : dosez votre vitamine D. Basse, corrigez-la. Normale, en ajouter ne fera pas monter votre testostérone.
+
+**Niveau de preuve : faible à modéré en cas de carence, nul sinon.**
+
+### Le magnésium
+
+Une étude turque de 4 semaines rapporte une hausse de la testostérone libre et totale avec du magnésium chez des pratiquants de taekwondo et des sédentaires [12]. Petit essai, sans double aveugle décrit, apports de départ mal évalués. Le magnésium est utile quand il manque, mais je ne le présente à personne comme un booster de testostérone.
+
+**Niveau de preuve : faible.**
+
+### Le bore
+
+L'étude souvent citée a porté sur huit hommes pendant une semaine [13]. Elle rapporte une hausse de la testostérone libre et une baisse de l'œstradiol et de la SHBG. Huit personnes, une semaine, sans groupe placebo parallèle : c'est une piste, pas une preuve.
+
+**Niveau de preuve : très faible.**
+
+## Les plantes : ashwagandha, tongkat ali, fenugrec
+
+### L'ashwagandha
+
+C'est la plante qui a l'essai le plus propre : randomisé, double aveugle, croisé, chez des hommes de 40 à 70 ans en surpoids et légèrement fatigués, sur 8 semaines [11]. Testostérone +14,7 % et DHEA-S +18 % par rapport au placebo, mais aucune différence sur la fatigue, la vigueur ou la sexualité. Et la testostérone était mesurée dans la salive, pas dans le sang.
+
+Elle est surtout étudiée pour le stress et le sommeil. Elle est déconseillée en cas de maladie thyroïdienne non suivie, de grossesse ou de prise de certains médicaments, et des atteintes hépatiques ont été rapportées. J'ai fait un article complet sur l'[ashwagandha KSM-66](/blog/ashwagandha-ksm66-stress-testosterone-cortisol).
+
+**Niveau de preuve : modéré, pour un effet modeste.**
+
+### Le tongkat ali (Eurycoma longifolia)
+
+Une méta-analyse de 5 essais randomisés retrouve une hausse significative de la testostérone totale, surtout chez les hommes hypogonadiques [2]. Essais peu nombreux, hétérogènes, extraits différents : chez l'homme jeune à testostérone normale, l'effet est bien moins clair. Avec les problèmes de qualité du marché, je ne le place jamais en premier.
+
+**Niveau de preuve : faible à modéré**, surtout chez l'homme déjà bas.
+
+### Le fenugrec
+
+Une méta-analyse de 4 essais conclut à un effet significatif des extraits de fenugrec sur la testostérone totale [27]. Quatre essais, des extraits standardisés de marques différentes, des effectifs limités : c'est maigre pour en tirer une recommandation ferme.
+
+**Niveau de preuve : faible.**
+
+## Tableau récapitulatif : ce qui monte, ce qui baisse, et à quel point c'est prouvé
+
+| Facteur | Effet sur la testostérone | Ordre de grandeur | Niveau de preuve |
+|---|---|---|---|
+| Perte de poids (si surpoids) | Hausse | +2,9 nmol/L (régime), +8,7 nmol/L (chirurgie) [3] | Élevé |
+| Déficit calorique sévère prolongé | Forte baisse, réversible | Jusqu'à 4,5 nmol/L en 8 semaines extrêmes [4] | Bon |
+| Sommeil limité à 5 h | Baisse | −10 à 15 % en 1 semaine [1] | Bon |
+| Résistance à l'insuline | Baisse (testicule) | Corrélée à la production des cellules de Leydig [18] | Bon |
+| Opioïdes au long cours | Forte baisse (cerveau) | Baisse nette et constante [20] | Bon |
+| Testostérone exogène, stéroïdes | Arrêt de la production propre | Spermatogenèse supprimée [24] | Élevé |
+| Alcool (40 g/j) | Baisse | −6,8 % en 3 semaines [19] | Bon |
+| Régime très pauvre en graisses | Baisse | Effet modeste [6] | Modéré |
+| Cortisol élevé, stress | Baisse (testicule) | Baisse rapide en aigu [23] | Modéré |
+| Musculation | Neutre à légère hausse indirecte | Pics aigus sans effet sur la prise de muscle [14] | Bon |
+| Zinc | Hausse si carence seulement | De 8,3 à 16,0 nmol/L chez des carencés [9] ; rien sinon [10] | Bon (carence) |
+| Vitamine D | Hausse si carence seulement | De 10,7 à 13,4 nmol/L chez des carencés [7] ; rien sinon [8] | Faible à modéré |
+| Ashwagandha | Légère hausse | +14,7 % (salivaire) [11] | Modéré |
+| Tongkat ali | Hausse, surtout si hypogonadique | Méta-analyse de 5 essais [2] | Faible à modéré |
+| Fenugrec | Possible hausse | Méta-analyse de 4 essais [27] | Faible |
+| Magnésium | Possible hausse | Un petit essai [12] | Faible |
+| Bore | Possible hausse de la libre | 8 hommes, 1 semaine [13] | Très faible |
+| Perturbateurs endocriniens | Possible baisse | Associations chez les 40-60 ans [15] | Faible à modéré |
+| Finastéride | Testostérone non ciblée, DHT −71 % | [25] | Élevé (pour la DHT) |
+
+## Quand consulter un médecin
+
+Une testostérone basse se diagnostique sur deux critères réunis : des symptômes compatibles et des taux nettement bas, confirmés, le matin à jeun [30]. Dans la grande étude européenne EMAS, les symptômes les plus liés à une testostérone basse étaient sexuels (moins d'érections matinales, moins de désir, troubles de l'érection). Elle propose de parler d'hypogonadisme lié à l'âge quand ces trois symptômes s'associent à une testostérone totale sous 11 nmol/L et une testostérone libre sous 220 pmol/L [28].
+
+Consultez si :
+
+- vos érections matinales ont disparu, avec une baisse du désir ;
+- votre testostérone est basse avec une LH basse ou normale, surtout si vous êtes jeune et mince (on recherche alors une cause hypophysaire) ;
+- vous avez des maux de tête, des troubles de la vision ou un écoulement mammaire ;
+- vos testicules ont diminué de volume ;
+- vous voulez des enfants et votre bilan hormonal est anormal.
+
+Commencez par votre médecin traitant, puis un endocrinologue, ou un andrologue si la fertilité est en jeu.
+
+## La TRT (thérapie de remplacement de la testostérone) expliquée
+
+### À qui elle s'adresse
+
+La TRT traite un hypogonadisme confirmé, ce n'est pas un outil de performance. Selon l'Endocrine Society, elle se discute chez un homme symptomatique avec une testostérone nettement basse et confirmée, après recherche de la cause, avec pour cible le milieu de la norme [30].
+
+### Quand elle est déconseillée
+
+Elle est déconseillée en cas de projet de paternité à court terme, de cancer du sein ou de la prostate, de nodule prostatique, de PSA élevé non exploré, d'hématocrite élevé, d'apnée du sommeil sévère non traitée, de troubles urinaires sévères, d'insuffisance cardiaque non contrôlée, d'infarctus ou d'AVC dans les 6 derniers mois, ou de tendance à la thrombose [30].
+
+### Ce qu'on sait sur le cœur
+
+Dans l'essai TRAVERSE (5 246 hommes hypogonadiques de 45 à 80 ans, à risque cardiovasculaire), les événements cardiovasculaires majeurs étaient aussi fréquents sous gel de testostérone que sous placebo (7,0 % contre 7,3 %), mais la fibrillation atriale, l'insuffisance rénale aiguë et l'embolie pulmonaire étaient plus fréquentes sous testostérone [29]. Rassurant sur l'infarctus et l'AVC, pas anodin pour autant.
+
+### Ce qu'il faut savoir avant de dire oui
+
+- **La fertilité** : la TRT supprime la LH et la FSH, donc la production de spermatozoïdes [24]. Si vous voulez des enfants, parlez-en avant à un andrologue.
+- **Un traitement souvent long** : à l'arrêt, l'axe doit redémarrer, parfois lentement.
+- **Un suivi obligatoire** : hématocrite, PSA selon l'âge, testostérone sous traitement, tension.
+- **Elle ne remplace pas les bases** : sous TRT, un homme obèse qui dort 5 h garde tous ses autres problèmes.
+
+La TRT se fait sur ordonnance, avec un médecin qui vous suit. Je ne donne pas de posologie, et je vous déconseille fermement toute « TRT » achetée sur Internet.
+
+## Plan d'action : faire remonter sa testostérone dans le bon ordre
+
+| Étape | Quand | Ce que vous faites |
+|---|---|---|
+| Audit | Semaines 1-2 | Heures de coucher sur 7 jours, tour de taille au nombril le matin, verres d'alcool de la semaine, durée de votre sèche actuelle, liste de vos médicaments |
+| Bilan | Semaines 2-4 | Prise de sang le matin à jeun avant 10 h : testostérone totale, SHBG, LH, FSH, œstradiol, prolactine, glycémie et HbA1c, ferritine, vitamine D, TSH. Deuxième dosage si la testostérone est basse |
+| Leviers lourds | Mois 1-3 | Sommeil : 7 à 9 h à heures fixes, chambre fraîche et sombre. Surpoids : perte d'environ 0,5 à 1 % du poids par semaine, protéines suffisantes, lipides à 25-35 % des calories. Déjà sec : retour en maintenance. Alcool : quelques verres par semaine au plus. Entraînement : 3 à 5 séances de musculation, 7 000 à 10 000 pas par jour |
+| Compléments ciblés | Ensuite seulement | Vitamine D si elle est basse, zinc si votre alimentation est à risque. Une plante (ashwagandha d'abord) sur 8 à 12 semaines, avec bilan avant et après, et avis médical si vous prenez un traitement |
+| Contrôle | Mois 3 | Même bilan, mêmes conditions. Testostérone toujours basse malgré des bases solides, ou LH anormale : direction le médecin |
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+## FAQ : testostérone, ce qui la fait monter ou baisser
+
+### Qu'est-ce qui fait baisser la testostérone chez l'homme ?
+
+Surtout le surpoids abdominal, le manque de sommeil, le déficit calorique sévère, l'alcool en excès et la résistance à l'insuline. Puis les médicaments (opioïdes, corticoïdes au long cours, testostérone ou stéroïdes) et des causes médicales comme une prolactine élevée. L'âge joue aussi, autour de 1 à 2 % par an.
+
+### Comment augmenter sa testostérone naturellement et rapidement ?
+
+Les leviers les plus rapides : dormir assez et sortir d'un déficit calorique sévère. La perte de gras chez l'homme en surpoids est le plus puissant, mais prend des mois. Aucun complément ne fait mieux.
+
+### Le zinc augmente-t-il vraiment la testostérone ?
+
+Oui, mais seulement en cas de carence. Chez des hommes déjà couverts, un complément zinc-magnésium n'a rien changé.
+
+### Le stress peut-il faire baisser la testostérone ?
+
+Oui. Le cortisol freine directement la production testiculaire, et le stress chronique vient souvent avec mauvais sommeil et alcool. Commencez par le sommeil.
+
+### La musculation augmente-t-elle la testostérone ?
+
+Elle provoque une hausse brève, sans effet démontré sur la prise de muscle. Son bénéfice est indirect : moins de graisse, meilleure sensibilité à l'insuline. Trop d'entraînement sans manger assez fait au contraire baisser la testostérone.
+
+### Le finastéride fait-il baisser la testostérone ?
+
+Il ne cible pas la testostérone : il bloque sa conversion en DHT, qui baisse d'environ 70 %. Des effets sexuels (libido, érection) sont plus fréquents que sous placebo : parlez-en à votre médecin si vous en avez.
+
+### À partir de quel taux de testostérone faut-il consulter ?
+
+Il n'y a pas de seuil magique. L'étude européenne EMAS retient une testostérone totale sous 11 nmol/L, une testostérone libre basse et des symptômes sexuels. Le reste se discute au cas par cas, avec un deuxième dosage le matin à jeun.
+
+> **Travailler avec moi**
+>
+> Sommeil, sèche, entraînement, alimentation : en coaching, je reprends tout avec vous pour remettre votre axe hormonal dans de bonnes conditions. On part de votre bilan et de votre quotidien, pas d'un protocole copié-collé.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## Mon verdict
+
+Votre testostérone est la sortie d'un thermostat. Avant de forcer la chaudière, cherchez ce qui coupe le thermostat : nuits courtes, sèche trop longue, ventre, alcool, insuline, médicaments. Ces freins expliquent l'essentiel des baisses que je vois en coaching, et ils se corrigent. Les compléments viennent après, et seulement pour combler un manque réel. Et si le chiffre reste bas malgré des bases solides, ce n'est pas un nouveau booster qu'il vous faut, c'est un médecin.
+
+## À lire aussi
+
+- [Testostérone basse : comment lire son bilan sanguin](/blog/testosterone-basse-lire-son-bilan-sanguin)
+- [SHBG chez l'homme : comment interpréter son résultat](/blog/shbg-homme-interpreter-son-resultat)
+- [Prolactine élevée chez l'homme : causes et solutions](/blog/prolactine-elevee-homme-comment-baisser)
+- [Œstrogènes et aromatase chez l'homme](/blog/oestrogenes-aromatase-homme)
+
+## Références
+
+1. Leproult R, Van Cauter E. Effect of 1 week of sleep restriction on testosterone levels in young healthy men. *JAMA.* 2011;305(21):2173-2174. [doi:10.1001/jama.2011.710](https://doi.org/10.1001/jama.2011.710)
+2. Leisegang K, et al. Eurycoma longifolia (Jack) improves serum total testosterone in men: a systematic review and meta-analysis of clinical trials. *Medicina (Kaunas).* 2022;58(8):1047. [doi:10.3390/medicina58081047](https://doi.org/10.3390/medicina58081047)
+3. Corona G, et al. Body weight loss reverts obesity-associated hypogonadotropic hypogonadism: a systematic review and meta-analysis. *Eur J Endocrinol.* 2013;168(6):829-843. [doi:10.1530/EJE-12-0955](https://doi.org/10.1530/EJE-12-0955)
+4. Friedl KE, et al. Endocrine markers of semistarvation in healthy lean men in a multistressor environment. *J Appl Physiol.* 2000;88(5):1820-1830. [doi:10.1152/jappl.2000.88.5.1820](https://doi.org/10.1152/jappl.2000.88.5.1820)
+5. Rossow LM, et al. Natural bodybuilding competition preparation and recovery: a 12-month case study. *Int J Sports Physiol Perform.* 2013;8(5):582-592. [doi:10.1123/ijspp.8.5.582](https://doi.org/10.1123/ijspp.8.5.582)
+6. Whittaker J, Wu K. Low-fat diets and testosterone in men: systematic review and meta-analysis of intervention studies. *J Steroid Biochem Mol Biol.* 2021;210:105878. [doi:10.1016/j.jsbmb.2021.105878](https://doi.org/10.1016/j.jsbmb.2021.105878)
+7. Pilz S, et al. Effect of vitamin D supplementation on testosterone levels in men. *Horm Metab Res.* 2011;43(3):223-225. [doi:10.1055/s-0030-1269854](https://doi.org/10.1055/s-0030-1269854)
+8. Lerchbaum E, et al. Vitamin D and testosterone in healthy men: a randomized controlled trial. *J Clin Endocrinol Metab.* 2017;102(11):4292-4302. [doi:10.1210/jc.2017-01428](https://doi.org/10.1210/jc.2017-01428)
+9. Prasad AS, et al. Zinc status and serum testosterone levels of healthy adults. *Nutrition.* 1996;12(5):344-348. [doi:10.1016/S0899-9007(96)80058-X](https://doi.org/10.1016/S0899-9007(96)80058-X)
+10. Koehler K, et al. Serum testosterone and urinary excretion of steroid hormone metabolites after administration of a high-dose zinc supplement. *Eur J Clin Nutr.* 2009;63(1):65-70. [doi:10.1038/sj.ejcn.1602899](https://doi.org/10.1038/sj.ejcn.1602899)
+11. Lopresti AL, et al. A randomized, double-blind, placebo-controlled, crossover study examining the hormonal and vitality effects of ashwagandha (Withania somnifera) in aging, overweight males. *Am J Mens Health.* 2019;13(2):1557988319835985. [doi:10.1177/1557988319835985](https://doi.org/10.1177/1557988319835985)
+12. Cinar V, et al. Effects of magnesium supplementation on testosterone levels of athletes and sedentary subjects at rest and after exhaustion. *Biol Trace Elem Res.* 2011;140(1):18-23. [doi:10.1007/s12011-010-8676-3](https://doi.org/10.1007/s12011-010-8676-3)
+13. Naghii MR, et al. Comparative effects of daily and weekly boron supplementation on plasma steroid hormones and proinflammatory cytokines. *J Trace Elem Med Biol.* 2011;25(1):54-58. [doi:10.1016/j.jtemb.2010.10.001](https://doi.org/10.1016/j.jtemb.2010.10.001)
+14. West DW, et al. Elevations in ostensibly anabolic hormones with resistance exercise enhance neither training-induced muscle hypertrophy nor strength of the elbow flexors. *J Appl Physiol.* 2010;108(1):60-67. [doi:10.1152/japplphysiol.01147.2009](https://doi.org/10.1152/japplphysiol.01147.2009)
+15. Meeker JD, Ferguson KK. Urinary phthalate metabolites are associated with decreased serum testosterone in men, women, and children from NHANES 2011-2012. *J Clin Endocrinol Metab.* 2014;99(11):4346-4352. [doi:10.1210/jc.2014-2555](https://doi.org/10.1210/jc.2014-2555)
+16. Gore AC, et al. EDC-2: the Endocrine Society's second scientific statement on endocrine-disrupting chemicals. *Endocr Rev.* 2015;36(6):E1-E150. [doi:10.1210/er.2015-1010](https://doi.org/10.1210/er.2015-1010)
+17. Hackney AC. Hypogonadism in exercising males: dysfunction or adaptive-regulatory adjustment? *Front Endocrinol.* 2020;11:11. [doi:10.3389/fendo.2020.00011](https://doi.org/10.3389/fendo.2020.00011)
+18. Pitteloud N, et al. Increasing insulin resistance is associated with a decrease in Leydig cell testosterone secretion in men. *J Clin Endocrinol Metab.* 2005;90(5):2636-2641. [doi:10.1210/jc.2004-2190](https://doi.org/10.1210/jc.2004-2190)
+19. Sierksma A, et al. Effect of moderate alcohol consumption on plasma dehydroepiandrosterone sulfate, testosterone, and estradiol levels in middle-aged men and postmenopausal women: a diet-controlled intervention study. *Alcohol Clin Exp Res.* 2004;28(5):780-785. [doi:10.1097/01.ALC.0000125356.70824.81](https://doi.org/10.1097/01.ALC.0000125356.70824.81)
+20. Bawor M, et al. Testosterone suppression in opioid users: a systematic review and meta-analysis. *Drug Alcohol Depend.* 2015;149:1-9. [doi:10.1016/j.drugalcdep.2015.01.038](https://doi.org/10.1016/j.drugalcdep.2015.01.038)
+21. Skorupskaite K, et al. The kisspeptin-GnRH pathway in human reproductive health and disease. *Hum Reprod Update.* 2014;20(4):485-500. [doi:10.1093/humupd/dmu009](https://doi.org/10.1093/humupd/dmu009)
+22. Hayes FJ, et al. Aromatase inhibition in the human male reveals a hypothalamic site of estrogen feedback. *J Clin Endocrinol Metab.* 2000;85(9):3027-3035. [doi:10.1210/jcem.85.9.6795](https://doi.org/10.1210/jcem.85.9.6795)
+23. Cumming DC, et al. Acute suppression of circulating testosterone levels by cortisol in men. *J Clin Endocrinol Metab.* 1983;57(3):671-673. [doi:10.1210/jcem-57-3-671](https://doi.org/10.1210/jcem-57-3-671)
+24. World Health Organization Task Force on Methods for the Regulation of Male Fertility. Contraceptive efficacy of testosterone-induced azoospermia in normal men. *Lancet.* 1990;336(8721):955-959. [doi:10.1016/0140-6736(90)92416-F](https://doi.org/10.1016/0140-6736(90)92416-F)
+25. Drake L, et al. The effects of finasteride on scalp skin and serum androgen levels in men with androgenetic alopecia. *J Am Acad Dermatol.* 1999;41(4):550-554. [doi:10.1016/S0190-9622(99)70295-1](https://doi.org/10.1016/S0190-9622(99)70295-1)
+26. Gormley GJ, et al. The effect of finasteride in men with benign prostatic hyperplasia. *N Engl J Med.* 1992;327(17):1185-1191. [doi:10.1056/NEJM199210223271701](https://doi.org/10.1056/NEJM199210223271701)
+27. Mansoori A, et al. Effect of fenugreek extract supplement on testosterone levels in male: a meta-analysis of clinical trials. *Phytother Res.* 2020;34(7):1550-1555. [doi:10.1002/ptr.6627](https://doi.org/10.1002/ptr.6627)
+28. Wu FC, et al. Identification of late-onset hypogonadism in middle-aged and elderly men. *N Engl J Med.* 2010;363(2):123-135. [doi:10.1056/NEJMoa0911101](https://doi.org/10.1056/NEJMoa0911101)
+29. Lincoff AM, et al. Cardiovascular safety of testosterone-replacement therapy. *N Engl J Med.* 2023;389(2):107-117. [doi:10.1056/NEJMoa2215025](https://doi.org/10.1056/NEJMoa2215025)
+30. Bhasin S, et al. Testosterone therapy in men with hypogonadism: an Endocrine Society clinical practice guideline. *J Clin Endocrinol Metab.* 2018;103(5):1715-1744. [doi:10.1210/jc.2018-00229](https://doi.org/10.1210/jc.2018-00229)
+
+*Cet article est informatif et ne remplace pas un avis médical. N'arrêtez et ne commencez aucun traitement sans en parler à votre médecin.*
+`,
+  },
+  {
+    id: "169",
+    slug: "thyroide-t3-tsh-musculation",
+    title: "Thyroïde et musculation : TSH, T4, T3 libre et T3 inverse, ce que votre bilan dit vraiment",
+    seoTitle: "Thyroïde et musculation : TSH, T3, T4 expliquées",
+    excerpt: "La T3 règle votre métabolisme, la vitesse de vos fibres et une partie de vos hormones. En sèche, elle baisse, et c'est normal. Voici comment lire votre bilan thyroïdien sans paniquer, et pourquoi prendre de la T3 pour sécher est un mauvais calcul.",
+    metaDescription: "Thyroïde et musculation : TSH, T4, T3 libre et T3 inverse, effet de la sèche sur la T3, lecture du bilan et pourquoi la T3 en sèche coûte du muscle.",
+    category: "hormones",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "18 min",
+    image: "/images/blog/thyroide-t3-tsh-musculation/thyroide-t3-tsh-musculation-hero.webp",
+    content: `# Thyroïde et musculation : TSH, T4, T3 libre et T3 inverse, ce que votre bilan dit vraiment
+
+![Pratiquant sec et musclé en train de faire un curl à la barre dans une salle de musculation](/images/blog/thyroide-t3-tsh-musculation/thyroide-t3-tsh-musculation-hero.webp)
+
+Dès qu'une sèche coince, la thyroïde devient la coupable idéale. Le poids ne bouge plus, vous avez froid tout le temps, les séances sont molles, et quelqu'un sur un forum vous explique que « votre T3 est morte » et qu'il suffit d'en prendre un peu pour relancer la machine.
+
+Le problème : une T3 qui baisse en déficit calorique, c'est une adaptation normale, pas une maladie. À l'inverse, une vraie hypothyroïdie auto-immune qui démarre peut passer inaperçue des années, faute d'avoir dosé les anticorps.
+
+Dans cet article, je vous explique ce que font la TSH, la T4, la T3 libre et la T3 inverse, comment la T3 agit sur le muscle, le métabolisme, le cœur, l'insuline, le cholestérol, l'IGF-1 et la SHBG, ce que la sèche fait réellement à votre thyroïde, comment lire votre bilan ligne par ligne, et pourquoi la T3 « pour sécher » coûte du muscle, du cœur et de l'os.
+
+> **L'essentiel en 30 secondes**
+>
+> - La thyroïde sécrète surtout de la **T4**, peu active. La **T3**, la forme active, est en grande partie fabriquée **dans les tissus** (foie, muscle, cerveau) par des enzymes appelées désiodases [1][2].
+> - En déficit calorique, la T3 baisse : **−16 %** en 4 jours chez des sportives sous 25 kcal/kg de masse maigre, **−47 %** après 2 semaines à 800 kcal sans glucides, et jusqu'à **−67 %** chez un culturiste naturel en fin de prépa [21][22][24].
+> - Chez l'adulte de 20 à 29 ans sans maladie thyroïdienne, **97,5 %** des TSH sont sous **3,56 mUI/L**. Quand la TSH dépasse 4,5 mUI/L, **2 personnes sur 3** (40-49 ans) ont des anticorps antithyroïde [5].
+> - Trop d'hormone thyroïdienne fait **fondre le muscle** : chez des patients hyperthyroïdiens, la dégradation des protéines musculaires était **60 % plus élevée** et la masse et la force musculaires **10 à 20 % plus basses** [9].
+> - Une TSH effondrée sous **0,10 mUI/L** est associée à un risque de fracture **×2** et à plus de fibrillation atriale et de mortalité coronarienne [14][19].
+> - La notice officielle de la T3 est claire : **pas pour maigrir**, et des doses au-delà des besoins peuvent être **gravement toxiques** [30].
+
+## Thyroïde et musculation : qui fait quoi dans l'axe thyroïdien
+
+Avant de parler de bilan, il faut comprendre la chaîne de commandement. Elle a quatre étages.
+
+1. **L'hypothalamus** libère la TRH quand il juge que le corps manque d'hormone thyroïdienne. Il ne réagit pas qu'au taux d'hormone : il écoute aussi les signaux nutritionnels, notamment la leptine, l'hormone sécrétée par la masse grasse [1].
+2. **L'hypophyse** répond à la TRH en libérant la **TSH**.
+3. **La thyroïde** répond à la TSH en sécrétant surtout de la **T4** (thyroxine), et un peu de T3.
+4. **Les tissus** transforment la T4 en **T3** (forme active) ou en **T3 inverse** (forme inactive), selon les besoins.
+
+Quand la T4 et la T3 montent, elles freinent l'hypothalamus et l'hypophyse : la TSH baisse. Quand elles baissent, la TSH monte. C'est un thermostat.
+
+![Schéma de l'axe thyroïdien : TRH, TSH, T4, conversion en T3 par les désiodases D1 et D2 et inactivation par la D3](/images/blog/thyroide-t3-tsh-musculation/thyroide-t3-tsh-musculation-schema-1.webp)
+
+### La TSH : le thermostat, pas la température
+
+C'est le marqueur de dépistage de base. TSH haute : la thyroïde peine à suivre. TSH basse : l'hypophyse perçoit trop d'hormone thyroïdienne.
+
+Retenez l'image : la TSH, c'est la consigne du thermostat, pas la température de chaque pièce. Elle reflète ce que perçoit l'hypophyse, pas forcément ce qui se passe dans votre muscle.
+
+### La T4 : la réserve
+
+La T4 circule en grande quantité, liée à des protéines de transport. On dose la **T4 libre** (FT4), la fraction disponible. Elle est peu active en elle-même : c'est surtout une pro-hormone, un stock que les tissus convertissent à la demande [2].
+
+### La T3 libre : la forme qui agit
+
+La T3 se fixe sur les récepteurs du noyau des cellules et allume ou éteint des gènes. On dose la **T3 libre** (FT3). Comme une bonne partie de la T3 est produite dans les tissus, elle reflète aussi votre état nutritionnel.
+
+### La T3 inverse : le frein
+
+La **T3 inverse** (rT3) est fabriquée à partir de la T4 par un autre chemin. Elle ressemble à la T3 mais se lie mal aux récepteurs : c'est un produit de dégradation, une façon de « détourner » la T4 pour qu'elle ne devienne pas de la T3 active [4]. Elle monte en cas de maladie aiguë, avec certains médicaments comme l'amiodarone, et lors d'un jeûne [4][22].
+
+Point important : la rT3 n'a pas d'usage clinique de routine [4]. C'est un marqueur intéressant pour comprendre ce qui se passe, pas un chiffre à « corriger ».
+
+## Les désiodases : là où tout se joue
+
+La conversion de la T4 se fait grâce à trois enzymes, les **désiodases**. Elles enlèvent un atome d'iode à la molécule, et selon l'endroit où elles coupent, vous obtenez une hormone active ou inactive [2].
+
+| Enzyme | Où on la trouve | Ce qu'elle fait | En pratique |
+|---|---|---|---|
+| **D1** | Surtout foie, rein, thyroïde | T4 → T3, et élimine la rT3 | Alimente la T3 qui circule dans le sang |
+| **D2** | Hypothalamus, muscle squelettique, tissu adipeux blanc et brun | T4 → T3 à l'intérieur de la cellule | Règle la T3 « locale », notamment dans le muscle et pour la production de chaleur [1][3] |
+| **D3** | Activée en cas de maladie, de stress cellulaire | T4 → rT3 et T3 → T2 (formes inactives) | Le frein : protège les tissus d'un excès de T3 [2][3] |
+
+Résultat : deux personnes avec la même TSH peuvent avoir une activité thyroïdienne différente dans leurs muscles. Le muscle fabrique une partie de sa T3 avec sa D2 et peut l'inactiver avec sa D3 : un contrôle cellule par cellule [3].
+
+Les désiodases sont des **sélénoprotéines** : elles contiennent du sélénium. C'est l'une des raisons pour lesquelles une carence en sélénium perturbe le métabolisme thyroïdien [29]. On y revient dans la partie bilan.
+
+Ce que ça change pour vous : votre T3 libre n'est pas seulement le reflet de votre thyroïde. C'est aussi le reflet de ce que vous mangez, de votre niveau de stress physiologique, et de l'état de vos tissus.
+
+## Ce que la T3 fait au muscle
+
+Le muscle squelettique est l'une des cibles principales des hormones thyroïdiennes, et vu sa masse, ce qui s'y passe pèse sur toute la dépense énergétique [7].
+
+### Vitesse des fibres et type de fibres
+
+La T3 accélère la contraction **et** le relâchement musculaire. Elle pousse les fibres vers un profil plus rapide, en modifiant les formes de myosine et les pompes à calcium qui permettent au muscle de se relâcher. Contrepartie : chaque contraction coûte plus d'énergie et produit plus de chaleur [7].
+
+Un peu de T3 est indispensable à un muscle réactif. Trop, et le muscle devient un moteur qui tourne trop vite et brûle sa propre carrosserie.
+
+### Mitochondries
+
+La T3 stimule la fabrication de nouvelles mitochondries, les « centrales énergétiques » de la cellule. Elle le fait en deux temps : elle active directement certains gènes, puis ces gènes activent des chefs d'orchestre comme PGC-1α et NRF-1, qui lancent la construction mitochondriale. D'où un délai d'environ 48 heures entre une injection de T3 et l'augmentation mesurable de la consommation d'oxygène chez l'animal [8].
+
+### Synthèse et dégradation des protéines
+
+C'est le point qui intéresse le plus les pratiquants, et c'est là que les idées reçues font le plus de dégâts. La T3 n'est pas « anabolique » au sens où on l'entend en salle. Elle **accélère le renouvellement** des protéines : on fabrique plus vite, mais on détruit plus vite aussi. Et quand la T3 est trop haute, c'est la destruction qui gagne.
+
+- Chez des femmes atteintes de maladie de Basedow (hyperthyroïdie), la dégradation des protéines sur l'ensemble du corps était augmentée de **40 %**. Dans le muscle de l'avant-bras, elle passait de 9,6 à **15,5** (unités de libération de phénylalanine), alors que la synthèse ne bougeait pas significativement. Masse et fonction musculaires étaient **10 à 20 % plus basses**, et tout se normalisait après traitement [9].
+- Chez des femmes en bonne santé à qui on a donné des hormones thyroïdiennes pendant **6 jours** (protocole de recherche), la T3 a plus que doublé. La dégradation des protéines de tout le corps a augmenté **avant même** que la dépense énergétique ou la composition corporelle ne bougent [10].
+- Même une hyperthyroïdie **légère** (dite subclinique : TSH basse, T4 normale) s'accompagnait d'une force des cuisses et d'une surface de section musculaire réduites, qui remontaient après traitement [11].
+
+Ce que ça change pour vous : la T3 ne construit pas de muscle. À dose normale, elle permet au muscle de fonctionner et de se réparer (elle intervient aussi dans la réparation via les cellules satellites [3]). En excès, elle le dégrade, et la perte de force arrive vite.
+
+## Ce que la T3 fait au reste du corps
+
+### Métabolisme de base
+
+Les hormones thyroïdiennes augmentent la dépense énergétique de repos et la production de chaleur [1]. C'est pour ça qu'une hypothyroïdie donne froid, fatigue et prise de poids, et qu'une hyperthyroïdie donne chaud, tachycardie et amaigrissement.
+
+### Sensibilité à l'insuline
+
+Paradoxe intéressant : **trop** et **pas assez** d'hormone thyroïdienne peuvent tous les deux dégrader la sensibilité à l'insuline [12]. En excès, le foie fabrique trop de glucose ; en manque, les muscles captent moins bien le glucose. Les hormones thyroïdiennes interviennent directement dans la capacité de l'insuline à freiner la production de glucose par le foie [1].
+
+### Cholestérol
+
+La T3 accélère l'élimination du LDL par le foie [1]. Une hypothyroïdie fait souvent monter le LDL. Dans un essai croisé en double aveugle chez des patients hypothyroïdiens, remplacer la T4 par de la T3 à doses équivalentes (même TSH) faisait baisser le cholestérol total de **10,9 %**, le LDL de **13,3 %** et l'apolipoprotéine B de **18,3 %**, avec une perte de poids d'environ **2 kg**, sans différence de fréquence cardiaque ni de sensibilité à l'insuline [13].
+
+Ce qui veut dire, pour vous : un LDL qui grimpe sans raison évidente chez un pratiquant à l'alimentation propre mérite qu'on regarde la TSH.
+
+### Cœur
+
+Le cœur est très sensible à la T3 : fréquence, force de contraction, rythme. C'est là que l'excès devient dangereux. Dans une analyse de 10 grandes cohortes (**52 674** participants), une hyperthyroïdie subclinique (TSH sous 0,45 mUI/L avec T4 normale) était associée à **+24 %** de mortalité totale, **+29 %** de mortalité coronarienne et **+68 %** de fibrillation atriale. Les risques de mortalité coronarienne et de fibrillation atriale étaient les plus élevés quand la TSH était sous **0,10 mUI/L** [14].
+
+### Axe GH / IGF-1
+
+La thyroïde et l'hormone de croissance travaillent en équipe. Chez des patients hypothyroïdiens, l'IGF-1 passait de **106,6 à 139,9 µg/L** une fois la thyroïde normalisée. Chez des hyperthyroïdiens, l'IGF-1 était au contraire **haute** (258,9 µg/L) et redescendait à 188,7 µg/L après traitement [15].
+
+Le détail qui compte : dans les **deux** cas, l'**activité biologique** de l'IGF (ce que l'IGF fait vraiment sur les cellules) était basse, et elle remontait nettement après traitement [15]. Autrement dit, un excès de thyroïde peut afficher une IGF-1 flatteuse sur la prise de sang tout en donnant moins d'effet réel. Trop ou pas assez : l'axe de croissance tourne moins bien.
+
+### SHBG et androgènes
+
+Les hormones thyroïdiennes font monter la **SHBG**, la protéine qui transporte la testostérone dans le sang. Le mécanisme est indirect : la T3 modifie le métabolisme du foie et augmente un facteur appelé HNF-4α, qui pousse la production de SHBG [16].
+
+Conséquence pratique :
+
+- une **hyperthyroïdie** (ou une prise de T3) fait monter la SHBG, ce qui peut faire grimper la testostérone totale alors que la testostérone libre ne suit pas ;
+- une **hypothyroïdie** fait plutôt baisser la SHBG, ce qui fausse aussi la lecture.
+
+SHBG anormale sans explication ? Vérifiez la TSH. Détails dans l'article sur [la SHBG chez l'homme](/blog/shbg-homme-interpreter-son-resultat).
+
+## La TSH n'est pas qu'un messager
+
+On a longtemps vu la TSH comme un simple coursier entre l'hypophyse et la thyroïde. On sait maintenant que son récepteur existe dans beaucoup d'autres tissus : hypothalamus, hypophyse, testicule, peau, rein, système immunitaire, moelle osseuse, tissu adipeux blanc et brun, et os [18]. Leur rôle exact chez l'humain reste discuté, mais deux pistes intéressent directement le pratiquant.
+
+**L'os.** Chez la souris, la TSH freine directement la destruction osseuse en agissant sur les cellules qui forment et résorbent l'os. Une simple réduction de moitié du récepteur de la TSH suffisait à produire une ostéoporose marquée [17]. Ça ne prouve pas tout chez l'humain, mais ça éclaire une donnée clinique solide : une TSH très basse est associée à plus de fractures, même quand la T4 reste normale [19].
+
+**Le tissu adipeux.** Le récepteur de la TSH est présent dans la graisse blanche et la graisse brune [18]. Son rôle chez l'humain reste discuté : je n'en tire aucune recommandation pratique, sinon celle-ci.
+
+Ce que ça change pour vous : quand vous prenez de la T3 de l'extérieur, la TSH s'effondre. Vous ne perdez pas qu'un messager pour la thyroïde : vous coupez aussi un signal que l'os et d'autres tissus reçoivent directement.
+
+## Sèche et déficit calorique : pourquoi la T3 baisse
+
+C'est la partie qui concerne presque tous les pratiquants. Quand vous mangez moins que ce que vous dépensez, votre corps baisse la conversion de T4 en T3 et augmente sa dégradation. C'est un mécanisme d'économie d'énergie, présent chez tous les mammifères.
+
+![Graphique : baisse de la T3 selon la sévérité du déficit calorique dans plusieurs études](/images/blog/thyroide-t3-tsh-musculation/thyroide-t3-tsh-musculation-schema-2.webp)
+
+### Ce que montrent les études
+
+- **Un seuil d'énergie disponible.** Chez des femmes qui s'entraînaient, la T3 chutait brutalement de **16 %** (et la T3 libre de 9 %) quand l'énergie disponible passait sous **25 kcal par kg de masse maigre par jour**. En dessous de 19 kcal/kg, la rT3 montait de **22 %** [21]. L'énergie disponible, c'est ce que vous mangez moins ce que vous dépensez à l'entraînement.
+- **Le rôle des glucides.** Chez des personnes en surpoids, un jeûne total de 7 à 18 jours faisait chuter la T3 de **53 %** et monter la rT3 de **58 %**. Une diète à 800 kcal **sans glucides** faisait baisser la T3 de **47 %**. La même diète à 800 kcal avec **au moins 50 g de glucides** ne faisait pas bouger la T3 de façon significative [22].
+- **Les protéines ne protègent pas la T3.** Avec 440 kcal par jour pendant 3 semaines, la T3 baissait d'environ **33 %** avec une diète à 55 % de glucides et d'environ **40 %** avec une diète presque entièrement protéique. La perte de masse maigre, elle, était identique, et les chercheurs ne trouvaient aucun lien entre la baisse de T3 et les pertes d'azote [23].
+- **Le long terme.** Des personnes minces en restriction calorique depuis 3 à 15 ans (environ 1 780 kcal par jour) avaient une T3 à **73,6 ng/dL**, contre 91 à 94 ng/dL chez des mangeurs « normaux » ou sportifs. Leur TSH, leur T4 libre et leur rT3 étaient pourtant identiques [20].
+- **En prépa culturisme.** Chez un culturiste naturel suivi pendant 8 mois de préparation, la T3 est passée de **123 à 40 ng/dL**, la testostérone de 623 à 173 ng/dL, et le métabolisme de repos de 107 % à **81 %** de la valeur prédite, pour un taux de gras mesuré au DXA passé de 13,8 % à 5,1 %. Cinq mois après la compétition, tout était largement revenu, mais pas entièrement [24].
+- **Chez les compétitrices fitness.** Après 4 mois de diète, la plupart des hormones revenaient à la normale en 3 à 4 mois de récupération, sauf la **T3** et la testostérone, encore basses à la fin du suivi [25].
+
+### Une adaptation, pas une maladie
+
+Le schéma typique d'une T3 « de sèche » : **TSH normale ou légèrement basse, T4 libre normale, T3 libre basse ou en bas de norme, rT3 normale ou haute**. Ce n'est pas une hypothyroïdie. C'est votre organisme qui lève le pied, comme il le fait aussi avec la testostérone, la leptine et le NEAT.
+
+Une étude le montre bien. Chez des personnes en surpoids à jeun depuis 10 jours, les chercheurs ont redonné de la T3 pour la ramener à son niveau d'avant le jeûne. Résultat : **la dépense énergétique n'est pas remontée** [26]. La baisse de T3 accompagne l'économie d'énergie, mais remettre la T3 à niveau ne suffit pas à l'annuler.
+
+Ce que ça change pour vous : une T3 basse en fin de sèche est attendue et remonte avec les calories. Un déficit agressif, long et sans glucides accentue la chute. Garder des glucides autour de l'entraînement limite la baisse [22], et des pauses diététiques plus une sortie progressive laissent à l'axe le temps de revenir, parfois plusieurs mois [24][25].
+
+Pour la stratégie de sèche complète, voyez [le guide de la sèche](/blog/guide-seche-cutting).
+
+## Bien lire son bilan thyroïdien
+
+### Quels marqueurs demander
+
+| Marqueur | Ce qu'il mesure | Quand c'est utile |
+|---|---|---|
+| **TSH** | La consigne de l'hypophyse | Toujours. C'est le dépistage de base |
+| **T4 libre** | La réserve d'hormone disponible | Dès que la TSH sort des normes, ou en cas de symptômes |
+| **T3 libre** | La forme active circulante | Sèche, prise de poids inexpliquée, suivi d'un traitement |
+| **Anti-TPO** | Anticorps contre la thyroïde | TSH au-dessus de 2,5 à 3, antécédents familiaux, fatigue persistante |
+| **Anti-thyroglobuline** | Autre anticorps antithyroïde | En complément des anti-TPO |
+| **rT3** | La part détournée vers la forme inactive | Rarement utile en routine [4] |
+| **Ferritine** | Les réserves de fer | Le fer est nécessaire à l'enzyme qui fabrique les hormones thyroïdiennes [29] |
+
+Le sélénium sanguin et l'iode urinaire se dosent, mais ce ne sont pas des examens de routine. Parlez-en avec votre médecin si votre alimentation est très restrictive (végétalien strict, peu de poisson, sel non iodé).
+
+### Lire la TSH sans se faire piéger
+
+Les normes de TSH des labos tournent souvent autour de 0,4 à 4 ou 4,5 mUI/L (les grandes études utilisent 0,45 à 4,49 [14][19]). Mais elles mélangent tous les âges. Chez les 20-29 ans sans maladie thyroïdienne, **97,5 %** ont une TSH sous **3,56 mUI/L**, et seulement **10,6 %** dépassent 2,5 mUI/L. Chez les plus de 80 ans, la limite haute grimpe à 7,49 [5].
+
+Ce que ça veut dire pour un pratiquant de 25 ans : une TSH à 4 est « dans les normes » sur le papier, mais déjà haute pour votre âge. Ce n'est pas une urgence, c'est un signal pour doser les anticorps.
+
+### Les profils les plus fréquents
+
+| TSH | T4 libre | T3 libre | Interprétation la plus probable | À faire |
+|---|---|---|---|---|
+| Normale | Normale | Normale | Thyroïde qui fonctionne | Rien, sauf symptômes nets |
+| Normale ou un peu basse | Normale | Basse | Adaptation au déficit (sèche, sous-alimentation, maladie récente) | Revoir l'apport calorique et glucidique, recontrôler hors sèche |
+| 4 à 10 | Normale | Normale | Hypothyroïdie subclinique possible | Recontrôler TSH + T4 libre + anti-TPO dans 2 à 3 mois [6] |
+| Au-dessus de 10 | Normale ou basse | Variable | Hypothyroïdie probable | Médecin. Un traitement est recommandé sous 65-70 ans même sans symptômes [6] |
+| Basse (sous 0,45) | Normale | Normale ou haute | Hyperthyroïdie subclinique, ou prise d'hormone thyroïdienne | Médecin, surtout si TSH sous 0,10 [14][19] |
+| Basse | Haute | Haute | Hyperthyroïdie | Médecin, rapidement |
+
+### Les anticorps : le marqueur qu'on oublie
+
+Quand la TSH dépasse 4,5 mUI/L, environ **67 %** des 40-49 ans ont des anticorps antithyroïde [5]. Autrement dit, chez l'adulte d'âge moyen, une TSH qui monte est le plus souvent liée à une thyroïdite auto-immune (Hashimoto), pas à un simple « coup de mou ». Des anti-TPO positifs avec une TSH qui grimpe doucement, c'est une thyroïde à surveiller de près, même si tout est encore « normal ».
+
+### Sélénium, iode, fer : les cofacteurs
+
+- **Sélénium.** Indispensable aux désiodases et aux enzymes qui protègent la thyroïde [29]. Chez les personnes atteintes de thyroïdite auto-immune, la supplémentation fait généralement baisser les anticorps, sans améliorer clairement l'évolution de la maladie [28]. La marge entre pas assez et trop est étroite : pas de supplément au hasard, et pas de noix du Brésil par poignées.
+- **Iode.** C'est la matière première des hormones thyroïdiennes. Une carence fait baisser leur production. À l'inverse, un excès d'iode peut abîmer la thyroïde, et le sélénium joue justement un rôle de protection contre ces dégâts [29]. Les compléments d'algues très concentrés sont à éviter sans avis médical.
+- **Fer.** L'enzyme qui fabrique les hormones thyroïdiennes (la thyroperoxydase) dépend du fer. Une carence en fer réduit son activité et l'efficacité de l'iode [29]. Une ferritine basse fait partie des choses à corriger avant de conclure.
+
+### Les pièges du prélèvement
+
+- **La biotine.** C'est le piège numéro un en salle, parce qu'elle est présente dans beaucoup de compléments « cheveux, peau, ongles » et de multivitamines. À 10 mg par jour pendant une semaine, elle faussait **9 des 23** tests concernés (sur 11 marqueurs, dont la TSH, la T4 libre et la T3 libre), certains vers le haut, d'autres vers le bas [27]. Résultat possible : un bilan qui ressemble à une hyperthyroïdie alors que la thyroïde va bien. Arrêtez-la quelques jours avant la prise de sang et demandez au labo le délai qu'il recommande.
+- **La sèche en cours.** Un bilan fait en pleine fin de prépa montrera presque toujours une T3 basse [20][24]. Ce n'est pas le bon moment pour poser un diagnostic d'hypothyroïdie.
+- **Une maladie récente.** Une infection ou un gros stress physique fait baisser la T3 et monter la rT3 [4]. Attendez d'être rétabli.
+- **Les conditions.** Faites vos contrôles dans les mêmes conditions (même heure, à jeun) pour pouvoir comparer.
+
+> **Faites lire votre bilan sanguin**
+>
+> Une TSH « normale » ne dit pas tout : je la lis avec la T4 libre, la T3 libre, les anticorps, la ferritine, la SHBG et la testostérone, en tenant compte de votre phase (sèche, maintien, prise de masse). Je vous dis ce qui relève d'une simple adaptation, ce qu'il faut recontrôler, et ce qu'il faut montrer à votre médecin.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+## Pourquoi la T3 en sèche est un mauvais calcul
+
+Je ne donnerai aucune posologie de T3 pour sécher, et je déconseille cette pratique. Voici pourquoi.
+
+### Ce que dit la notice officielle
+
+La notice de la liothyronine (T3 de synthèse) porte un **avertissement encadré**, le niveau d'alerte le plus élevé aux États-Unis : les hormones thyroïdiennes ne doivent pas être utilisées pour traiter l'obésité ou pour perdre du poids. Chez une personne dont la thyroïde fonctionne normalement, les doses qui correspondent aux besoins ne font pas maigrir, et les doses supérieures peuvent provoquer une toxicité grave, voire mortelle, en particulier associées à des coupe-faim de type stimulants [30].
+
+### Le muscle part avec le gras
+
+Prendre de la T3 de l'extérieur, c'est se mettre volontairement en hyperthyroïdie. Or l'hyperthyroïdie fait d'abord monter la dégradation des protéines, avant même de changer la dépense énergétique [10]. Chez les patients hyperthyroïdiens, la masse et la force musculaires sont 10 à 20 % plus basses [9]. En sèche, où le muscle est déjà sous pression à cause du déficit, c'est exactement ce que vous voulez éviter.
+
+### Le cœur encaisse
+
+Quand la thyroïde produit juste un peu trop d'hormone, la fibrillation atriale augmente de 68 % et la mortalité coronarienne de 29 % [14]. Ajoutez stimulants, déshydratation de fin de prépa et entraînement intense : les risques se cumulent.
+
+### L'os aussi
+
+Une TSH sous 0,10 mUI/L est associée à un risque de fracture **presque doublé** (toutes fractures confondues) et à un risque de fracture vertébrale **multiplié par 3,6** [19]. Prendre de la T3 met justement la TSH à zéro.
+
+### Et après ?
+
+La T3 extérieure coupe votre propre production via la TSH. À l'arrêt, l'axe doit redémarrer en plus de l'adaptation au déficit, et vous ressortez de sèche avec moins de muscle, donc une dépense de base plus basse.
+
+Si vous avez une vraie hypothyroïdie, la question est différente : c'est un traitement médical, prescrit, dosé et suivi par un médecin, avec un objectif de TSH précis. La lévothyroxine (T4) reste le traitement de référence [6].
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+## Plan d'action
+
+| Situation | Ce que je ferais |
+|---|---|
+| **Bilan de base, aucun symptôme** | TSH + T4 libre. Ajoutez anti-TPO si TSH au-dessus de 2,5 à 3 ou antécédents familiaux |
+| **Fatigue, froid, LDL qui grimpe, hors sèche** | TSH, T4 libre, T3 libre, anti-TPO, anti-thyroglobuline, ferritine. Arrêt de la biotine avant |
+| **En sèche, T3 basse mais TSH et T4 normales** | Pas de panique. Vérifiez votre énergie disponible, gardez des glucides autour de l'entraînement, prévoyez des pauses diététiques. Recontrôlez 2 à 3 mois après le retour à des apports normaux |
+| **TSH entre 4 et 10** | Recontrôle en 2 à 3 mois avec T4 libre et anti-TPO [6]. Si anticorps positifs, suivi régulier avec votre médecin |
+| **TSH au-dessus de 10 ou T4 libre basse** | Médecin. C'est une hypothyroïdie à prendre en charge |
+| **TSH effondrée, palpitations, perte de force** | Médecin rapidement. Mentionnez tout produit pris (y compris « brûleurs » et compléments thyroïdiens) |
+
+Et au quotidien : des protéines suffisantes pour le muscle (elles ne protègent pas la T3 [23]), pas des semaines entières sous 50 g de glucides en déficit [22], pas de cardio à outrance sur un apport très bas [21], une sortie de sèche progressive [24][25], du poisson, des œufs, de la viande, du sel iodé si vous salez, une ferritine correcte. Et pas de T3 ni de « thyroid support » glandulaire sans avis médical.
+
+## FAQ : thyroïde et musculation
+
+### La musculation fait-elle baisser la TSH ou la T3 ?
+
+L'entraînement en lui-même ne pose pas de problème à une thyroïde normale. Ce qui fait baisser la T3, c'est surtout le manque d'énergie : beaucoup d'entraînement avec trop peu de calories. Dans une étude, la T3 chutait quand l'énergie disponible passait sous 25 kcal par kg de masse maigre [21].
+
+### Pourquoi ma T3 libre est basse alors que ma TSH est normale ?
+
+Le plus souvent, c'est une adaptation au déficit calorique, à un régime très pauvre en glucides ou à une maladie récente. La conversion de T4 en T3 ralentit dans les tissus, sans que la thyroïde soit malade [20][22]. Recontrôlez hors sèche avant de conclure.
+
+### Quelle TSH idéale pour un sportif ?
+
+Il n'existe pas de « TSH idéale » propre aux sportifs. Chez les 20-29 ans en bonne santé, 97,5 % ont une TSH sous 3,56 mUI/L [5]. Une TSH qui se rapproche de 4 chez un jeune adulte justifie de doser les anticorps, pas de prendre un traitement.
+
+### La T3 inverse élevée, c'est grave ?
+
+En soi, non. La rT3 monte en cas de jeûne, de déficit sévère, de maladie ou avec certains médicaments, et elle n'a pas d'usage clinique de routine [4]. C'est un indicateur de contexte, pas un chiffre à corriger avec un traitement.
+
+### Prendre de la T3 fait-il perdre du muscle ?
+
+Oui, c'est le risque principal. L'excès d'hormone thyroïdienne augmente la dégradation des protéines musculaires, avant même d'augmenter la dépense énergétique [9][10]. Même une hyperthyroïdie légère réduit la force et la section musculaire [11].
+
+### L'hypothyroïdie empêche-t-elle de prendre du muscle ?
+
+Elle rend les choses plus difficiles : fatigue, récupération plus lente, IGF-1 plus basse et moins active [15]. Une fois traitée et équilibrée par un médecin, la plupart des personnes s'entraînent et progressent normalement.
+
+## Mon verdict
+
+La thyroïde n'est ni un bouton à pousser pour sécher plus vite, ni un coupable à accuser dès que la balance stagne. En sèche, une T3 basse est le prix normal d'un déficit : elle remonte avec les calories et le temps. Le vrai travail, c'est de lire le bilan dans son contexte, de ne pas rater une thyroïdite qui s'installe, et de corriger les bases (énergie, glucides, fer, iode, sélénium). La T3 prise pour la sèche, elle, vous fait payer en muscle, en cœur et en os ce qu'elle vous fait gagner sur la balance.
+
+> **Travailler avec moi**
+>
+> Si votre sèche bloque, que vous avez froid et plus de force, et que vous voulez savoir si c'est votre thyroïde ou votre stratégie, je reprends avec vous bilan, apport calorique, glucides et entraînement. On ajuste ce qui doit l'être, et on implique votre médecin quand le bilan le demande.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## À lire aussi
+
+- [SHBG chez l'homme : comment interpréter son résultat](/blog/shbg-homme-interpreter-son-resultat)
+- [Testostérone : ce qui la fait vraiment monter ou baisser](/blog/testosterone-ce-qui-la-fait-monter-ou-baisser)
+- [Médicaments de perte de gras : ce qui marche](/blog/medicaments-perte-de-gras-ce-qui-marche)
+- [Bilan sanguin : les 15 marqueurs que votre médecin ne demande pas](/blog/bilan-sanguin-marqueurs-que-medecin-ne-demande-pas)
+
+## Références
+
+1. Mullur R, Liu YY, Brent GA. Thyroid hormone regulation of metabolism. *Physiol Rev.* 2014;94(2):355-382. [doi:10.1152/physrev.00030.2013](https://doi.org/10.1152/physrev.00030.2013)
+2. Bianco AC, Kim BW. Deiodinases: implications of the local control of thyroid hormone action. *J Clin Invest.* 2006;116(10):2571-2579. [doi:10.1172/JCI29812](https://doi.org/10.1172/JCI29812)
+3. Salvatore D, Simonides WS, Dentice M, Zavacki AM, Larsen PR. Thyroid hormones and skeletal muscle: new insights and potential implications. *Nat Rev Endocrinol.* 2014;10(4):206-214. [doi:10.1038/nrendo.2013.238](https://doi.org/10.1038/nrendo.2013.238)
+4. Halsall DJ, Oddy S. Clinical and laboratory aspects of 3,3',5'-triiodothyronine (reverse T3). *Ann Clin Biochem.* 2021;58(1):29-37. [doi:10.1177/0004563220969150](https://doi.org/10.1177/0004563220969150)
+5. Surks MI, Hollowell JG. Age-specific distribution of serum thyrotropin and antithyroid antibodies in the US population: implications for the prevalence of subclinical hypothyroidism. *J Clin Endocrinol Metab.* 2007;92(12):4575-4582. [doi:10.1210/jc.2007-1499](https://doi.org/10.1210/jc.2007-1499)
+6. Pearce SH, Brabant G, Duntas LH, et al. 2013 ETA Guideline: management of subclinical hypothyroidism. *Eur Thyroid J.* 2013;2(4):215-228. [doi:10.1159/000356507](https://doi.org/10.1159/000356507)
+7. Simonides WS, van Hardeveld C. Thyroid hormone as a determinant of metabolic and contractile phenotype of skeletal muscle. *Thyroid.* 2008;18(2):205-216. [doi:10.1089/thy.2007.0256](https://doi.org/10.1089/thy.2007.0256)
+8. Weitzel JM, Iwen KA. Coordination of mitochondrial biogenesis by thyroid hormone. *Mol Cell Endocrinol.* 2011;342(1-2):1-7. [doi:10.1016/j.mce.2011.05.009](https://doi.org/10.1016/j.mce.2011.05.009)
+9. Riis AL, Jørgensen JO, Gjedde S, et al. Whole body and forearm substrate metabolism in hyperthyroidism: evidence of increased basal muscle protein breakdown. *Am J Physiol Endocrinol Metab.* 2005;288(6):E1067-E1073. [doi:10.1152/ajpendo.00253.2004](https://doi.org/10.1152/ajpendo.00253.2004)
+10. Riis AL, Jørgensen JO, Ivarsen P, et al. Increased protein turnover and proteolysis is an early and primary feature of short-term experimental hyperthyroidism in healthy women. *J Clin Endocrinol Metab.* 2008;93(10):3999-4005. [doi:10.1210/jc.2008-0550](https://doi.org/10.1210/jc.2008-0550)
+11. Brennan MD, Powell C, Kaufman KR, et al. The impact of overt and subclinical hyperthyroidism on skeletal muscle. *Thyroid.* 2006;16(4):375-380. [doi:10.1089/thy.2006.16.375](https://doi.org/10.1089/thy.2006.16.375)
+12. Brenta G. Why can insulin resistance be a natural consequence of thyroid dysfunction? *J Thyroid Res.* 2011;2011:152850. [doi:10.4061/2011/152850](https://doi.org/10.4061/2011/152850)
+13. Celi FS, Zemskova M, Linderman JD, et al. Metabolic effects of liothyronine therapy in hypothyroidism: a randomized, double-blind, crossover trial of liothyronine versus levothyroxine. *J Clin Endocrinol Metab.* 2011;96(11):3466-3474. [doi:10.1210/jc.2011-1329](https://doi.org/10.1210/jc.2011-1329)
+14. Collet TH, Gussekloo J, Bauer DC, et al. Subclinical hyperthyroidism and the risk of coronary heart disease and mortality. *Arch Intern Med.* 2012;172(10):799-809. [doi:10.1001/archinternmed.2012.402](https://doi.org/10.1001/archinternmed.2012.402)
+15. Miell JP, Taylor AM, Zini M, et al. Effects of hypothyroidism and hyperthyroidism on insulin-like growth factors (IGFs) and growth hormone- and IGF-binding proteins. *J Clin Endocrinol Metab.* 1993;76(4):950-955. [doi:10.1210/jcem.76.4.7682563](https://doi.org/10.1210/jcem.76.4.7682563)
+16. Selva DM, Hammond GL. Thyroid hormones act indirectly to increase sex hormone-binding globulin production by liver via hepatocyte nuclear factor-4α. *J Mol Endocrinol.* 2009;43(1):19-27. [doi:10.1677/JME-09-0025](https://doi.org/10.1677/JME-09-0025)
+17. Abe E, Marians RC, Yu W, et al. TSH is a negative regulator of skeletal remodeling. *Cell.* 2003;115(2):151-162. [doi:10.1016/S0092-8674(03)00771-2](https://doi.org/10.1016/S0092-8674(03)00771-2)
+18. Williams GR. Extrathyroidal expression of TSH receptor. *Ann Endocrinol (Paris).* 2011;72(2):68-73. [doi:10.1016/j.ando.2011.03.006](https://doi.org/10.1016/j.ando.2011.03.006)
+19. Blum MR, Bauer DC, Collet TH, et al. Subclinical thyroid dysfunction and fracture risk: a meta-analysis. *JAMA.* 2015;313(20):2055-2065. [doi:10.1001/jama.2015.5161](https://doi.org/10.1001/jama.2015.5161)
+20. Fontana L, Klein S, Holloszy JO, Premachandra BN. Effect of long-term calorie restriction with adequate protein and micronutrients on thyroid hormones. *J Clin Endocrinol Metab.* 2006;91(8):3232-3235. [doi:10.1210/jc.2006-0328](https://doi.org/10.1210/jc.2006-0328)
+21. Loucks AB, Heath EM. Induction of low-T3 syndrome in exercising women occurs at a threshold of energy availability. *Am J Physiol.* 1994;266(3 Pt 2):R817-R823. [doi:10.1152/ajpregu.1994.266.3.R817](https://doi.org/10.1152/ajpregu.1994.266.3.R817)
+22. Spaulding SW, Chopra IJ, Sherwin RS, Lyall SS. Effect of caloric restriction and dietary composition on serum T3 and reverse T3 in man. *J Clin Endocrinol Metab.* 1976;42(1):197-200. [doi:10.1210/jcem-42-1-197](https://doi.org/10.1210/jcem-42-1-197)
+23. Hendler R, Bonde AA 3rd. Very-low-calorie diets with high and low protein content: impact on triiodothyronine, energy expenditure, and nitrogen balance. *Am J Clin Nutr.* 1988;48(5):1239-1247. [doi:10.1093/ajcn/48.5.1239](https://doi.org/10.1093/ajcn/48.5.1239)
+24. Pardue A, Trexler ET, Sprod LK. Case study: unfavorable but transient physiological changes during contest preparation in a drug-free male bodybuilder. *Int J Sport Nutr Exerc Metab.* 2017;27(6):550-559. [doi:10.1123/ijsnem.2017-0064](https://doi.org/10.1123/ijsnem.2017-0064)
+25. Hulmi JJ, Isola V, Suonpää M, et al. The effects of intensive weight reduction on body composition and serum hormones in female fitness competitors. *Front Physiol.* 2017;7:689. [doi:10.3389/fphys.2016.00689](https://doi.org/10.3389/fphys.2016.00689)
+26. Byerley LO, Heber D. Metabolic effects of triiodothyronine replacement during fasting in obese subjects. *J Clin Endocrinol Metab.* 1996;81(3):968-976. [doi:10.1210/jcem.81.3.8772559](https://doi.org/10.1210/jcem.81.3.8772559)
+27. Li D, Radulescu A, Shrestha RT, et al. Association of biotin ingestion with performance of hormone and nonhormone assays in healthy adults. *JAMA.* 2017;318(12):1150-1160. [doi:10.1001/jama.2017.13705](https://doi.org/10.1001/jama.2017.13705)
+28. Winther KH, Rayman MP, Bonnema SJ, Hegedüs L. Selenium in thyroid disorders: essential knowledge for clinicians. *Nat Rev Endocrinol.* 2020;16(3):165-176. [doi:10.1038/s41574-019-0311-6](https://doi.org/10.1038/s41574-019-0311-6)
+29. Zimmermann MB, Köhrle J. The impact of iron and selenium deficiencies on iodine and thyroid metabolism: biochemistry and relevance to public health. *Thyroid.* 2002;12(10):867-878. [doi:10.1089/105072502761016494](https://doi.org/10.1089/105072502761016494)
+30. Pfizer. CYTOMEL (liothyronine sodium) tablets: prescribing information, boxed warning « Not for treatment of obesity or for weight loss ». FDA / DailyMed, révision 04/2025. [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51452b31-ff68-4e0c-b982-c15502ebf1d3)
+`,
+  },
+  {
+    id: "170",
+    slug: "ejaculation-precoce-solutions",
+    title: "Éjaculation précoce : comprendre pourquoi ça arrive et ce qui marche vraiment pour durer plus longtemps",
+    seoTitle: "Éjaculation précoce : causes et solutions qui marchent",
+    excerpt: "L'éjaculation précoce touche environ un homme sur cinq, mais très peu consultent. Voici ce qui se passe vraiment dans le corps, ce que valent les techniques, la rééducation et les traitements, et un plan concret sur 8 semaines.",
+    metaDescription: "Éjaculation précoce : définition, causes (sérotonine, thyroïde, prostate, stress), stop-start, plancher pelvien, traitements et plan sur 8 semaines.",
+    category: "performance",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "19 min",
+    image: "/images/blog/ejaculation-precoce-solutions/ejaculation-precoce-solutions-hero.webp",
+    content: `# Éjaculation précoce : comprendre pourquoi ça arrive et ce qui marche vraiment pour durer plus longtemps
+
+![Deux mains entrelacées, l'intimité d'un couple au calme](/images/blog/ejaculation-precoce-solutions/ejaculation-precoce-solutions-hero.webp)
+
+Sur l'éjaculation précoce, je vois deux profils. Celui qui pense avoir un problème alors qu'il est dans la moyenne, parce qu'il compare sa durée à ce qu'il voit en ligne. Et celui qui a un vrai problème depuis ses premiers rapports, qui a tout essayé en cachette (penser au boulot, crème achetée en ligne, deux préservatifs) et qui finit par éviter l'intimité.
+
+Les deux méritent une réponse claire. L'éjaculation précoce est le trouble sexuel le plus fréquent chez l'homme, elle a des causes identifiables, et elle se travaille. Pas avec une astuce miracle, mais avec une méthode : mesurer, chercher la cause, entraîner le réflexe, et si besoin ajouter un traitement validé.
+
+Ici : la définition médicale (et pourquoi vous n'êtes peut-être pas concerné), ce qui se passe dans le corps, les causes à vérifier, chaque solution avec son niveau de preuve, puis un plan sur 8 semaines.
+
+> **L'essentiel en 30 secondes**
+>
+> - Le temps médian entre la pénétration et l'éjaculation, mesuré au chronomètre chez 500 couples de 5 pays, est de **5,4 minutes**. Le « normal » est bien plus court que ce qu'on imagine [1].
+> - On parle d'éjaculation précoce **primaire** quand elle survient en **1 minute environ** depuis les premiers rapports, et **acquise** quand le temps tombe à **3 minutes ou moins** chez un homme qui durait avant. Il faut aussi une perte de contrôle et une vraie gêne [2].
+> - Chez les hommes en hyperthyroïdie, **50 %** avaient une éjaculation précoce. Après traitement de la thyroïde, ils n'étaient plus que **15 %** [3].
+> - Un homme avec une éjaculation précoce a un risque de dysfonction érectile multiplié par **3,7** [4]. Dans ce cas, on traite l'érection d'abord [5].
+> - La rééducation du plancher pelvien a permis à **33 hommes sur 40** (82,5 %) de reprendre le contrôle en 12 semaines, dans une étude sans groupe témoin [6].
+> - Les deux traitements validés en Europe : la **dapoxétine** à la demande et un **spray anesthésiant** lidocaïne-prilocaïne, sur ordonnance [5].
+
+## Éjaculation précoce : la définition médicale
+
+### Le chiffre qui remet les choses à leur place
+
+Commençons par la référence. Une étude a demandé à 500 couples de 5 pays de chronométrer leurs rapports pendant 4 semaines, avec un vrai chronomètre. Le temps médian entre la pénétration et l'éjaculation était de **5,4 minutes**, avec des écarts énormes d'un homme à l'autre (de 0,55 à 44 minutes). Il baissait avec l'âge : 6,5 minutes chez les 18-30 ans, 4,3 minutes après 51 ans. Le préservatif ne changeait pas la médiane, et la circoncision non plus dans les pays où elle a pu être comparée [1].
+
+Ce temps porte un nom dans les études : l'**IELT**, pour *intravaginal ejaculation latency time*, le temps de latence éjaculatoire intravaginal. Les définitions ont été construites sur des rapports hétérosexuels avec pénétration vaginale, parce que c'est là que les données existent. La classification internationale des maladies (CIM-11) l'a élargie aux autres formes de stimulation sexuelle, et le dernier consensus international estime que les critères (temps court, pas de contrôle, gêne) valent quelle que soit l'orientation sexuelle [7].
+
+Ce que ça change pour vous : si vous tenez 4 ou 5 minutes et que vous vous sentez « nul », vous n'avez pas d'éjaculation précoce. Vous avez un problème d'attentes. C'est un autre sujet, et il se règle souvent en parlant avec sa partenaire plutôt qu'avec un médecin.
+
+### Primaire ou acquise : deux histoires différentes
+
+La Société internationale de médecine sexuelle (ISSM) a fixé une définition commune en 2014, reprise dans ses recommandations de prise en charge. Il faut **trois éléments réunis** [2][8] :
+
+1. **Un temps court.** Éjaculation qui survient toujours ou presque avant la pénétration ou dans la minute environ qui suit, depuis les premiers rapports (forme **primaire**, aussi appelée à vie). Ou une baisse nette et gênante du temps, souvent à **3 minutes ou moins**, chez un homme qui durait plus longtemps avant (forme **acquise**).
+2. **Une perte de contrôle.** Incapacité à retarder l'éjaculation à presque tous les rapports.
+3. **Des conséquences négatives.** Détresse, frustration, évitement de l'intimité.
+
+Le même comité note que les hommes avec une forme acquise sont plus âgés, ont plus souvent une dysfonction érectile, des maladies associées et des facteurs de risque cardiovasculaire [2].
+
+| | Éjaculation précoce primaire | Éjaculation précoce acquise |
+|---|---|---|
+| Début | Dès les premiers rapports | Après une période « normale » |
+| Temps typique | Environ 1 minute ou moins | Souvent 3 minutes ou moins |
+| Cause dominante | Réglage neurobiologique (sérotonine, génétique probable) [9] | Une cause qui s'est ajoutée : érection, thyroïde, prostate, anxiété [5] |
+| Premier réflexe | Traitement et entraînement | Chercher et traiter la cause [5] |
+
+Il existe aussi des formes « variables » (ça arrive par moments) et « subjectives » (temps normal mais impression de venir trop vite) [5]. Ces deux-là ne relèvent en général pas d'un médicament.
+
+### Combien d'hommes sont concernés
+
+Dans l'enquête PEPA, qui a interrogé plus de 12 000 hommes aux États-Unis, en Allemagne et en Italie, **22,7 %** se décrivaient comme ayant une éjaculation précoce (faible contrôle et gêne). Le chiffre ne variait pas avec l'âge après 24 ans. Et seuls **9 %** avaient consulté un médecin [10].
+
+Un homme sur cinq, dont neuf sur dix ne consultent jamais. C'est pour ça que tant d'hommes bricolent seuls avec des méthodes qui ne marchent pas.
+
+## Ce qui se passe dans le corps
+
+### Un réflexe en deux temps
+
+L'éjaculation n'est pas un geste volontaire. C'est un **réflexe** piloté par un centre nerveux situé dans la moelle épinière, sous le contrôle du cerveau. Il se déroule en deux temps :
+
+- **L'émission.** La prostate, les vésicules séminales et les canaux déférents se contractent et déposent le sperme dans l'urètre. C'est le fameux **point de non-retour** : une fois franchi, plus rien ne peut arrêter l'éjaculation.
+- **L'expulsion.** Les muscles du plancher pelvien, surtout le bulbospongieux (le muscle à la base du pénis), se contractent en rythme et expulsent le sperme [6].
+
+Pensez à une chasse d'eau. Tant que vous n'avez pas appuyé, vous pouvez décider. Une fois le bouton enfoncé, la vidange se fait toute seule. Tout le travail de contrôle se joue **avant** le bouton.
+
+![Schéma : les trois temps de l'éjaculation (excitation, point de non-retour, expulsion) et l'étape visée par chaque solution contre l'éjaculation précoce](/images/blog/ejaculation-precoce-solutions/ejaculation-precoce-solutions-schema-1.webp)
+
+### La sérotonine, le frein central
+
+Dans le cerveau, la **sérotonine** freine le réflexe éjaculatoire. Plus elle est disponible au bon endroit, plus il faut de stimulation pour atteindre le seuil. Marcel Waldinger, qui a passé sa carrière sur ce sujet, défend depuis 2002 que l'éjaculation précoce primaire est un phénomène neurobiologique lié à ce système sérotoninergique, probablement en partie héréditaire, plus qu'un trouble psychologique [9].
+
+La preuve indirecte la plus solide : les médicaments qui augmentent la sérotonine (les ISRS, des antidépresseurs) retardent l'éjaculation. C'est d'ailleurs pour cet effet qu'on les utilise dans l'éjaculation précoce [5][11].
+
+Ce que ça change pour vous : si vous venez vite depuis toujours, ce n'est pas un manque de volonté. Votre seuil est réglé bas. On peut l'entraîner et le relever, mais « se concentrer sur autre chose » ne change pas un réglage de base.
+
+### La thyroïde : la cause hormonale la mieux démontrée
+
+C'est la donnée que je trouve la plus parlante. Dans une étude multicentrique sur 48 hommes avec un trouble de la thyroïde, **50 %** des hommes en hyperthyroïdie (thyroïde qui s'emballe) avaient une éjaculation précoce. Après normalisation de la thyroïde, ils n'étaient plus que **15 %**, et leur temps de latence avait presque doublé, de 2,4 à 4,0 minutes en moyenne [3].
+
+À l'inverse, chez les hommes en hypothyroïdie (thyroïde au ralenti), c'est l'éjaculation **retardée** qui dominait [3]. Une grande étude italienne sur 2 652 hommes consultant pour un trouble sexuel a retrouvé la même logique : la TSH et la prolactine montaient progressivement de l'éjaculation précoce sévère vers l'absence d'éjaculation, et la testostérone suivait le chemin inverse [12].
+
+Ce que ça change pour vous : une éjaculation précoce **qui apparaît** chez un homme qui durait avant, surtout avec palpitations, perte de poids, tremblements ou nervosité, impose un dosage de **TSH**. C'est une prise de sang banale.
+
+### La prostate : l'inflammation qui accélère
+
+Une prostate inflammée rend le réflexe plus irritable. Chez des hommes consultant pour éjaculation précoce, une équipe italienne a retrouvé une inflammation de la prostate chez **56,5 %** et une prostatite bactérienne chronique chez **47,8 %** [13]. Une équipe égyptienne a obtenu des chiffres proches sur 153 hommes (64 % et 52 %), nettement plus que chez des hommes sans trouble [14].
+
+Ces études viennent de consultations spécialisées, pas de la population générale. Mais le message est clair : douleurs du périnée, brûlures en urinant, gêne après l'éjaculation ou sang dans le sperme avec une éjaculation précoce acquise, c'est un examen de la prostate. Les recommandations européennes demandent de traiter une prostatite **avant** l'éjaculation précoce [5].
+
+### L'anxiété et le cercle vicieux
+
+L'anxiété de performance n'est pas la cause unique qu'on a longtemps cru, mais elle entretient le problème. Le système nerveux sympathique (celui du stress) participe directement au déclenchement de l'émission [6]. Un homme tendu, qui guette le moment où il va « craquer », est plus près du seuil.
+
+Le cercle est connu : un rapport trop court, la peur que ça recommence, plus de tension la fois suivante, un rapport encore plus court. Dans l'enquête PEPA, les hommes avec éjaculation précoce déclaraient plus souvent dépression, anxiété et stress que les autres [10].
+
+### Quand l'érection s'en mêle
+
+C'est le piège le plus fréquent après 40 ans. Un homme dont l'érection devient fragile apprend, sans s'en rendre compte, à aller vite avant de la perdre. Résultat : il consulte pour éjaculation précoce alors que le vrai problème est vasculaire.
+
+Une méta-analyse de 18 études et plus de 57 000 hommes montre que l'éjaculation précoce multiplie par **3,68** le risque de dysfonction érectile, et que ce lien est d'autant plus fort que l'éjaculation précoce est acquise [4]. Les recommandations européennes sont nettes : on traite d'abord la dysfonction érectile, puis on réévalue [5].
+
+Un bon indicateur de votre santé érectile, ce sont les érections du matin. Je détaille comment les lire dans l'article sur les [érections matinales et la dysfonction érectile](/blog/erections-matinales-dysfonction-erectile).
+
+### Et la prolactine ?
+
+Pour la prolactine, c'est l'inverse de ce qu'on pourrait penser. Une prolactine trop **haute** freine plutôt l'éjaculation. Chez des hommes consultant pour un trouble sexuel, c'est le quart avec la prolactine la plus **basse** (sous 5 ng/mL) qui avait plus d'éjaculation précoce, plus de syndrome métabolique et plus d'anxiété [15]. J'explique ce que veut dire une prolactine basse ou haute dans l'article sur la [prolactine élevée chez l'homme](/blog/prolactine-elevee-homme-comment-baisser).
+
+## Le bilan : quoi vérifier avant de traiter
+
+Pour une éjaculation précoce **primaire** chez un homme jeune en bonne santé, les recommandations européennes ne demandent pas d'examens de routine : l'histoire et l'examen clinique suffisent [5]. Pour une forme **acquise**, ou s'il y a d'autres signes, on cherche la cause.
+
+| Situation | Ce qu'on vérifie | Pourquoi |
+|---|---|---|
+| Apparue récemment, palpitations, perte de poids, nervosité | TSH (puis T4 libre si anormale) | Hyperthyroïdie [3] |
+| Douleurs du périnée, brûlures urinaires, gêne après éjaculation | Examen de la prostate, analyse d'urine, voire spermoculture | Prostatite [13][14] |
+| Érections moins fermes, perte d'érection pendant le rapport | Questionnaire érectile, glycémie, bilan lipidique, testostérone le matin | Dysfonction érectile à traiter d'abord [5][4] |
+| Libido en baisse en plus | Testostérone, prolactine | Bilan hormonal plus large [12] |
+| Depuis toujours, aucun autre signe | Rien de systématique | Forme primaire, on passe au traitement [5] |
+
+Ce que ça change pour vous : avant de dépenser de l'argent en sprays ou en compléments, regardez si une cause simple n'est pas là. Une hyperthyroïdie traitée peut régler le problème toute seule.
+
+> **Faites lire votre bilan sanguin**
+>
+> Une éjaculation précoce qui apparaît en cours de route a souvent une cause dans la prise de sang : TSH, testostérone, prolactine, glycémie. J'analyse vos marqueurs et je vous dis quoi corriger en priorité, et quoi montrer à votre médecin.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+## Éjaculation précoce : les solutions, avec le niveau de preuve
+
+### Stop-start et squeeze : apprendre à sentir la montée
+
+Ce sont les deux techniques les plus anciennes. Le **stop-start** a été décrit par James Semans en 1956 [16] : on arrête toute stimulation juste avant le seuil, on attend que l'envie redescende, puis on reprend. Le **squeeze** ajoute une pression ferme sous le gland au moment de l'arrêt, pour faire retomber l'excitation plus vite.
+
+Comment je le fais pratiquer, en concret :
+
+1. **Seul d'abord.** Donnez une note à votre excitation de 0 à 10. Le point de non-retour, c'est 10. Le but est d'apprendre à reconnaître le 7 ou le 8, là où vous pouvez encore redescendre.
+2. **Arrêt à 7-8.** Vous stoppez toute stimulation, vous respirez lentement par le ventre, vous relâchez le bas du corps. Vous attendez de redescendre vers 4-5. Vous reprenez.
+3. **Trois arrêts, puis on laisse venir.** Une séance, c'est trois cycles arrêt-reprise, puis éjaculation au quatrième. Comptez 15 à 20 minutes.
+4. **Avec votre partenaire ensuite**, d'abord sans pénétration, puis avec pénétration sans mouvement, puis avec mouvement lent. Vous gardez le même code : vous dites « stop » à 7-8.
+
+Le niveau de preuve est modeste mais réel. Une revue systématique de 10 essais randomisés (521 hommes) a trouvé que deux essais avec squeeze, stop-start et exercices de focalisation sensorielle améliorent le temps de 7 à 9 minutes par rapport à une liste d'attente. Les auteurs jugent les preuves « limitées » et le risque de biais incertain [17]. La revue Cochrane sur les approches psychologiques arrive à la même prudence [18]. Surtout, ces techniques **ajoutées à un traitement** donnent de meilleurs résultats que le traitement seul [17].
+
+Ce que ça change pour vous : le stop-start ne sert pas à « tenir » par la force. Il sert à apprendre où se trouve votre seuil. C'est la base de tout le reste, y compris du travail du plancher pelvien.
+
+### La rééducation du plancher pelvien
+
+C'est la solution la plus sous-utilisée, et celle dont je parle le plus avec les hommes que j'accompagne, parce qu'elle ressemble à ce qu'on connaît déjà : un entraînement musculaire.
+
+**Ce qu'on vise.** Le plancher pelvien, c'est un hamac de muscles entre le pubis et le coccyx. Deux d'entre eux comptent ici : le **bulbospongieux** (qui expulse le sperme) et l'**ischiocaverneux** (qui aide à rigidifier l'érection). Ils travaillent pendant tout le processus éjaculatoire [6].
+
+**Ce que disent les études.** Dans la première étude, 18 hommes ont suivi 15 à 20 séances de rééducation : **11 sur 18** (61 %) avaient repris le contrôle, avec un suivi de 6 à 14 mois [19]. Dans une étude italienne de 2014, 40 hommes avec une éjaculation précoce primaire (temps de départ moyen de 31,7 secondes) ont suivi 3 séances d'une heure par semaine pendant 12 semaines : exercices de contraction, électrostimulation et biofeedback (un capteur qui affiche l'activité du muscle sur un écran). À la fin, **33 sur 40** contrôlaient leur réflexe, avec un temps moyen passé à 146 secondes [6].
+
+Les limites sont importantes, et je ne les cache pas. Ces études n'ont pas de groupe témoin. Dans un essai précédent de la même équipe, la dapoxétine faisait mieux que la rééducation à 12 semaines [6]. Une revue systématique conclut que l'entraînement du plancher pelvien semble efficace sur l'éjaculation précoce et les troubles de l'érection, mais avec des études de qualité faible à modérée et sans protocole optimal défini [20].
+
+**Le point que tout le monde rate : apprendre à relâcher.** L'équipe de 2014 insiste sur un détail clé. Le contrôle passe par le **relâchement volontaire** du bulbospongieux et de l'ischiocaverneux pendant l'excitation, pas seulement par leur renforcement [6]. Un homme qui serre tout le bas du corps pendant le rapport se rapproche du seuil. Un plancher pelvien entraîné, c'est un muscle qu'on sait contracter **et** relâcher sur commande.
+
+**Le protocole maison que je donne.** Il s'inspire de ces études, mais il ne remplace pas un kinésithérapeute formé en rééducation pelvienne masculine, que je recommande si vous le pouvez.
+
+1. **Trouver le muscle.** Imaginez que vous retenez un gaz et que vous coupez le jet d'urine en même temps. Le pénis remonte légèrement. Faites ce repérage une ou deux fois, pas plus : couper le jet d'urine n'est pas un exercice à répéter aux toilettes.
+2. **Contractions lentes.** Serrez 5 secondes, relâchez complètement 10 secondes. Fesses, abdos et cuisses restent souples, la respiration continue. 10 répétitions.
+3. **Contractions rapides.** Serrez 1 seconde, relâchez 2 secondes. 10 répétitions.
+4. **Relâchement conscient.** Allongé, respirez lentement par le ventre et sentez le périnée descendre à l'inspiration. 1 à 2 minutes.
+5. **Fréquence.** 2 à 3 séries par jour, couché les premières semaines, puis assis et debout.
+6. **Application.** Pendant le stop-start, à 7-8 sur 10, vous **relâchez** le périnée au lieu de le serrer. Certains hommes utilisent une contraction franche et brève juste avant le seuil pour casser la montée : testez, mais la priorité reste le relâchement.
+
+Une variante récente, le *sphincter control training*, cible le sphincter de l'urètre avec 4 exercices et une séance d'éducation sur 7 semaines. Dans un petit essai de 35 hommes, le temps a été multiplié par 2,7 dans le groupe qui l'associait à un dispositif d'entraînement, contre 1,4 sans [21]. Petit échantillon, pas de suivi au-delà de 7 semaines : c'est une piste, pas une certitude.
+
+Ce que ça change pour vous : 10 minutes par jour pendant 8 à 12 semaines, aucun effet indésirable rapporté, aucun coût. C'est le meilleur rapport effort/risque de la liste, à condition d'y mettre la même régularité qu'à la salle.
+
+### Gérer l'excitation au quotidien
+
+Quelques leviers simples, de bon sens, qui accompagnent le reste (aucun n'a été testé seul dans un grand essai) :
+
+- **La fréquence.** Beaucoup d'hommes remarquent qu'après une longue abstinence, ils partent plus vite. Dans l'enquête PEPA, les rapports plus fréquents et la masturbation avant le rapport faisaient partie des stratégies les plus utilisées, avec les positions particulières et l'interruption de la stimulation [10]. Ça aide certains, mais ça ne règle pas le réflexe.
+- **Le rythme et les positions.** Varier le rythme, ralentir sans s'arrêter net, choisir les positions où vous contrôlez le mouvement.
+- **La respiration.** Une respiration lente et abdominale fait baisser l'activation sympathique. C'est le même principe que la respiration entre deux séries lourdes.
+- **La communication.** Un code simple avec votre partenaire (« on ralentit ») enlève une pression qui accélère tout.
+
+### Les anesthésiants locaux
+
+Ils diminuent les signaux sensitifs envoyés par le gland, donc la montée de l'excitation est plus lente.
+
+Le seul anesthésiant **autorisé en Europe** pour l'éjaculation précoce primaire est un spray qui associe lidocaïne et prilocaïne. Dans l'essai de phase III sur 256 hommes (temps de départ de 0,56 minute), le temps moyen est passé à **2,60 minutes** avec le spray contre 0,80 minute avec le placebo, sur 3 mois, avec une meilleure sensation de contrôle et moins de détresse [22]. Les recommandations européennes parlent d'une multiplication du temps jusqu'à 6,3 fois sur 3 mois, avec comme effet indésirable principal une baisse de sensibilité locale [5]. Un essai plus petit avec la même formulation allait dans le même sens [23].
+
+L'erreur classique : trop de produit, trop tôt, ou une crème non prévue pour ça. Résultat, un pénis engourdi et une érection qui fond. Le mode d'emploi, c'est le médecin et la notice, pas un forum.
+
+### Dapoxétine et ISRS : sur avis médical
+
+Ici, on parle de médicaments sur ordonnance. Je ne donne **aucune posologie** : c'est le rôle de votre médecin, qui connaît vos antécédents.
+
+**La dapoxétine** est un ISRS à action courte, conçu pour être pris à la demande avant un rapport. Elle est autorisée dans de nombreux pays pour l'éjaculation précoce, mais pas aux États-Unis [5]. Dans l'analyse groupée de 5 essais de phase III, le temps moyen est passé de 0,9 minute au départ à 3,1 et 3,6 minutes selon le dosage, contre 1,9 minute avec le placebo, après 12 semaines. Les effets indésirables les plus fréquents : nausées, vertiges, maux de tête [24]. Les recommandations européennes notent que **90 %** des hommes l'arrêtent à 2 ans, surtout à cause du coût et de la contrainte de la prise à la demande [5].
+
+**Les ISRS classiques** (paroxétine, sertraline, citalopram, fluoxétine) sont utilisés hors autorisation, en traitement quotidien. Une méta-analyse de 43 études trouve une efficacité globale comparable entre eux, avec l'effet le plus marqué pour la paroxétine [11]. Les effets indésirables ne sont pas anodins : fatigue, somnolence, baisse de libido. Les recommandations européennes demandent la prudence chez les jeunes hommes et ceux qui ont des symptômes dépressifs, et un arrêt progressif pour éviter un syndrome de sevrage [5]. Le dernier consensus international demande aussi d'informer sur le risque rare de dysfonction sexuelle persistante après l'arrêt (PSSD) [7].
+
+Ce que ça change pour vous : ce sont les options les plus puissantes pour une forme primaire sévère, et les recommandations européennes les placent en première ligne avec le spray [5]. Mais elles marchent tant qu'on les prend. Les combiner au travail du réflexe (stop-start, plancher pelvien) donne de meilleurs résultats et prépare l'après [17].
+
+### Les inhibiteurs de la PDE5 (Viagra, Cialis)
+
+Ils n'allongent pas vraiment le temps, mais améliorent confiance et satisfaction, et les recommandations européennes les proposent même sans dysfonction érectile [5]. Une méta-analyse plus ancienne jugeait les preuves insuffisantes [25]. Leur vraie place : l'érection fragile, fréquente dans la forme acquise.
+
+### Ce qui ne vaut pas votre argent
+
+- **Les compléments « retardants »** vendus en ligne : aucun n'a d'essai sérieux, et certains contiennent des molécules non déclarées.
+- **Les crèmes anesthésiantes au hasard** : voir plus haut.
+- **La chirurgie** (section de nerfs du pénis) : les recommandations européennes la déconseillent faute de données de sécurité [5].
+
+| Solution | Pour qui | Niveau de preuve | Points de vigilance |
+|---|---|---|---|
+| Stop-start, squeeze | Tout le monde, surtout en association | Modéré, essais petits [17][18] | Demande de la régularité |
+| Rééducation du plancher pelvien | Formes primaires et acquises | Prometteur, études sans groupe témoin [19][6][20] | Apprendre à relâcher, pas seulement à serrer |
+| Spray lidocaïne-prilocaïne | Forme primaire | Bon, essais contrôlés [23][22] | Engourdissement local [5] |
+| Dapoxétine | Formes primaires et acquises | Bon, 5 essais de phase III [24] | Ordonnance, nausées, arrêt fréquent [5] |
+| ISRS quotidiens | Formes sévères, hors autorisation | Bon [11] | Libido, sevrage, information PSSD [5][7] |
+| Traitement de la cause | Forme acquise | Bon quand la cause est trouvée [3][5] | D'abord l'érection, la thyroïde, la prostate |
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+## Plan d'action : éjaculation précoce, 8 semaines
+
+Ce plan s'adresse à un homme sans cause médicale évidente, ou dont la cause est déjà prise en charge. Si vous suivez un traitement prescrit, il vient en plus, pas à la place.
+
+**Avant de commencer : la mesure de départ.** Notez sur 2 semaines le temps approximatif de vos rapports, votre sensation de contrôle de 0 à 10 et votre gêne de 0 à 10. Sans mesure de départ, impossible de savoir si ce que vous faites marche.
+
+| Semaines | Objectif | Ce que vous faites |
+|---|---|---|
+| 1-2 | Repérer et mesurer | Bilan si forme acquise (TSH, érection, prostate). Repérage du plancher pelvien. Contractions lentes et rapides couché, 2 fois par jour. Relâchement abdominal 2 minutes le soir. Échelle d'excitation de 0 à 10 en solo. |
+| 3-4 | Apprendre le seuil | Stop-start en solo 3 fois par semaine : 3 arrêts à 7-8, éjaculation au 4e. Exercices du plancher pelvien assis et debout. Commencez à **relâcher** le périnée à chaque arrêt. |
+| 5-6 | Passer à deux | Stop-start avec votre partenaire, d'abord sans pénétration, puis pénétration sans mouvement. Code verbal convenu. Squeeze si l'arrêt seul ne suffit pas. |
+| 7-8 | Consolider | Rapports complets en ralentissant au lieu de stopper. Contractions brèves maintenues 1 fois par jour. Nouvelle mesure : temps, contrôle, gêne. Comparez avec la semaine 0. |
+
+**À la semaine 8, trois cas de figure :**
+
+- **Contrôle et gêne nettement améliorés.** Vous gardez les exercices du plancher pelvien 3 fois par semaine, comme on garde une séance d'entretien.
+- **Progrès partiels.** Prolongez à 12 semaines (la durée des études), idéalement avec un kinésithérapeute et du biofeedback.
+- **Rien ne bouge, ou forme primaire sévère.** Parlez à un médecin (généraliste, urologue, andrologue) des options validées : spray ou dapoxétine. Continuez les exercices en parallèle, l'association fait mieux [17].
+
+**Consultez sans attendre si :** l'éjaculation précoce est apparue brutalement, s'accompagne d'érections qui faiblissent, de douleurs, de sang dans le sperme, ou de symptômes de thyroïde.
+
+## FAQ : éjaculation précoce
+
+### Combien de temps doit durer un rapport normal ?
+
+Il n'y a pas de durée « normale » unique. Le temps médian entre la pénétration et l'éjaculation, mesuré au chronomètre dans 5 pays, est de 5,4 minutes, avec des écarts énormes d'un homme à l'autre [1]. Médicalement, on parle d'éjaculation précoce autour d'une minute (forme primaire) ou trois minutes (forme acquise), avec perte de contrôle et gêne [2].
+
+### Est-ce que l'éjaculation précoce se soigne définitivement ?
+
+La forme acquise peut disparaître quand on traite sa cause, par exemple une hyperthyroïdie [3] ou une prostatite. La forme primaire tient d'un réglage neurobiologique [9] : on l'améliore beaucoup, mais elle demande en général un entretien, que ce soit par les exercices ou par un traitement.
+
+### Les exercices de Kegel marchent-ils pour l'éjaculation précoce chez l'homme ?
+
+Les études sur la rééducation du plancher pelvien sont encourageantes : 61 % à 82,5 % des hommes reprennent le contrôle selon les séries [19][6]. Mais elles sont petites et sans groupe témoin [20]. Et le point clé est d'apprendre à relâcher le muscle pendant l'excitation, pas seulement à le renforcer [6].
+
+### La masturbation avant un rapport aide-t-elle à durer plus longtemps ?
+
+Beaucoup d'hommes le font : c'est une des stratégies les plus utilisées dans l'enquête PEPA [10]. Ça peut aider certains, mais ça ne change pas le réflexe. Je préfère en faire une séance d'entraînement stop-start.
+
+### Le stress peut-il provoquer une éjaculation précoce ?
+
+Le stress ne crée pas à lui seul une forme primaire, mais il entretient et aggrave le problème. Le système nerveux du stress participe au déclenchement de l'éjaculation, et l'anxiété de performance crée un cercle vicieux. Les hommes avec éjaculation précoce déclarent plus d'anxiété et de stress [10].
+
+### La dapoxétine est-elle dangereuse ?
+
+C'est un médicament sur ordonnance, autorisé dans de nombreux pays, avec des effets indésirables le plus souvent modérés : nausées, vertiges, maux de tête [24]. Elle a des contre-indications et des interactions avec d'autres médicaments, et les ISRS demandent une information claire sur les effets rares [7]. C'est exactement pour ça qu'elle passe par un médecin.
+
+### Éjaculation précoce et dysfonction érectile, quel lien ?
+
+Le lien est fort : l'éjaculation précoce multiplie par 3,7 environ le risque de dysfonction érectile [4]. Un homme dont l'érection faiblit apprend souvent à aller vite pour finir avant de la perdre. Dans ce cas, on traite l'érection en premier [5].
+
+## Mon verdict
+
+L'éjaculation précoce n'est ni une fatalité ni une faiblesse. La forme acquise a presque toujours une cause à chercher : érection, thyroïde, prostate, stress. La forme primaire est un réglage de base qu'on peut relever avec de l'entraînement (stop-start, plancher pelvien) et, si besoin, un traitement validé prescrit par un médecin. Ce qui ne marche pas, c'est de souffrir en silence en bricolant des astuces. Mesurez, cherchez la cause, entraînez le réflexe pendant 8 semaines, et consultez si ça ne bouge pas.
+
+> **Travailler avec moi**
+>
+> Je vous accompagne sur ce qui conditionne la performance au lit autant qu'à la salle : bilan hormonal, sommeil, stress, composition corporelle et routine d'entraînement adaptée. Un plan concret, suivi semaine après semaine.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## À lire aussi
+
+- [Orgasme retardé, période réfractaire et POIS : ce qui se passe après l'orgasme](/blog/orgasme-retarde-periode-refractaire)
+- [Érections matinales et dysfonction érectile : ce qu'elles disent de votre santé](/blog/erections-matinales-dysfonction-erectile)
+- [Libido basse chez l'homme : causes et solutions](/blog/libido-basse-homme-causes-solutions)
+- [Prolactine élevée chez l'homme : causes et solutions](/blog/prolactine-elevee-homme-comment-baisser)
+
+## Références
+
+1. Waldinger MD, Quinn P, Dilleen M, Mundayat R, Schweitzer DH, Boolell M. A multinational population survey of intravaginal ejaculation latency time. *J Sex Med.* 2005;2(4):492-497. [doi:10.1111/j.1743-6109.2005.00070.x](https://doi.org/10.1111/j.1743-6109.2005.00070.x)
+2. Serefoglu EC, McMahon CG, Waldinger MD, et al. An evidence-based unified definition of lifelong and acquired premature ejaculation: report of the second International Society for Sexual Medicine Ad Hoc Committee for the Definition of Premature Ejaculation. *J Sex Med.* 2014;11(6):1423-1441. [doi:10.1111/jsm.12524](https://doi.org/10.1111/jsm.12524)
+3. Carani C, Isidori AM, Granata A, et al. Multicenter study on the prevalence of sexual symptoms in male hypo- and hyperthyroid patients. *J Clin Endocrinol Metab.* 2005;90(12):6472-6479. [doi:10.1210/jc.2005-1135](https://doi.org/10.1210/jc.2005-1135)
+4. Corona G, Rastrelli G, Limoncin E, Sforza A, Jannini EA, Maggi M. Interplay between premature ejaculation and erectile dysfunction: a systematic review and meta-analysis. *J Sex Med.* 2015;12(12):2291-2300. [doi:10.1111/jsm.13041](https://doi.org/10.1111/jsm.13041)
+5. Salonia A, Capogrosso P, Boeri L, et al. European Association of Urology guidelines on male sexual and reproductive health: 2025 update on male hypogonadism, erectile dysfunction, premature ejaculation, and Peyronie's disease. *Eur Urol.* 2025;88(1):76-102. [doi:10.1016/j.eururo.2025.04.010](https://doi.org/10.1016/j.eururo.2025.04.010)
+6. Pastore AL, Palleschi G, Fuschi A, et al. Pelvic floor muscle rehabilitation for patients with lifelong premature ejaculation: a novel therapeutic approach. *Ther Adv Urol.* 2014;6(3):83-88. [doi:10.1177/1756287214523329](https://doi.org/10.1177/1756287214523329)
+7. Serefoglu EC, Shindel AW, Zhang Y, et al. Contemporary consensus and emerging directions in premature and delayed ejaculation: recommendations from the 5th International Consultation on Sexual Medicine. *Sex Med Rev.* 2026;14(4):qeag068. [doi:10.1093/sxmrev/qeag068](https://doi.org/10.1093/sxmrev/qeag068)
+8. Althof SE, McMahon CG, Waldinger MD, et al. An update of the International Society of Sexual Medicine's guidelines for the diagnosis and treatment of premature ejaculation (PE). *Sex Med.* 2014;2(2):60-90. [doi:10.1002/sm2.28](https://doi.org/10.1002/sm2.28)
+9. Waldinger MD. The neurobiological approach to premature ejaculation. *J Urol.* 2002;168(6):2359-2367. [doi:10.1016/S0022-5347(05)64146-8](https://doi.org/10.1016/S0022-5347(05)64146-8)
+10. Porst H, Montorsi F, Rosen RC, Gaynor L, Grupe S, Alexander J. The Premature Ejaculation Prevalence and Attitudes (PEPA) survey: prevalence, comorbidities, and professional help-seeking. *Eur Urol.* 2007;51(3):816-824. [doi:10.1016/j.eururo.2006.07.004](https://doi.org/10.1016/j.eururo.2006.07.004)
+11. Waldinger MD, Zwinderman AH, Schweitzer DH, Olivier B. Relevance of methodological design for the interpretation of efficacy of drug treatment of premature ejaculation: a systematic review and meta-analysis. *Int J Impot Res.* 2004;16(4):369-381. [doi:10.1038/sj.ijir.3901172](https://doi.org/10.1038/sj.ijir.3901172)
+12. Corona G, Jannini EA, Lotti F, et al. Premature and delayed ejaculation: two ends of a single continuum influenced by hormonal milieu. *Int J Androl.* 2011;34(1):41-48. [doi:10.1111/j.1365-2605.2010.01059.x](https://doi.org/10.1111/j.1365-2605.2010.01059.x)
+13. Screponi E, Carosa E, Di Stasi SM, Pepe M, Carruba G, Jannini EA. Prevalence of chronic prostatitis in men with premature ejaculation. *Urology.* 2001;58(2):198-202. [doi:10.1016/S0090-4295(01)01151-7](https://doi.org/10.1016/S0090-4295(01)01151-7)
+14. Shamloul R, el-Nashaar A. Chronic prostatitis in premature ejaculation: a cohort study in 153 men. *J Sex Med.* 2006;3(1):150-154. [doi:10.1111/j.1743-6109.2005.00107.x](https://doi.org/10.1111/j.1743-6109.2005.00107.x)
+15. Corona G, Mannucci E, Jannini EA, et al. Hypoprolactinemia: a new clinical syndrome in patients with sexual dysfunction. *J Sex Med.* 2009;6(5):1457-1466. [doi:10.1111/j.1743-6109.2008.01206.x](https://doi.org/10.1111/j.1743-6109.2008.01206.x)
+16. Semans JH. Premature ejaculation: a new approach. *South Med J.* 1956;49(4):353-357. [doi:10.1097/00007611-195604000-00008](https://doi.org/10.1097/00007611-195604000-00008)
+17. Cooper K, Martyn-St James M, Kaltenthaler E, et al. Behavioral therapies for management of premature ejaculation: a systematic review. *Sex Med.* 2015;3(3):174-188. [doi:10.1002/sm2.65](https://doi.org/10.1002/sm2.65)
+18. Melnik T, Althof S, Atallah AN, Puga MEdS, Glina S, Riera R. Psychosocial interventions for premature ejaculation. *Cochrane Database Syst Rev.* 2011;(8):CD008195. [doi:10.1002/14651858.CD008195.pub2](https://doi.org/10.1002/14651858.CD008195.pub2)
+19. La Pera G, Nicastro A. A new treatment for premature ejaculation: the rehabilitation of the pelvic floor. *J Sex Marital Ther.* 1996;22(1):22-26. [doi:10.1080/00926239608405302](https://doi.org/10.1080/00926239608405302)
+20. Myers C, Smith M. Pelvic floor muscle training improves erectile dysfunction and premature ejaculation: a systematic review. *Physiotherapy.* 2019;105(2):235-243. [doi:10.1016/j.physio.2019.01.002](https://doi.org/10.1016/j.physio.2019.01.002)
+21. Rodríguez JE, Marzo JC, Piqueras JA. Efficacy of sphincter control training (SCT) in the treatment of premature ejaculation, a new cognitive behavioral approach: a parallel-group randomized, controlled trial. *PLoS One.* 2019;14(2):e0212274. [doi:10.1371/journal.pone.0212274](https://doi.org/10.1371/journal.pone.0212274)
+22. Carson C, Wyllie M. Improved ejaculatory latency, control and sexual satisfaction when PSD502 is applied topically in men with premature ejaculation: results of a phase III, double-blind, placebo-controlled study. *J Sex Med.* 2010;7(9):3179-3189. [doi:10.1111/j.1743-6109.2010.01913.x](https://doi.org/10.1111/j.1743-6109.2010.01913.x)
+23. Dinsmore WW, Hackett G, Goldmeier D, et al. Topical eutectic mixture for premature ejaculation (TEMPE): a novel aerosol-delivery form of lidocaine-prilocaine for treating premature ejaculation. *BJU Int.* 2007;99(2):369-375. [doi:10.1111/j.1464-410X.2006.06583.x](https://doi.org/10.1111/j.1464-410X.2006.06583.x)
+24. McMahon CG, Althof SE, Kaufman JM, et al. Efficacy and safety of dapoxetine for the treatment of premature ejaculation: integrated analysis of results from five phase 3 trials. *J Sex Med.* 2011;8(2):524-539. [doi:10.1111/j.1743-6109.2010.02097.x](https://doi.org/10.1111/j.1743-6109.2010.02097.x)
+25. Asimakopoulos AD, Miano R, Finazzi Agrò E, Vespasiani G, Spera E. Does current scientific and clinical evidence support the use of phosphodiesterase type 5 inhibitors for the treatment of premature ejaculation? A systematic review and meta-analysis. *J Sex Med.* 2012;9(9):2404-2416. [doi:10.1111/j.1743-6109.2011.02628.x](https://doi.org/10.1111/j.1743-6109.2011.02628.x)
+`,
+  },
+  {
+    id: "171",
+    slug: "orgasme-retarde-periode-refractaire",
+    title: "Orgasme retardé, période réfractaire, POIS, peu de sperme : ce qui se passe après l'orgasme et quoi faire",
+    seoTitle: "Orgasme retardé et période réfractaire : causes, solutions",
+    excerpt: "Mettre trop longtemps à jouir, attendre des heures avant de pouvoir recommencer, se sentir malade après l'orgasme ou voir le volume de sperme fondre : quatre problèmes dont on parle peu. Voici leurs causes, quand consulter et ce qui marche vraiment.",
+    metaDescription: "Orgasme retardé, période réfractaire longue, POIS, peu de sperme ou éjaculation rétrograde : causes, examens utiles et solutions selon le niveau de preuve.",
+    category: "hormones",
+    author: "ACHZOD",
+    date: "2026-12-10",
+    readTime: "18 min",
+    image: "/images/blog/orgasme-retarde-periode-refractaire/orgasme-retarde-periode-refractaire-hero.webp",
+    content: `# Orgasme retardé, période réfractaire, POIS, peu de sperme : ce qui se passe après l'orgasme et quoi faire
+
+![Jeune homme assis dans son lit, pensif, à la lumière d'une lampe de chevet](/images/blog/orgasme-retarde-periode-refractaire/orgasme-retarde-periode-refractaire-hero.webp)
+
+On parle beaucoup de l'éjaculation qui vient trop vite. Beaucoup moins de tout le reste : l'orgasme qui ne vient pas avec une partenaire alors qu'il vient seul, la sensibilité qui a baissé, la journée entière qu'il faut attendre avant de pouvoir recommencer, la fatigue qui ressemble à une grippe après chaque éjaculation, ou le volume de sperme qui a fondu sans raison apparente.
+
+Ces sujets restent dans l'angle mort parce qu'ils sont gênants à raconter et que les médecins posent rarement la question. Pourtant, ils ont souvent une cause précise : une habitude de stimulation, un médicament, une hormone, un nerf. Et certains signes méritent une consultation rapide.
+
+Ici : l'orgasme retardé et la baisse de sensibilité, la période réfractaire (ce qu'on sait vraiment sur la prolactine, la dopamine et l'âge), le syndrome post-orgasmique (POIS), le volume de sperme faible et l'éjaculation rétrograde. Puis les solutions avec leur niveau de preuve, et un plan d'action.
+
+> **L'essentiel en 30 secondes**
+>
+> - L'éjaculation retardée toucherait **1 à 4 %** des hommes sexuellement actifs, environ **6 %** dans la cinquantaine, et plus avec l'âge [1].
+> - Selon les antidépresseurs, **25,8 % à 80,3 %** des patients développent un trouble sexuel sous traitement, dont des troubles de l'orgasme [2].
+> - Après l'orgasme, la prolactine monte et reste élevée **jusqu'à une heure** [3]. Mais son rôle exact dans la période réfractaire reste discuté [4].
+> - Dans une série de 45 hommes avec un POIS, **88 %** des hommes testés réagissaient à leur propre sperme dilué en test cutané, et les symptômes démarraient dans les **30 minutes** chez 87 % [5].
+> - Sous tamsulosine (un médicament de la prostate), le volume de sperme baissait chez près de **90 %** de volontaires sains, et **35 %** n'éjaculaient plus du tout [6].
+> - Chez des hommes en panne d'orgasme, la stimulation vibratoire du pénis a rendu l'orgasme possible chez **72 %** [7].
+
+## Orgasme retardé : de quoi on parle
+
+### La définition
+
+L'éjaculation retardée, c'est l'incapacité à éjaculer, ou un délai excessif pour y arriver, **malgré une stimulation suffisante et l'envie d'éjaculer**. Pour parler de trouble, il faut que ça dure depuis plusieurs mois et que ça crée une vraie gêne [1]. L'absence totale d'orgasme (anorgasmie) en est la forme extrême.
+
+Il n'existe pas de seuil de temps officiel. Pour fixer les idées : le temps médian entre la pénétration et l'éjaculation est de 5,4 minutes dans la population générale [8]. Les recommandations américaines prennent un seuil arbitraire de **25 minutes ou plus** (ou l'arrêt du rapport par épuisement), et une étude plus récente trouve qu'au-delà de **16 minutes**, la gêne devient fréquente [1].
+
+Comme pour l'éjaculation précoce, on distingue la forme **primaire** (depuis toujours) et la forme **acquise** (apparue après une période normale) [1]. On distingue aussi la forme **généralisée** et la forme **situationnelle** : beaucoup d'hommes jouissent sans problème seuls, mais pas avec leur partenaire. Cette distinction oriente déjà vers la cause.
+
+C'est un trouble peu fréquent et mal étudié. Une revue le décrit comme le trouble éjaculatoire le moins compris, le moins fréquent et le moins étudié [9]. Le dernier consensus international donne 1 à 4 % des hommes sexuellement actifs, avec une hausse régulière avec l'âge [1].
+
+### Pourquoi l'orgasme a besoin de deux choses
+
+L'orgasme demande une sensation physique suffisante **et** un état mental tourné vers l'excitation. Quand les deux se désynchronisent, l'orgasme recule [1]. Pensez à une alarme qui ne se déclenche que si deux capteurs s'allument en même temps. Si le premier capteur (la sensation) est moins sensible, ou si le second (la tête) est ailleurs, l'alarme ne sonne pas.
+
+Ce que ça change pour vous : pour trouver la cause, il faut regarder les deux côtés, le corps et la tête. Un homme qui jouit facilement seul n'a en général pas de problème de nerfs. Un homme qui ne jouit plus du tout, même seul, depuis qu'il a commencé un médicament, n'a en général pas un problème de couple.
+
+## Les causes de l'orgasme retardé et de la sensibilité réduite
+
+### Les habitudes de stimulation
+
+C'est une piste fréquente chez les hommes jeunes, et souvent mal comprise. Le sexologue Michael Perelman a décrit trois traits qui reviennent souvent chez les hommes qui consultent pour éjaculation retardée [1] :
+
+1. **Une masturbation très fréquente**, parfois quotidienne.
+2. **Un style très particulier** : une pression forte, une vitesse élevée, une zone précise. Une stimulation qu'aucun rapport ne reproduit.
+3. **Un écart entre le fantasme et la réalité** : ce qui excite pendant la masturbation n'a pas grand-chose à voir avec le rapport réel.
+
+Pensez à la musculation. Si vous ne faites que du travail lourd à 3 répétitions, votre corps s'adapte à ce stimulus précis. Le jour où on vous demande 20 répétitions légères, ça ne marche pas pareil. Le réflexe de l'orgasme s'adapte aussi au stimulus qu'on lui donne le plus souvent.
+
+Une nuance importante : le consensus international précise que le lien de cause à effet n'est pas démontré. Une sensibilité plus faible au départ peut aussi pousser certains hommes à adopter une stimulation plus intense. Il ne faut donc pas faire croire à un homme qu'il s'est « abîmé » [1].
+
+**Et la pornographie ?** Le débat est vif. Une revue avec des cas cliniques défend que la pornographie en ligne, par sa nouveauté illimitée, peut conditionner l'excitation à des stimuli que le rapport réel ne reproduit pas, et que l'arrêt suffit parfois à inverser le problème [10]. Mais c'est un niveau de preuve faible (des cas). À l'inverse, deux grandes enquêtes sur près de 4 000 hommes en Croatie, Norvège et Portugal n'ont trouvé que peu de lien entre la fréquence de pornographie et les troubles du désir, de l'érection ou de l'orgasme [11].
+
+Ce que ça change pour vous : si vous jouissez seul mais pas avec votre partenaire, regardez honnêtement votre façon de vous masturber. Ce n'est pas une faute morale, c'est un réglage à changer. Je donne la méthode plus bas.
+
+### Les antidépresseurs et autres médicaments
+
+C'est la première cause à éliminer quand l'orgasme retardé est **acquis**. Les ISRS (paroxétine, sertraline, fluoxétine…) augmentent la sérotonine, qui freine le réflexe éjaculatoire. C'est exactement pour ça qu'on les utilise contre l'éjaculation précoce.
+
+Une méta-analyse a mesuré les troubles sexuels apparus sous antidépresseurs, chez des patients interrogés directement. Selon la molécule, **25,8 % à 80,3 %** des patients étaient concernés, la sertraline, la venlafaxine, le citalopram et la paroxétine en tête. À l'inverse, le bupropion, la mirtazapine, l'agomélatine et le moclobémide ne faisaient pas significativement plus que le placebo [2].
+
+D'autres médicaments peuvent retarder l'éjaculation : antipsychotiques, certains antihypertenseurs, médicaments de la prostate, certains opioïdes. L'alcool et le cannabis aussi [1].
+
+Un point rare mais réel : chez certains hommes, les troubles sexuels persistent après l'arrêt d'un ISRS. Une série de 300 cas décrit une anesthésie génitale, un orgasme faible ou sans plaisir et une baisse de libido qui durent, après des antidépresseurs, des inhibiteurs de la 5-alpha-réductase (finastéride) ou l'isotrétinoïne [12]. C'est une série de signalements, pas une étude de fréquence, mais le consensus international demande désormais d'en informer les hommes à qui l'on prescrit un ISRS pour l'éjaculation précoce [1].
+
+Ce que ça change pour vous : **n'arrêtez jamais un antidépresseur seul.** Le sevrage brutal est risqué, et la dépression non traitée aussi. Parlez-en au prescripteur : changer de molécule ou ajuster la dose peut suffire [1].
+
+### Les hormones : testostérone, thyroïde, prolactine
+
+Une grande étude italienne sur 2 652 hommes consultant pour un trouble sexuel a classé les éjaculations de la plus précoce à l'absence totale. Plus on allait vers l'éjaculation retardée, plus la **TSH** et la **prolactine** étaient hautes et plus la **testostérone** était basse, chacune de façon indépendante [13].
+
+- **La thyroïde.** Chez des hommes en hypothyroïdie, le temps d'éjaculation est passé en moyenne de 21,8 à 7,4 minutes après traitement, et l'éjaculation retardée s'est améliorée chez la moitié [14]. Une TSH haute fait partie du bilan.
+- **La prolactine.** Une prolactine élevée est associée à l'éjaculation retardée et freine aussi la testostérone [1]. Je détaille les causes et les pièges du dosage dans l'article sur la [prolactine élevée chez l'homme](/blog/prolactine-elevee-homme-comment-baisser).
+- **La testostérone.** Les muscles de l'éjaculation (bulbospongieux, ischiocaverneux) dépendent des androgènes, et un hypogonadisme peut diminuer la sensibilité du pénis [1]. Mais attention aux raccourcis : dans un essai contrôlé sur 76 hommes avec testostérone basse et trouble de l'éjaculation, la testostérone en gel n'a pas fait mieux que le placebo sur 16 semaines, ni sur l'éjaculation, ni sur le volume de sperme [15].
+
+Ce que ça change pour vous : un bilan hormonal a du sens pour une forme acquise, surtout s'il y a aussi une baisse de libido. Si votre envie a chuté en même temps, lisez l'article sur la [libido basse chez l'homme](/blog/libido-basse-homme-causes-solutions). Mais une testostérone corrigée ne règle pas toujours l'orgasme à elle seule.
+
+### Les nerfs et la sensibilité du pénis
+
+La sensibilité du gland baisse avec l'âge. En rassemblant 13 études de mesure par vibration, un chercheur a montré que le seuil de perception monte de façon régulière avec les années, et qu'il est encore plus haut chez les hommes qui ont une dysfonction érectile [16].
+
+Les causes neurologiques classiques : le **diabète** (qui abîme les petits nerfs), une chirurgie du petit bassin ou de la prostate, une atteinte de la moelle épinière [1][17]. Le bilan recommandé chez un homme avec éjaculation retardée comprend d'ailleurs l'hémoglobine glyquée (HbA1c), qui reflète la glycémie des derniers mois [1].
+
+L'érection joue aussi. Un pénis moins rigide envoie moins de signaux, et un homme qui sent que l'orgasme ne viendra pas finit par perdre son érection. Le consensus international recommande de traiter une dysfonction érectile associée en priorité [1]. Les érections du matin donnent une bonne indication de l'état des vaisseaux et des nerfs : je l'explique dans l'article sur les [érections matinales et la dysfonction érectile](/blog/erections-matinales-dysfonction-erectile).
+
+## Période réfractaire : ce qu'on sait vraiment
+
+### C'est quoi exactement
+
+La période réfractaire, c'est le temps après une éjaculation pendant lequel une nouvelle érection et une nouvelle éjaculation sont difficiles ou impossibles. Chez l'homme, elle va de quelques minutes à plusieurs heures, voire plus.
+
+Ce qui surprend, c'est à quel point on sait peu de choses. Une revue de référence parle d'une rareté « remarquable » de données chez l'homme. Même l'idée que la période réfractaire s'allonge avec l'âge, répétée partout, n'a pas de données publiées pour la soutenir [4]. Elle est plausible et la plupart des hommes la constatent, mais elle n'a jamais été mesurée proprement.
+
+### Prolactine et dopamine : la théorie et ses limites
+
+**La prolactine.** Juste après l'orgasme, la prolactine monte nettement. Avec des prélèvements toutes les 2 minutes, une équipe allemande a montré qu'elle grimpe immédiatement après l'orgasme et reste haute pendant toute la mesure, alors que la testostérone, la LH et la FSH ne bougent pas [18]. Après un rapport, elle reste encore élevée une heure plus tard [3].
+
+D'où l'idée que la prolactine serait le « frein » de la période réfractaire. Deux arguments vont dans ce sens. Un homme capable d'orgasmes multiples n'avait aucune montée de prolactine sur trois orgasmes, contrairement à neuf hommes témoins [19]. Et chez 10 hommes, faire baisser la prolactine avec de la cabergoline (un médicament qui imite la dopamine) a amélioré le désir, la fonction sexuelle et le ressenti de la période réfractaire, alors que la faire monter avait un petit effet inverse, non significatif [20].
+
+Mais la revue de référence considère que la prolactine a été **rejetée comme facteur majeur** de la période réfractaire chez l'homme [4]. Un cas unique et un essai sur 10 hommes ne suffisent pas, et la période réfractaire dépend sans doute de plusieurs systèmes à la fois.
+
+**La dopamine et la sérotonine.** Les voies de la dopamine et de l'adrénaline semblent raccourcir la période réfractaire, celles de la sérotonine l'allonger [4]. C'est cohérent avec ce qu'on observe : les ISRS retardent l'orgasme, et les hommes sous ISRS décrivent souvent une récupération plus lente.
+
+Ce que ça change pour vous : je ne vous dirai pas de « baisser votre prolactine » pour raccourcir votre période réfractaire. Une prolactine normale n'est pas à traiter, et une prolactine anormale se traite pour elle-même, avec un médecin.
+
+### Ce qui l'allonge ou la raccourcit en pratique
+
+| Facteur | Effet probable | Niveau de preuve |
+|---|---|---|
+| Âge | Allonge | Constat clinique, pas de données publiées solides [4] |
+| ISRS | Allonge (et retarde l'orgasme) | Cohérent avec le rôle de la sérotonine [4] |
+| Fatigue, alcool, sommeil court | Allonge | Bon sens, peu étudié |
+| Sildénafil (Viagra) | Raccourcit le délai avant une nouvelle érection | Un essai sur 20 volontaires sains : de 10,8 à 2,6 minutes [21] |
+| Nouveauté, stimulation plus forte | Peut raccourcir | Montré chez l'animal, non étudié chez l'homme [4] |
+
+Sur le sildénafil, un essai croisé contre placebo chez 20 hommes en bonne santé a mesuré un délai de reprise de l'érection de 2,6 minutes contre 10,8 minutes sous placebo, sous stimulation érotique continue [21]. C'est un petit essai, en laboratoire. Il montre que le retour de l'érection peut être accéléré, pas que le désir revient plus vite.
+
+## POIS : le syndrome de la maladie post-orgasmique
+
+### Ce que c'est
+
+Le POIS (*postorgasmic illness syndrome*) a été décrit en 2002 chez deux hommes : fatigue intense, sensation de chaleur, état grippal et douleurs musculaires survenant rapidement après l'éjaculation, et disparaissant en 4 à 7 jours. Les symptômes étaient si forts que ces hommes évitaient toute activité sexuelle [22].
+
+Les critères proposés depuis sont les suivants [23] :
+
+- un ou plusieurs symptômes : état grippal, épuisement, faiblesse musculaire, fièvre ou sueurs, troubles de l'humeur, difficultés de concentration ou de mémoire, nez qui coule, yeux qui démangent ;
+- ils apparaissent dans les secondes, minutes ou heures après l'éjaculation, quelle qu'en soit l'origine (rapport, masturbation, éjaculation nocturne) ;
+- ils surviennent à presque toutes les éjaculations (plus de 90 %) ;
+- ils durent en général **2 à 7 jours** ;
+- ils disparaissent spontanément.
+
+### La piste allergique
+
+Dans une série de 45 hommes, les symptômes démarraient dans les 30 minutes chez **87 %**. Un état grippal était décrit par 78 %, épuisement et difficultés de concentration par 80 % et 87 %. Sur 33 hommes testés, **29 (88 %)** avaient un test cutané positif avec leur propre sperme dilué. Plus de la moitié avaient un terrain allergique, et 56 % avaient aussi une éjaculation précoce [5].
+
+D'où l'hypothèse d'une réaction immunitaire au sperme. D'autres pistes existent : un phénomène proche du sevrage des opioïdes, une réaction neuro-hormonale, un dérèglement passager du système nerveux autonome [23]. Aucune n'est démontrée.
+
+### Les traitements
+
+Il n'y a pas de traitement validé. Les hommes ont été soulagés avec des antihistaminiques, des anti-inflammatoires, des ISRS ou des benzodiazépines, au cas par cas [23]. Une désensibilisation avec des injections de son propre sperme très dilué, sur plusieurs années, a amélioré les symptômes de 60 % et 90 % chez deux hommes [24]. Deux cas, c'est un signal, pas une preuve.
+
+Ce que ça change pour vous : si vous vous reconnaissez, tenez un carnet (date, type d'éjaculation, symptômes, durée) et allez voir un urologue ou un andrologue. Il faut aussi éliminer d'autres causes, comme une prostatite chronique [23]. Ce n'est pas « dans la tête », et ce n'est pas normal.
+
+![Schéma : orgasme retardé, période réfractaire longue, POIS et sperme peu abondant, avec la cause à chercher et quand consulter](/images/blog/orgasme-retarde-periode-refractaire/orgasme-retarde-periode-refractaire-schema-1.webp)
+
+## Volume de sperme faible et éjaculation rétrograde
+
+### Quel volume est normal
+
+Dans les données de l'OMS, la limite basse (5e percentile) du volume de sperme chez des hommes devenus pères en moins d'un an est de **1,5 mL** [25]. En dessous, on parle de volume faible. C'est une référence pour un spermogramme fait au laboratoire, pas pour une impression à la maison.
+
+Le volume dépend aussi du délai depuis la dernière éjaculation et de la qualité du recueil : une partie perdue fausse tout. Le laboratoire vous donne des consignes d'abstinence précises avant un spermogramme, suivez-les.
+
+La baisse du volume ressenti augmente avec l'âge. Dans une étude sur 988 hommes avec un trouble de l'éjaculation autre que précoce, les 60-70 ans avaient 3 fois plus de risque de rapporter une baisse de volume que les moins de 40 ans [17].
+
+### Les causes fréquentes
+
+- **Les médicaments de la prostate.** C'est la cause la plus sous-estimée. Chez 48 volontaires sains, la tamsulosine a fait baisser le volume chez près de **90 %**, et **35 %** n'éjaculaient plus du tout, sans que ce soit une éjaculation rétrograde [6]. Avec la silodosine, tous les volontaires d'un essai n'éjaculaient plus, par absence d'émission du sperme, avec un retour à la normale 3 jours après l'arrêt [26]. Une méta-analyse retrouve aussi environ 2,7 fois plus de troubles de l'éjaculation sous finastéride ou dutastéride que sous placebo [27].
+- **L'âge et la prostate** [17].
+- **La testostérone basse**, mais la corriger ne fait pas forcément remonter le volume [15].
+- **Une obstruction des voies séminales** ou une anomalie congénitale, à chercher si le volume est très bas dès le départ.
+
+### L'éjaculation rétrograde
+
+Dans l'éjaculation rétrograde, le sperme part en arrière, vers la vessie, au lieu de sortir. Le col de la vessie, qui devrait se fermer au moment de l'éjaculation, reste ouvert. L'orgasme est là, mais il sort peu ou rien. Le signe typique : des **urines troubles** juste après.
+
+Les causes classiques : le diabète (atteinte des nerfs), la chirurgie de la prostate ou du col de la vessie, certaines chirurgies abdominales, et certains médicaments. Le diagnostic est simple : on cherche des spermatozoïdes dans les urines émises juste après l'éjaculation, comme dans les études sur les médicaments de la prostate [6][26].
+
+Le traitement dépend du projet. Pour concevoir, une revue systématique de 34 études décrit des médicaments sympathomimétiques (qui aident le col de la vessie à se fermer), la récupération des spermatozoïdes dans les urines, et d'autres techniques. Les études sont surtout observationnelles et ne permettent pas de dire laquelle est la meilleure [28].
+
+### Quand consulter
+
+| Signe | Ce qu'il faut faire |
+|---|---|
+| Orgasme sec (rien ne sort) ou urines troubles après | Consultation : recherche de spermatozoïdes dans les urines [28] |
+| Sang dans le sperme, douleur à l'éjaculation | Consultation rapide |
+| Baisse de volume depuis un nouveau médicament | En parler au prescripteur, ne pas arrêter seul [6][26][27] |
+| Projet de bébé et volume faible | Spermogramme dans les conditions données par le laboratoire [25] |
+| Baisse progressive avec l'âge, sans autre signe | Pas d'urgence, à mentionner au prochain bilan [17] |
+
+> **Faites lire votre bilan sanguin**
+>
+> Orgasme qui tarde, libido en baisse, récupération plus lente : la réponse est souvent dans vos marqueurs. J'analyse votre testostérone, votre SHBG, votre prolactine, votre thyroïde et votre glycémie, et je vous dis quoi corriger en priorité.
+>
+> [Analyser mon bilan sanguin](/blood-analysis)
+
+## Les solutions, avec le niveau de preuve
+
+Le consensus international de 2026 est honnête : **aucun médicament n'a de preuves suffisantes** pour être un traitement standard de l'éjaculation retardée, et aucun n'est autorisé dans cette indication [1][17]. La stratégie repose donc sur la cause.
+
+### 1. Corriger ce qui peut l'être
+
+C'est la première marche, et la plus rentable [1] :
+
+- revoir les médicaments avec le prescripteur (changer de molécule, ajuster la dose) ;
+- traiter une hypothyroïdie [14] ;
+- traiter une dysfonction érectile associée ;
+- réduire l'alcool et le cannabis ;
+- vérifier la glycémie.
+
+Pour les troubles sexuels dus aux antidépresseurs, la revue Cochrane trouve peu d'essais solides. Le sildénafil ou le tadalafil aident l'érection. Le bupropion ajouté à haute dose semble prometteur, surtout chez les femmes. Il n'existe pas d'essai randomisé sur le changement vers un antidépresseur moins gênant [29]. Le choix reste donc au cas par cas, avec le prescripteur.
+
+### 2. Réentraîner la stimulation
+
+C'est le cœur du traitement quand l'orgasme vient seul mais pas à deux. Le consensus recommande de changer progressivement les habitudes de masturbation et d'impliquer la partenaire pour atteindre de nouvelles sensations [1]. Concrètement :
+
+1. **Pause de 2 à 3 semaines** de masturbation, ou au minimum arrêt de la technique habituelle (pression forte, vitesse, zone précise).
+2. **Changement de style.** Si vous reprenez, main plus détendue, pression plus légère, rythme plus lent, lubrifiant. Le but est de se rapprocher des sensations d'un rapport.
+3. **Fantasme aligné.** Pensez à votre partenaire réelle plutôt qu'à des scénarios qui n'ont rien à voir.
+4. **Plus d'excitation pendant le rapport.** Positions où la stimulation est plus forte, rapports quand vous êtes vraiment excité (pas fatigué, pas par devoir), et communication de ce qui vous excite.
+5. **Moins de pression.** Arrêtez de viser l'orgasme à chaque rapport. Paradoxalement, c'est souvent quand on cesse de le guetter qu'il revient.
+
+Le niveau de preuve est faible : aucune théorie n'explique tous les cas et aucune approche psychologique n'a été validée dans des essais solides [9]. Mais c'est la base recommandée, avec un sexologue si vous le pouvez [1][9].
+
+### 3. La stimulation vibratoire du pénis
+
+Chez 36 hommes qui n'arrivaient plus du tout à jouir pendant les rapports depuis 3 mois, l'utilisation d'un vibromasseur appliqué sur le pénis a permis à **72 %** de retrouver l'orgasme. Chez ces répondeurs, l'orgasme survenait lors de 62 % des rapports, avec des gains maintenus à 6 mois [7]. Le consensus international la cite parmi les options possibles [1].
+
+Ce que ça change pour vous : c'est une solution simple, sans médicament. L'idée est d'apporter l'intensité de stimulation qui manque, puis de l'intégrer au rapport, idéalement avec la partenaire.
+
+### 4. Les médicaments, hors autorisation et sur avis médical
+
+Je ne donne **aucune posologie** ici. Ce sont des options à discuter avec un urologue ou un andrologue.
+
+- **Cabergoline.** C'est un agoniste de la dopamine qui fait baisser la prolactine. Dans une analyse rétrospective de 131 hommes traités pour orgasme retardé ou absent, **66,4 %** rapportaient une amélioration subjective [30]. Mais il n'y avait pas de groupe placebo, et le résultat était un ressenti, pas un temps mesuré. Le consensus la classe parmi les options possibles avec une recommandation faible et une qualité de preuve très faible [1]. En usage prolongé, elle peut avoir des effets cardiaques, d'où un suivi médical [1].
+- **Testostérone.** Elle peut être envisagée chez un homme réellement hypogonadique, mais l'essai contrôlé n'a pas montré d'effet sur l'éjaculation [1][15].
+- **Bupropion, buspirone, amantadine** et d'autres molécules ont été testés sur de petits effectifs, avec des résultats inconstants [1][17].
+- **L'ocytocine** n'est pas recommandée [1].
+
+Ce que ça change pour vous : ne vous procurez pas de cabergoline sur internet pour « raccourcir » votre période réfractaire. C'est un médicament sérieux, prescrit pour des indications précises.
+
+### Récapitulatif
+
+| Problème | Solution | Niveau de preuve |
+|---|---|---|
+| Orgasme retardé lié aux habitudes | Réentraînement de la stimulation, sexothérapie | Faible mais recommandé [1][9] |
+| Orgasme retardé sous antidépresseur | Revoir le traitement avec le prescripteur | Peu d'essais [29] |
+| Orgasme absent pendant les rapports | Stimulation vibratoire | Série de 36 hommes, 72 % de réponse [7] |
+| Hypothyroïdie | Traitement de la thyroïde | Petite étude, effet net [14] |
+| Testostérone basse | Traitement si hypogonadisme réel | Essai contrôlé négatif sur l'éjaculation [15] |
+| Orgasme retardé résistant | Cabergoline hors autorisation | Très faible [1][30] |
+| Période réfractaire longue | Sommeil, alcool, érection | Peu de données [4][21] |
+| POIS | Traitement symptomatique, avis spécialisé | Cas cliniques [23][24] |
+| Éjaculation rétrograde, projet de bébé | Médicaments ou récupération des spermatozoïdes | Études observationnelles [28] |
+
+> **Faire le point sur les peptides avant toute décision**
+>
+> Le Pré-Peptides Engine est gratuit. Il cadre votre objectif, votre contexte et les points de vigilance à aborder avec votre médecin, sans dosage ni promesse.
+>
+> [Lancer mon Pré-Peptides gratuit](/peptides-preview)
+
+## Plan d'action : orgasme retardé et récupération
+
+**Semaine 1 : le constat.** Notez ce qui se passe pendant 2 semaines : orgasme seul (oui/non, temps approximatif), orgasme à deux (oui/non), volume ressenti, délai avant de pouvoir recommencer, symptômes après l'éjaculation. Listez vos médicaments, votre consommation d'alcool et de cannabis, vos heures de sommeil.
+
+**Semaine 2 : le tri.**
+
+- Ça a commencé avec un médicament ? Rendez-vous avec le prescripteur.
+- Libido en baisse, fatigue, prise de poids ? Bilan : testostérone le matin, SHBG, prolactine, TSH, glycémie à jeun et HbA1c.
+- Orgasme sec, urines troubles, sang dans le sperme, symptômes grippaux après chaque éjaculation ? Consultation urologique.
+- Rien de tout ça, orgasme seul facile mais difficile à deux ? Passez au réentraînement.
+
+**Semaines 3 à 6 : le réentraînement.** Pause ou changement de technique de masturbation, fantasme aligné sur la réalité, rapports sans objectif d'orgasme, communication avec la partenaire. Ajoutez la stimulation vibratoire si l'orgasme reste absent.
+
+**Semaines 7 à 8 : le bilan.** Comparez avec votre carnet de départ. Si rien ne bouge, consultez un urologue ou un andrologue et, idéalement, un sexologue. Apportez votre carnet et vos analyses.
+
+**En parallèle, toute la durée :** 7 à 9 heures de sommeil, alcool limité, entraînement régulier. La musculation et le cardio améliorent la santé des vaisseaux, donc l'érection, donc la qualité du signal qui mène à l'orgasme.
+
+## FAQ : orgasme retardé et période réfractaire
+
+### Pourquoi je n'arrive pas à jouir avec ma copine alors que j'y arrive seul ?
+
+C'est la forme situationnelle, fréquente chez les hommes jeunes. Une cause courante est une masturbation très fréquente avec une technique que le rapport ne reproduit pas, ou un fantasme très éloigné de la réalité [1]. Changer progressivement de technique et impliquer la partenaire est la première étape.
+
+### La période réfractaire augmente-t-elle avec l'âge ?
+
+C'est ce que la plupart des hommes constatent, mais curieusement, aucune donnée publiée solide ne l'a mesuré [4]. Elle varie aussi beaucoup avec la fatigue, l'alcool, le contexte et le niveau d'excitation.
+
+### Comment réduire sa période réfractaire ?
+
+Il n'existe pas de méthode validée. Un essai sur 20 hommes montre que le sildénafil raccourcit le délai avant une nouvelle érection [21], mais c'est un médicament sur ordonnance. Le reste relève du bon sens : sommeil, alcool limité, bonne santé érectile.
+
+### Les antidépresseurs peuvent-ils empêcher l'orgasme ?
+
+Oui. Selon la molécule, 25,8 % à 80,3 % des patients développent un trouble sexuel, dont des troubles de l'orgasme [2]. Le bupropion et la mirtazapine posent moins ce problème [2]. N'arrêtez jamais le traitement seul : parlez-en au prescripteur.
+
+### Qu'est-ce que le POIS ?
+
+C'est un syndrome rare : fatigue, état grippal, brouillard mental, parfois nez qui coule, qui apparaissent après presque chaque éjaculation et durent 2 à 7 jours [23]. La piste principale est une réaction immunitaire à son propre sperme [5]. Il faut consulter un urologue.
+
+### Pourquoi j'ai moins de sperme qu'avant ?
+
+Les causes fréquentes sont l'âge [17], une éjaculation rapprochée de la précédente et certains médicaments, surtout ceux de la prostate comme la tamsulosine ou la silodosine [6][26]. Un orgasme sec, des urines troubles après l'éjaculation ou du sang dans le sperme imposent une consultation.
+
+### Éjaculation rétrograde : est-ce grave ?
+
+Ce n'est pas dangereux en soi, mais ça peut empêcher de concevoir et ça signale une cause à trouver : diabète, chirurgie, médicament. Le diagnostic se fait en cherchant des spermatozoïdes dans les urines après l'éjaculation [6][28].
+
+## Mon verdict
+
+Après l'orgasme, ce qui sort de l'ordinaire a presque toujours une explication. Un orgasme qui tarde chez un homme jeune, c'est souvent une habitude de stimulation à réentraîner. Un orgasme qui tarde depuis un nouveau traitement, c'est le médicament jusqu'à preuve du contraire. Un volume qui fond, regardez d'abord votre armoire à pharmacie. La période réfractaire est la plus mal comprise : la prolactine n'explique pas tout, et personne n'a de pilule miracle. Faites le tri, faites un bilan si le problème est apparu en cours de route, et consultez sans attendre devant un orgasme sec, du sang dans le sperme ou des symptômes de POIS.
+
+> **Travailler avec moi**
+>
+> Je vous aide à remettre d'aplomb ce qui pèse sur votre vie sexuelle : hormones, sommeil, alcool, composition corporelle et entraînement. Un plan suivi, ajusté à vos analyses et à vos objectifs.
+>
+> [Voir les formules de coaching](https://www.achzodcoaching.com/formules-coaching)
+
+## À lire aussi
+
+- [Éjaculation précoce : causes et solutions qui marchent](/blog/ejaculation-precoce-solutions)
+- [Érections matinales et dysfonction érectile : ce qu'elles disent de votre santé](/blog/erections-matinales-dysfonction-erectile)
+- [Libido basse chez l'homme : causes et solutions](/blog/libido-basse-homme-causes-solutions)
+- [Prolactine élevée chez l'homme : causes et solutions](/blog/prolactine-elevee-homme-comment-baisser)
+
+## Références
+
+1. Serefoglu EC, Shindel AW, Zhang Y, et al. Contemporary consensus and emerging directions in premature and delayed ejaculation: recommendations from the 5th International Consultation on Sexual Medicine. *Sex Med Rev.* 2026;14(4):qeag068. [doi:10.1093/sxmrev/qeag068](https://doi.org/10.1093/sxmrev/qeag068)
+2. Serretti A, Chiesa A. Treatment-emergent sexual dysfunction related to antidepressants: a meta-analysis. *J Clin Psychopharmacol.* 2009;29(3):259-266. [doi:10.1097/JCP.0b013e3181a5233f](https://doi.org/10.1097/JCP.0b013e3181a5233f)
+3. Exton MS, Krüger TH, Koch M, et al. Coitus-induced orgasm stimulates prolactin secretion in healthy subjects. *Psychoneuroendocrinology.* 2001;26(3):287-294. [doi:10.1016/S0306-4530(00)00053-6](https://doi.org/10.1016/S0306-4530(00)00053-6)
+4. Levin RJ. Revisiting post-ejaculation refractory time: what we know and what we do not know in males and in females. *J Sex Med.* 2009;6(9):2376-2389. [doi:10.1111/j.1743-6109.2009.01350.x](https://doi.org/10.1111/j.1743-6109.2009.01350.x)
+5. Waldinger MD, Meinardi MM, Zwinderman AH, Schweitzer DH. Postorgasmic illness syndrome (POIS) in 45 Dutch Caucasian males: clinical characteristics and evidence for an immunogenic pathogenesis (Part 1). *J Sex Med.* 2011;8(4):1164-1170. [doi:10.1111/j.1743-6109.2010.02166.x](https://doi.org/10.1111/j.1743-6109.2010.02166.x)
+6. Hellstrom WJ, Sikka SC. Effects of acute treatment with tamsulosin versus alfuzosin on ejaculatory function in normal volunteers. *J Urol.* 2006;176(4 Pt 1):1529-1533. [doi:10.1016/j.juro.2006.06.004](https://doi.org/10.1016/j.juro.2006.06.004)
+7. Nelson CJ, Ahmed A, Valenzuela R, Parker M, Mulhall JP. Assessment of penile vibratory stimulation as a management strategy in men with secondary retarded orgasm. *Urology.* 2007;69(3):552-555. [doi:10.1016/j.urology.2006.02.048](https://doi.org/10.1016/j.urology.2006.02.048)
+8. Waldinger MD, Quinn P, Dilleen M, Mundayat R, Schweitzer DH, Boolell M. A multinational population survey of intravaginal ejaculation latency time. *J Sex Med.* 2005;2(4):492-497. [doi:10.1111/j.1743-6109.2005.00070.x](https://doi.org/10.1111/j.1743-6109.2005.00070.x)
+9. Althof SE. Psychological interventions for delayed ejaculation/orgasm. *Int J Impot Res.* 2012;24(4):131-136. [doi:10.1038/ijir.2012.2](https://doi.org/10.1038/ijir.2012.2)
+10. Park BY, Wilson G, Berger J, et al. Is internet pornography causing sexual dysfunctions? A review with clinical reports. *Behav Sci (Basel).* 2016;6(3):17. [doi:10.3390/bs6030017](https://doi.org/10.3390/bs6030017)
+11. Landripet I, Štulhofer A. Is pornography use associated with sexual difficulties and dysfunctions among younger heterosexual men? *J Sex Med.* 2015;12(5):1136-1139. [doi:10.1111/jsm.12853](https://doi.org/10.1111/jsm.12853)
+12. Healy D, Le Noury J, Mangin D. Enduring sexual dysfunction after treatment with antidepressants, 5α-reductase inhibitors and isotretinoin: 300 cases. *Int J Risk Saf Med.* 2018;29(3-4):125-134. [doi:10.3233/JRS-180744](https://doi.org/10.3233/JRS-180744)
+13. Corona G, Jannini EA, Lotti F, et al. Premature and delayed ejaculation: two ends of a single continuum influenced by hormonal milieu. *Int J Androl.* 2011;34(1):41-48. [doi:10.1111/j.1365-2605.2010.01059.x](https://doi.org/10.1111/j.1365-2605.2010.01059.x)
+14. Carani C, Isidori AM, Granata A, et al. Multicenter study on the prevalence of sexual symptoms in male hypo- and hyperthyroid patients. *J Clin Endocrinol Metab.* 2005;90(12):6472-6479. [doi:10.1210/jc.2005-1135](https://doi.org/10.1210/jc.2005-1135)
+15. Paduch DA, Polzer PK, Ni X, Basaria S. Testosterone replacement in androgen-deficient men with ejaculatory dysfunction: a randomized controlled trial. *J Clin Endocrinol Metab.* 2015;100(8):2956-2962. [doi:10.1210/jc.2014-4434](https://doi.org/10.1210/jc.2014-4434)
+16. Rowland DL. Penile sensitivity in men: a composite of recent findings. *Urology.* 1998;52(6):1101-1105. [doi:10.1016/S0090-4295(98)00413-0](https://doi.org/10.1016/S0090-4295(98)00413-0)
+17. Abdel-Hamid IA, Ali OI. Delayed ejaculation: pathophysiology, diagnosis, and treatment. *World J Mens Health.* 2018;36(1):22-40. [doi:10.5534/wjmh.17051](https://doi.org/10.5534/wjmh.17051)
+18. Krüger TH, Haake P, Chereath D, et al. Specificity of the neuroendocrine response to orgasm during sexual arousal in men. *J Endocrinol.* 2003;177(1):57-64. [doi:10.1677/joe.0.1770057](https://doi.org/10.1677/joe.0.1770057)
+19. Haake P, Exton MS, Haverkamp J, et al. Absence of orgasm-induced prolactin secretion in a healthy multi-orgasmic male subject. *Int J Impot Res.* 2002;14(2):133-135. [doi:10.1038/sj.ijir.3900823](https://doi.org/10.1038/sj.ijir.3900823)
+20. Krüger TH, Haake P, Haverkamp J, et al. Effects of acute prolactin manipulation on sexual drive and function in males. *J Endocrinol.* 2003;179(3):357-365. [doi:10.1677/joe.0.1790357](https://doi.org/10.1677/joe.0.1790357)
+21. Aversa A, Mazzilli F, Rossi T, Delfino M, Isidori AM, Fabbri A. Effects of sildenafil (Viagra) administration on seminal parameters and post-ejaculatory refractory time in normal males. *Hum Reprod.* 2000;15(1):131-134. [doi:10.1093/humrep/15.1.131](https://doi.org/10.1093/humrep/15.1.131)
+22. Waldinger MD, Schweitzer DH. Postorgasmic illness syndrome: two cases. *J Sex Marital Ther.* 2002;28(3):251-255. [doi:10.1080/009262302760328280](https://doi.org/10.1080/009262302760328280)
+23. Abdessater M, Elias S, Mikhael E, Alhammadi A, Beley S. Post orgasmic illness syndrome: what do we know till now? *Basic Clin Androl.* 2019;29:13. [doi:10.1186/s12610-019-0093-7](https://doi.org/10.1186/s12610-019-0093-7)
+24. Waldinger MD, Meinardi MM, Schweitzer DH. Hyposensitization therapy with autologous semen in two Dutch Caucasian males: beneficial effects in postorgasmic illness syndrome (POIS; Part 2). *J Sex Med.* 2011;8(4):1171-1176. [doi:10.1111/j.1743-6109.2010.02167.x](https://doi.org/10.1111/j.1743-6109.2010.02167.x)
+25. Cooper TG, Noonan E, von Eckardstein S, et al. World Health Organization reference values for human semen characteristics. *Hum Reprod Update.* 2010;16(3):231-245. [doi:10.1093/humupd/dmp048](https://doi.org/10.1093/humupd/dmp048)
+26. Kobayashi K, Masumori N, Hisasue S, et al. Inhibition of seminal emission is the main cause of anejaculation induced by a new highly selective α1A-blocker in normal volunteers. *J Sex Med.* 2008;5(9):2185-2190. [doi:10.1111/j.1743-6109.2008.00779.x](https://doi.org/10.1111/j.1743-6109.2008.00779.x)
+27. Gacci M, Ficarra V, Sebastianelli A, et al. Impact of medical treatments for male lower urinary tract symptoms due to benign prostatic hyperplasia on ejaculatory function: a systematic review and meta-analysis. *J Sex Med.* 2014;11(6):1554-1566. [doi:10.1111/jsm.12525](https://doi.org/10.1111/jsm.12525)
+28. Jefferys A, Siassakos D, Wardle P. The management of retrograde ejaculation: a systematic review and update. *Fertil Steril.* 2012;97(2):306-312. [doi:10.1016/j.fertnstert.2011.11.019](https://doi.org/10.1016/j.fertnstert.2011.11.019)
+29. Taylor MJ, Rudkin L, Bullemor-Day P, Lubin J, Chukwujekwu C, Hawton K. Strategies for managing sexual dysfunction induced by antidepressant medication. *Cochrane Database Syst Rev.* 2013;(5):CD003382. [doi:10.1002/14651858.CD003382.pub3](https://doi.org/10.1002/14651858.CD003382.pub3)
+30. Hollander AB, Pastuszak AW, Hsieh TC, et al. Cabergoline in the treatment of male orgasmic disorder: a retrospective pilot analysis. *Sex Med.* 2016;4(1):e28-e33. [doi:10.1016/j.esxm.2015.09.001](https://doi.org/10.1016/j.esxm.2015.09.001)
+`,
+  },
 ];
 
 // Combine all articles (base + SARMS + Ultrahuman)

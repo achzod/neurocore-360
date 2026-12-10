@@ -848,6 +848,16 @@ export const BLOG_SEO_META: Record<string, BlogSeoMeta> = {
 };
 
 export const BLOG_RELATED_LINKS: Record<string, BlogRelatedLinks> = {
+  "testosterone-basse-lire-son-bilan-sanguin": {
+    heading: "Le dossier hormones masculines",
+    links: [
+      { slug: "testosterone-ce-qui-la-fait-monter-ou-baisser", label: "Testostérone : ce qui la fait monter ou baisser" },
+      { slug: "shbg-homme-interpreter-son-resultat", label: "SHBG chez l'homme : interpréter son résultat" },
+      { slug: "oestrogenes-aromatase-homme", label: "Œstradiol et aromatase chez l'homme" },
+      { slug: "prolactine-elevee-homme-comment-baisser", label: "Prolactine élevée chez l'homme" },
+      { slug: "thyroide-t3-tsh-musculation", label: "Thyroïde, T3 et TSH en musculation" },
+    ],
+  },
   "hrv-stress-variabilite-cardiaque": {
     heading: "À lire aussi",
     links: [
@@ -1612,6 +1622,8 @@ export const BLOG_RELATED_LINKS: Record<string, BlogRelatedLinks> = {
       { slug: "bilan-sanguin-marqueurs-que-medecin-ne-demande-pas", label: "Bilan sanguin : 15 marqueurs oubliés" },
       { slug: "testosterone-basse-lire-son-bilan-sanguin", label: "Testostérone basse : lire son bilan sanguin" },
       { slug: "hormones-bilan-sanguin", label: "Bilan hormonal femme : quelles hormones doser et quand" },
+      { slug: "testosterone-ce-qui-la-fait-monter-ou-baisser", label: "Testostérone : ce qui la fait monter ou baisser" },
+      { slug: "shbg-homme-interpreter-son-resultat", label: "SHBG chez l'homme : interpréter son résultat" },
     ],
   },
   "meilleurs-supplements-recuperation-musculaire": {
@@ -1828,6 +1840,7 @@ export const BLOG_RELATED_LINKS: Record<string, BlogRelatedLinks> = {
     heading: "À lire aussi",
     links: [
       { slug: "retatrutide-ce-quon-sait-vraiment-2026", label: "Rétatrutide : efficacité, risques et statut en 2026" },
+      { slug: "medicaments-perte-de-gras-ce-qui-marche", label: "Médicaments de perte de gras : ce qui marche vraiment" },
     ],
   },
   "bilan-sanguin-marqueurs-que-medecin-ne-demande-pas": {
