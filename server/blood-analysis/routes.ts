@@ -4,6 +4,7 @@
  */
 
 import type { Express } from "express";
+import { saveBloodSourceFile, updateBloodSourceFile, markBloodSourceFileFailed, decodeBase64File } from "../blood-tests/sourceFiles";
 import {
   analyzeBloodwork,
   buildFallbackAnalysis,
@@ -882,20 +883,34 @@ export function registerBloodAnalysisRoutes(app: Express): void {
         return;
       }
 
-      const payload = pdfBase64.includes(",") ? pdfBase64.split(",")[1] : pdfBase64;
+      // Save the file FIRST, before parsing / extraction.
+      const pdfBuffer = decodeBase64File(pdfBase64);
+      const sourceFileId = pdfBuffer
+        ? await saveBloodSourceFile({
+            email: typeof (req.body as any)?.email === "string" ? (req.body as any).email : null,
+            fileName: pdfName || "bilan.pdf",
+            mimeType: "application/pdf",
+            buffer: pdfBuffer,
+            sourceRoute: "POST /api/blood-analysis/upload",
+          })
+        : null;
+
       let parsedText = "";
       try {
-        const pdfBuffer = Buffer.from(payload, "base64");
+        if (!pdfBuffer) throw new Error("base64 vide");
         const parsed = await pdf(pdfBuffer);
         parsedText = parsed.text || "";
       } catch (parseError) {
         console.error("[BloodAnalysis] PDF parse error:", parseError);
+        void markBloodSourceFileFailed(sourceFileId, `PDF illisible: ${(parseError as any)?.message || parseError}`);
         res.status(400).json({ error: "PDF illisible" });
         return;
       }
+      void updateBloodSourceFile(sourceFileId, { pdfText: parsedText });
 
       const markers = await extractMarkersFromPdfText(parsedText, pdfName || "bilan.pdf");
       if (!markers.length) {
+        void markBloodSourceFileFailed(sourceFileId, "aucun biomarqueur detecte");
         res.status(400).json({ error: "Aucun biomarqueur detecte" });
         return;
       }
@@ -918,6 +933,7 @@ export function registerBloodAnalysisRoutes(app: Express): void {
    * Submit complete blood analysis (markers + questionnaire)
    */
   app.post("/api/blood-analysis/submit", bloodUploadLimiter, async (req, res) => {
+    let sourceFileId: string | null = null;
     try {
       const { userId, email, markers, profile, pdfBase64, pdfName, sessionId, asyncAI, includeAI } = req.body as {
         userId?: string;
@@ -938,7 +954,20 @@ export function registerBloodAnalysisRoutes(app: Express): void {
 
       const recipientEmail = email || userId;
 
+      // Save the file FIRST, before payment check, parsing, extraction or AI.
+      const submittedPdfBuffer = decodeBase64File(pdfBase64);
+      sourceFileId = submittedPdfBuffer
+        ? await saveBloodSourceFile({
+            email: recipientEmail || null,
+            fileName: pdfName || "bilan.pdf",
+            mimeType: "application/pdf",
+            buffer: submittedPdfBuffer,
+            sourceRoute: "POST /api/blood-analysis/submit",
+          })
+        : null;
+
       if (!recipientEmail || !profile) {
+        void markBloodSourceFileFailed(sourceFileId, "champs requis manquants");
         res.status(400).json({ error: "Missing required fields" });
         return;
       }
@@ -946,6 +975,7 @@ export function registerBloodAnalysisRoutes(app: Express): void {
       const requirePayment = process.env.BLOOD_ANALYSIS_REQUIRE_PAYMENT === "true";
       if (requirePayment) {
         if (!sessionId) {
+          void markBloodSourceFileFailed(sourceFileId, "paiement requis");
           res.status(400).json({ error: "Paiement requis" });
           return;
         }
@@ -954,6 +984,7 @@ export function registerBloodAnalysisRoutes(app: Express): void {
         const session = await stripe.checkout.sessions.retrieve(sessionId);
         const paid = session.payment_status === "paid" || session.status === "complete";
         if (!paid || session.metadata?.planType !== "BLOOD_ANALYSIS") {
+          void markBloodSourceFileFailed(sourceFileId, "paiement invalide");
           res.status(403).json({ error: "Paiement invalide" });
           return;
         }
@@ -964,18 +995,21 @@ export function registerBloodAnalysisRoutes(app: Express): void {
       let resolvedMarkers = markers;
       if ((!resolvedMarkers || resolvedMarkers.length === 0) && pdfBase64) {
         try {
-          const pdfBuffer = Buffer.from(pdfBase64, "base64");
+          const pdfBuffer = submittedPdfBuffer || Buffer.from(pdfBase64, "base64");
           const parsed = await pdf(pdfBuffer);
+          void updateBloodSourceFile(sourceFileId, { pdfText: parsed.text || "" });
           const extractedMarkers = await extractMarkersFromPdfText(parsed.text || "", pdfName || "bilan.pdf");
           resolvedMarkers = extractedMarkers;
         } catch (parseError) {
           console.error("[BloodAnalysis] PDF parse error:", parseError);
+          void markBloodSourceFileFailed(sourceFileId, `PDF illisible: ${(parseError as any)?.message || parseError}`);
           res.status(400).json({ error: "PDF illisible. Reessaie avec un export labo standard." });
           return;
         }
       }
 
       if (!resolvedMarkers || resolvedMarkers.length === 0) {
+        void markBloodSourceFileFailed(sourceFileId, "aucun biomarqueur detecte");
         res.status(400).json({ error: "Aucun biomarqueur detecte" });
         return;
       }
@@ -1052,16 +1086,7 @@ export function registerBloodAnalysisRoutes(app: Express): void {
         analysis: analysisResult,
         aiReport: aiAnalysis,
       });
-      if (pdfBase64) {
-        const { saveBloodSourceFile } = await import("../blood-tests/sourceFiles.js");
-        await saveBloodSourceFile({
-          bloodReportId: (reportRecord as any)?.id,
-          email: recipientEmail,
-          fileName: pdfName || "bilan.pdf",
-          mimeType: "application/pdf",
-          buffer: Buffer.from(String(pdfBase64).includes(",") ? String(pdfBase64).split(",")[1] : String(pdfBase64), "base64"),
-        });
-      }
+      await updateBloodSourceFile(sourceFileId, { bloodReportId: (reportRecord as any)?.id, email: recipientEmail });
 
       // Envoyer notification admin immédiatement à la création
       const clientName = (profileWithAge as any)?.prenom || (profileWithAge as any)?.name || recipientEmail.split('@')[0];
@@ -1151,6 +1176,7 @@ export function registerBloodAnalysisRoutes(app: Express): void {
         status
       });
     } catch (error) {
+      void markBloodSourceFileFailed(sourceFileId, `erreur serveur: ${(error as any)?.message || error}`);
       console.error("[BloodAnalysis] Submit error:", error);
       res.status(500).json({ error: "Erreur lors de l'analyse" });
     }
@@ -2477,7 +2503,20 @@ export function registerBloodAnalysisRoutes(app: Express): void {
         pdfName?: string;
       };
 
+      // Save the file FIRST, before validation / parsing / AI.
+      const sourcePdfBuffer = decodeBase64File(pdfBase64);
+      const sourceFileId = sourcePdfBuffer
+        ? await saveBloodSourceFile({
+            email: profile?.email || null,
+            fileName: pdfName || "bilan.pdf",
+            mimeType: "application/pdf",
+            buffer: sourcePdfBuffer,
+            sourceRoute: "POST /api/blood-analysis/full-analysis",
+          })
+        : null;
+
       if (!profile || !profile.gender) {
+        void markBloodSourceFileFailed(sourceFileId, "profil invalide");
         res.status(400).json({ error: "Profil invalide" });
         return;
       }
@@ -2488,18 +2527,21 @@ export function registerBloodAnalysisRoutes(app: Express): void {
 
       if ((!resolvedMarkers || resolvedMarkers.length === 0) && pdfBase64) {
         try {
-          const pdfBuffer = Buffer.from(pdfBase64, "base64");
+          const pdfBuffer = sourcePdfBuffer || Buffer.from(pdfBase64, "base64");
           const parsed = await pdf(pdfBuffer);
+          void updateBloodSourceFile(sourceFileId, { pdfText: parsed.text || "" });
           resolvedMarkers = await extractMarkersFromPdfText(parsed.text || "", pdfName || "bilan.pdf");
           extractedPatient = extractPatientInfoFromPdfText(parsed.text || "");
         } catch (parseError) {
           console.error("[BloodAnalysis] PDF parse error:", parseError);
+          void markBloodSourceFileFailed(sourceFileId, `PDF illisible: ${(parseError as any)?.message || parseError}`);
           res.status(400).json({ error: "PDF illisible" });
           return;
         }
       }
 
       if (!resolvedMarkers || resolvedMarkers.length === 0) {
+        void markBloodSourceFileFailed(sourceFileId, "aucun biomarqueur detecte");
         res.status(400).json({ error: "Aucun biomarqueur détecté" });
         return;
       }
@@ -2630,7 +2672,20 @@ export function registerBloodAnalysisRoutes(app: Express): void {
         pdfName?: string;
       };
 
+      // Save the file FIRST, before validation / parsing / AI.
+      const sourcePdfBuffer = decodeBase64File(pdfBase64);
+      const sourceFileId = sourcePdfBuffer
+        ? await saveBloodSourceFile({
+            email: profile?.email || null,
+            fileName: pdfName || "bilan.pdf",
+            mimeType: "application/pdf",
+            buffer: sourcePdfBuffer,
+            sourceRoute: "POST /api/blood-analysis/comprehensive-report",
+          })
+        : null;
+
       if (!profile || !profile.gender) {
+        void markBloodSourceFileFailed(sourceFileId, "profil invalide");
         res.status(400).json({ error: "Profil invalide (gender requis)" });
         return;
       }
@@ -2641,18 +2696,21 @@ export function registerBloodAnalysisRoutes(app: Express): void {
 
       if ((!resolvedMarkers || resolvedMarkers.length === 0) && pdfBase64) {
         try {
-          const pdfBuffer = Buffer.from(pdfBase64, "base64");
+          const pdfBuffer = sourcePdfBuffer || Buffer.from(pdfBase64, "base64");
           const parsed = await pdf(pdfBuffer);
+          void updateBloodSourceFile(sourceFileId, { pdfText: parsed.text || "" });
           resolvedMarkers = await extractMarkersFromPdfText(parsed.text || "", pdfName || "bilan.pdf");
           extractedPatient = extractPatientInfoFromPdfText(parsed.text || "");
         } catch (parseError) {
           console.error("[BloodAnalysis] PDF parse error:", parseError);
+          void markBloodSourceFileFailed(sourceFileId, `PDF illisible: ${(parseError as any)?.message || parseError}`);
           res.status(400).json({ error: "PDF illisible" });
           return;
         }
       }
 
       if (!resolvedMarkers || resolvedMarkers.length === 0) {
+        void markBloodSourceFileFailed(sourceFileId, "aucun biomarqueur detecte");
         res.status(400).json({ error: "Aucun biomarqueur détecté" });
         return;
       }

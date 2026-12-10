@@ -40,6 +40,7 @@
     "test:sendpulse:webhook": "tsx --test server/sendpulseWebhookEvents.test.ts server/sendpulseSuppression.test.ts",
     "test:discovery:offre": "tsx --test shared/discoveryOfferRecommendation.test.ts client/src/components/DiscoveryRecommendedOffer.test.tsx client/src/lib/discoveryFunnelTracking.test.ts server/discoveryOfferEmail.test.ts",
     "check:secret-source": "tsx scripts/check-secret-source-leaks.ts",
+    "test:blood:source-files": "tsx --test server/blood-tests/sourceFiles.test.ts",
     "test:blood:regression": "tsx scripts/validate-blood-score-regression.ts",
     "qa:blood:dashboard": "tsx scripts/qa-blood-dashboard.ts",
     "db:push": "drizzle-kit push",

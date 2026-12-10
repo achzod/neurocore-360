@@ -1,4 +1,4 @@
-import { saveBloodSourceFile, listBloodSourceFiles, getBloodSourceFile } from "./sourceFiles";
+import { saveBloodSourceFile, updateBloodSourceFile, markBloodSourceFileFailed, listBloodSourceFiles, listBloodSourceFilesByEmail, getBloodSourceFile } from "./sourceFiles";
 import { maskEmailForLog } from "../logRedaction";
 import type { Express, Request, Response, NextFunction } from "express";
 import fs from "fs";
@@ -715,19 +715,42 @@ export function registerBloodTestsRoutes(app: Express): void {
     if (!requireAdmin(req, res)) return;
     try {
       const { email } = req.body;
-      if (!email || !req.file) { res.status(400).json({ error: "email and file required" }); return; }
+      // Save the file FIRST, before any lookup / parsing / validation.
+      const sourceFileId = req.file
+        ? await saveBloodSourceFile({
+            email: email ? String(email) : null,
+            fileName: req.file.originalname,
+            mimeType: req.file.mimetype,
+            buffer: req.file.buffer,
+            sourceRoute: "POST /api/admin/blood-tests/upload-for-user",
+          })
+        : null;
+      if (!email || !req.file) {
+        void markBloodSourceFileFailed(sourceFileId, "email manquant");
+        res.status(400).json({ error: "email and file required" });
+        return;
+      }
 
       let user = await storage.getUserByEmail(email);
-      if (!user) { res.status(404).json({ error: "User not found" }); return; }
+      if (!user) { void markBloodSourceFileFailed(sourceFileId, "utilisateur introuvable"); res.status(404).json({ error: "User not found" }); return; }
+      void updateBloodSourceFile(sourceFileId, { userId: user.id });
 
-      const parsed = await pdf(req.file.buffer);
-      const pdfText = parsed.text || "";
-      if (!pdfText.trim()) { res.status(400).json({ error: "PDF vide" }); return; }
+      let pdfText = "";
+      try {
+        const parsed = await pdf(req.file.buffer);
+        pdfText = parsed.text || "";
+      } catch (parseError: any) {
+        void markBloodSourceFileFailed(sourceFileId, `PDF illisible: ${parseError?.message || parseError}`);
+        throw parseError;
+      }
+      if (!pdfText.trim()) { void markBloodSourceFileFailed(sourceFileId, "PDF vide"); res.status(400).json({ error: "PDF vide" }); return; }
+      void updateBloodSourceFile(sourceFileId, { pdfText });
 
       const fileName = req.file.originalname;
       const pdfProfile = extractPatientInfoFromPdfText(pdfText);
       const extractedMarkers = await extractMarkersFromPdfText(pdfText, fileName);
       if (!extractedMarkers.length) {
+        void markBloodSourceFileFailed(sourceFileId, "aucun marqueur detecte");
         res.status(400).json({ error: "Aucun marqueur detecte" });
         return;
       }
@@ -735,6 +758,7 @@ export function registerBloodTestsRoutes(app: Express): void {
       const duplicate = findRecentBloodDuplicate(existingTests, extractedMarkers);
       const forceUpload = req.body.force === true || String(req.body.force || "").toLowerCase() === "true";
       if (duplicate && !forceUpload) {
+        void markBloodSourceFileFailed(sourceFileId, `doublon de ${duplicate.id}`, { bloodTestId: duplicate.id });
         res.status(409).json({
           error: "Ce bilan a deja ete importe dans les dernieres 24 heures.",
           bloodTestId: duplicate.id,
@@ -766,14 +790,10 @@ export function registerBloodTestsRoutes(app: Express): void {
         globalLevel: null,
         createdAt: new Date(),
       });
-      await saveBloodSourceFile({
+      await updateBloodSourceFile(sourceFileId, {
         bloodTestId: baseRecord.id,
         userId: user.id,
         email: storedProfile.email,
-        fileName: req.file.originalname,
-        mimeType: req.file.mimetype,
-        buffer: req.file.buffer,
-        pdfText,
       });
 
       // Respond immediately
@@ -921,6 +941,19 @@ export function registerBloodTestsRoutes(app: Express): void {
     if (!requireAdmin(req, res)) return;
     try {
       const files = await listBloodSourceFiles({ bloodTestId: req.params.id, bloodReportId: req.params.id });
+      res.json({ success: true, files });
+    } catch (error: any) {
+      res.status(500).json({ error: error.message });
+    }
+  });
+
+  // All saved source files for an email (including uploads whose processing failed).
+  app.get("/api/admin/blood-source-files", async (req, res) => {
+    if (!requireAdmin(req, res)) return;
+    try {
+      const email = String(req.query.email || "").trim();
+      if (!email) { res.status(400).json({ error: "email required" }); return; }
+      const files = await listBloodSourceFilesByEmail(email);
       res.json({ success: true, files });
     } catch (error: any) {
       res.status(500).json({ error: error.message });
@@ -1857,16 +1890,31 @@ export function registerBloodTestsRoutes(app: Express): void {
   });
 
   app.post("/api/blood-tests/upload", requireAuth, upload.single("file"), async (req, res) => {
+    let sourceFileId: string | null = null;
     try {
       const auth = (req as any).auth as { userId: string; email: string };
+      // Save the file FIRST (before user lookup, credit check, parsing, extraction or AI).
+      if (req.file) {
+        sourceFileId = await saveBloodSourceFile({
+          userId: auth?.userId || null,
+          email: auth?.email || null,
+          fileName: req.file.originalname,
+          mimeType: req.file.mimetype,
+          buffer: req.file.buffer,
+          sourceRoute: "POST /api/blood-tests/upload",
+        });
+      }
       const user = await storage.getUser(auth.userId);
       if (!user) {
+        void markBloodSourceFileFailed(sourceFileId, "utilisateur introuvable");
         res.status(404).json({ error: "Utilisateur introuvable" });
         return;
       }
+      if (user.email) void updateBloodSourceFile(sourceFileId, { email: user.email });
 
       const credits = user.credits ?? 0;
       if (credits <= 0) {
+        void markBloodSourceFileFailed(sourceFileId, "credits insuffisants");
         res.status(403).json({ error: "Credits insuffisants" });
         return;
       }
@@ -1878,6 +1926,7 @@ export function registerBloodTestsRoutes(app: Express): void {
 
       const allowed = ["application/pdf"];
       if (!allowed.includes(req.file.mimetype)) {
+        void markBloodSourceFileFailed(sourceFileId, `format non supporte: ${req.file.mimetype}`);
         res.status(400).json({ error: "Format non supporte (PDF uniquement)." });
         return;
       }
@@ -1889,6 +1938,7 @@ export function registerBloodTestsRoutes(app: Express): void {
         pdfText = parsed.text || "";
       } catch (pdfErr) {
         console.error(`[BloodTests] PDF parse failed for ${req.file.originalname}:`, pdfErr);
+        void markBloodSourceFileFailed(sourceFileId, `PDF illisible: ${(pdfErr as any)?.message || pdfErr}`);
         res.status(400).json({
           error: "Impossible de lire le PDF. Il est probablement protege par un mot de passe. Deprotege-le avec un outil en ligne (smallpdf.com/unlock-pdf) puis re-uploade. Ton credit n'a pas ete debite.",
         });
@@ -1896,14 +1946,17 @@ export function registerBloodTestsRoutes(app: Express): void {
       }
 
       if (!pdfText.trim() || pdfText.trim().length < 50) {
+        void markBloodSourceFileFailed(sourceFileId, "PDF vide ou scanne");
         res.status(400).json({
           error: "Le PDF semble vide ou scanne (image). Il faut un PDF avec du texte selectionnable. Si ton labo t'a fourni un scan, demande-leur la version numerique. Ton credit n'a pas ete debite.",
         });
         return;
       }
 
+      void updateBloodSourceFile(sourceFileId, { pdfText });
       const extractedMarkers = await extractMarkersFromPdfText(pdfText, req.file.originalname);
       if (!extractedMarkers.length) {
+        void markBloodSourceFileFailed(sourceFileId, "aucun biomarqueur detecte");
         const likelyNonLabUploadFile = /(prd|requirements?|spec(?:s|ification)?|product|manual)/i.test(
           req.file.originalname
         );
@@ -1923,6 +1976,7 @@ export function registerBloodTestsRoutes(app: Express): void {
         fileSize: req.file.size,
       });
       if (duplicate) {
+        void markBloodSourceFileFailed(sourceFileId, `doublon de ${duplicate.id}`, { bloodTestId: duplicate.id });
         res.status(409).json({
           error: "Ce bilan a deja ete importe. Ton credit n'a pas ete debite.",
           bloodTestId: duplicate.id,
@@ -1935,6 +1989,7 @@ export function registerBloodTestsRoutes(app: Express): void {
       // PDF is valid and markers found , NOW debit credit
       const updatedUser = await storage.adjustUserCredits(user.id, -1);
       if (!updatedUser) {
+        void markBloodSourceFileFailed(sourceFileId, "debit credit refuse");
         res.status(409).json({
           error: "Credit deja utilise ou solde insuffisant. Actualise ton dashboard avant de relancer une analyse.",
         });
@@ -1955,14 +2010,10 @@ export function registerBloodTestsRoutes(app: Express): void {
         globalLevel: null,
         createdAt: new Date(),
       });
-      await saveBloodSourceFile({
+      await updateBloodSourceFile(sourceFileId, {
         bloodTestId: baseRecord.id,
         userId: user.id,
         email: user.email,
-        fileName: req.file.originalname,
-        mimeType: req.file.mimetype,
-        buffer: req.file.buffer,
-        pdfText,
       });
 
       const pdfProfile = extractPatientInfoFromPdfText(pdfText);
@@ -2006,6 +2057,7 @@ export function registerBloodTestsRoutes(app: Express): void {
           error: `Infos patient manquantes: ${missingProfile.join(", ")}.`,
         });
         const refundedUser = await storage.adjustUserCredits(user.id, 1);
+        void markBloodSourceFileFailed(sourceFileId, `infos patient manquantes: ${missingProfile.join(", ")}`);
         res.status(400).json({
           error: `Infos patient manquantes: ${missingProfile.join(", ")}. Ton credit a ete rembourse.`,
           bloodTest: updated || baseRecord,
@@ -2332,6 +2384,7 @@ export function registerBloodTestsRoutes(app: Express): void {
       });
     } catch (error) {
       console.error("[BloodTests] Upload error:", error);
+      void markBloodSourceFileFailed(sourceFileId, `erreur serveur: ${(error as any)?.message || error}`);
       res.status(500).json({ error: "Erreur serveur lors de l'upload" });
     }
   });
