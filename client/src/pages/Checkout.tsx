@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { useLocation } from "wouter";
+import { usePaymentConfig } from "@/hooks/use-payment-config";
 import { trackBeginCheckout, trackAddPaymentInfo, trackPurchase, trackDiscoveryScanLead, trackDiscoveryFunnelStep, getMetaAttribution } from "@/lib/analytics";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -359,7 +360,10 @@ export default function Checkout() {
   const [validatedPromo, setValidatedPromo] = useState<{ code: string; discount: number } | null>(null);
   const [promoError, setPromoError] = useState<string | null>(null);
   const [cgvAccepted, setCgvAccepted] = useState(false);
-  const [paymentRail, setPaymentRail] = useState<PaymentRail>("card");
+  const [selectedPaymentRail, setPaymentRail] = useState<PaymentRail>("card");
+  // Klarna n'existe que côté Stripe : en mode Whop (ou config inconnue), seule la carte reste.
+  const { klarnaAvailable } = usePaymentConfig();
+  const paymentRail: PaymentRail = klarnaAvailable ? selectedPaymentRail : "card";
 
   useEffect(() => {
     const savedEmail = localStorage.getItem("neurocore_email");
@@ -728,7 +732,7 @@ const STRIPE_PRICE_IDS: Record<Exclude<PlanId, "gratuit">, string> = {
                   <CreditCard className="h-4 w-4 text-primary" />
                   <span className="text-sm font-medium">Moyen de paiement</span>
                 </div>
-                <div className="grid grid-cols-2 gap-2">
+                <div className={`grid ${klarnaAvailable ? "grid-cols-2" : "grid-cols-1"} gap-2`}>
                   <button
                     type="button"
                     onClick={() => setPaymentRail("card")}
@@ -742,18 +746,20 @@ const STRIPE_PRICE_IDS: Record<Exclude<PlanId, "gratuit">, string> = {
                     <CreditCard className="h-4 w-4" />
                     Carte
                   </button>
-                  <button
-                    type="button"
-                    onClick={() => setPaymentRail("klarna")}
-                    className={`rounded-md border px-4 py-3 text-sm font-semibold transition-colors ${
-                      paymentRail === "klarna"
-                        ? "border-primary bg-primary/10 text-primary ring-1 ring-primary"
-                        : "border-border bg-background text-muted-foreground hover:border-primary/50"
-                    }`}
-                    aria-pressed={paymentRail === "klarna"}
-                  >
-                    Klarna
-                  </button>
+                  {klarnaAvailable && (
+                    <button
+                      type="button"
+                      onClick={() => setPaymentRail("klarna")}
+                      className={`rounded-md border px-4 py-3 text-sm font-semibold transition-colors ${
+                        paymentRail === "klarna"
+                          ? "border-primary bg-primary/10 text-primary ring-1 ring-primary"
+                          : "border-border bg-background text-muted-foreground hover:border-primary/50"
+                      }`}
+                      aria-pressed={paymentRail === "klarna"}
+                    >
+                      Klarna
+                    </button>
+                  )}
                 </div>
               </CardContent>
             </Card>

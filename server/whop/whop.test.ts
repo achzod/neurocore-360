@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { readWhopConfig, isWhopPaymentProvider, missingWhopConfig } from "./config";
+import { readWhopConfig, isWhopPaymentProvider, missingWhopConfig, getPublicPaymentConfig } from "./config";
 import { buildWhopCheckoutBody, ensureEurOnlyVariant, whopAmountToCents, type WhopFetch } from "./client";
 import { buildWhopRedirectUrl, startWhopCheckout } from "./checkout";
 import { isWhopCheckoutRef, resetWhopCheckoutRefsTableCache } from "./checkoutRefs";
@@ -291,4 +291,22 @@ test("events are routed to the shared handlers; refund and dispute payloads are 
   assert.deepEqual(readWhopRefund({ id: "rf_2", payment_id: "pay_9", amount: { amount: "12.50", currency: "eur" }, status: "succeeded" }).amountCents, 1250);
   assert.equal(readWhopRefund({ id: "rf_2", payment: { id: "pay_9", metadata: { order_id: "o1" } } }).paymentMetadata.order_id, "o1");
   assert.equal(readWhopDispute({ id: "d", payment: { id: "pay_7" }, evidence_due_at: "2026-12-20" }).paymentId, "pay_7");
+});
+
+test("Klarna is only offered to the front when Stripe is the provider", async () => {
+  assert.deepEqual(getPublicPaymentConfig({}), { provider: "stripe", klarna: true });
+  assert.deepEqual(getPublicPaymentConfig({ PAYMENT_PROVIDER: "stripe" }), { provider: "stripe", klarna: true });
+  assert.deepEqual(getPublicPaymentConfig({ PAYMENT_PROVIDER: " Whop " }), { provider: "whop", klarna: false });
+
+  const { readFileSync } = await import("node:fs");
+  const { resolve } = await import("node:path");
+  const root = resolve(process.cwd(), "client/src/pages");
+  for (const page of ["Checkout.tsx", "BloodAnalysisStart.tsx", "PeptidesEnginePage.tsx"]) {
+    const src = readFileSync(resolve(root, page), "utf8");
+    assert.match(src, /usePaymentConfig\(\)/, `${page} reads the payment config`);
+    assert.match(src, /const paymentRail: PaymentRail = klarnaAvailable \? selectedPaymentRail : "card";/, `${page} falls back to card`);
+    assert.match(src, /\{klarnaAvailable && \(\s*<button[\s\S]*?Klarna\s*<\/button>\s*\)\}/, `${page} renders the Klarna button only when available`);
+  }
+  const routes = readFileSync(resolve(process.cwd(), "server/routes.ts"), "utf8");
+  assert.match(routes, /app\.get\("\/api\/config\/payment"/);
 });

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useLocation } from "wouter";
+import { usePaymentConfig } from "@/hooks/use-payment-config";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Header } from "@/components/Header";
@@ -18,7 +19,10 @@ export default function BloodAnalysisStart() {
   const [email, setEmail] = useState("");
   const [promoCode, setPromoCode] = useState("");
   const [checkoutLoading, setCheckoutLoading] = useState(false);
-  const [paymentRail, setPaymentRail] = useState<PaymentRail>("card");
+  const [selectedPaymentRail, setPaymentRail] = useState<PaymentRail>("card");
+  // Klarna n'existe que côté Stripe : en mode Whop (ou config inconnue), seule la carte reste.
+  const { klarnaAvailable } = usePaymentConfig();
+  const paymentRail: PaymentRail = klarnaAvailable ? selectedPaymentRail : "card";
   const [healthConsent, setHealthConsent] = useState(false);
 
   useEffect(() => {
@@ -208,7 +212,7 @@ export default function BloodAnalysisStart() {
             <p className="text-sm text-red-400 text-center">{confirmError}</p>
           )}
 
-          <div className="grid grid-cols-2 gap-2">
+          <div className={`grid ${klarnaAvailable ? "grid-cols-2" : "grid-cols-1"} gap-2`}>
             <button
               type="button"
               onClick={() => setPaymentRail("card")}
@@ -221,18 +225,20 @@ export default function BloodAnalysisStart() {
             >
               Carte
             </button>
-            <button
-              type="button"
-              onClick={() => setPaymentRail("klarna")}
-              className={`rounded-lg border px-4 py-3 text-sm font-semibold transition-colors ${
-                paymentRail === "klarna"
-                  ? "border-blue-500 bg-blue-500/15 text-white"
-                  : "border-white/10 bg-white/5 text-white/50 hover:border-white/30"
-              }`}
-              aria-pressed={paymentRail === "klarna"}
-            >
-              Klarna
-            </button>
+            {klarnaAvailable && (
+              <button
+                type="button"
+                onClick={() => setPaymentRail("klarna")}
+                className={`rounded-lg border px-4 py-3 text-sm font-semibold transition-colors ${
+                  paymentRail === "klarna"
+                    ? "border-blue-500 bg-blue-500/15 text-white"
+                    : "border-white/10 bg-white/5 text-white/50 hover:border-white/30"
+                }`}
+                aria-pressed={paymentRail === "klarna"}
+              >
+                Klarna
+              </button>
+            )}
           </div>
 
           {/* CTA */}
