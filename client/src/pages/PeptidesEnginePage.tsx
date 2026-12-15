@@ -618,7 +618,7 @@ function CheckoutCard({
       {/* Trust line */}
       <p className="text-center text-xs text-white/30 flex items-center justify-center gap-1">
         <Lock className="h-3 w-3" aria-hidden="true" />
-        Paiement 100% sécurisé par Stripe
+        Paiement sécurisé par Whop
       </p>
     </div>
   );

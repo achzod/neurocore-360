@@ -599,7 +599,7 @@ export default function FormCheck() {
           <div className="mt-8 flex flex-col items-center gap-3 text-center text-sm text-white/60">
             <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
               <span className="flex items-center gap-1.5">
-                <Lock className="h-3.5 w-3.5" style={{ color: ACCENT }} /> Paiement sécurisé par Stripe
+                <Lock className="h-3.5 w-3.5" style={{ color: ACCENT }} /> Paiement sécurisé par Whop
               </span>
               <span className="flex items-center gap-1.5">
                 <MailCheck className="h-3.5 w-3.5" style={{ color: ACCENT }} /> Sans compte
