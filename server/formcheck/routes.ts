@@ -12,6 +12,11 @@ import { verifyFormcheckAccessToken, getAuthPayload } from "../auth";
 import { createRateLimiter } from "../middleware/rateLimit";
 import { createCheckoutSessionWithPaymentMethodFallback } from "../stripeCheckoutPaymentMethods";
 import { isStripeCheckoutPaid } from "../stripePurchaseTracking";
+import { isWhopPaymentProvider } from "../whop/config";
+import { startWhopCheckout } from "../whop/checkout";
+import { isWhopCheckoutRef } from "../whop/checkoutRefs";
+import { resolveWhopReturnSession } from "../whop/returnSession";
+import { checkoutChannelLabel } from "../whop/checkoutSession";
 import {
   buildFormcheckLineItem,
   FORMCHECK_MAX_BYTES,
@@ -38,6 +43,11 @@ export function getFormcheckBaseUrl(): string {
   const raw = process.env.PUBLIC_BASE_URL || process.env.APP_URL || process.env.RENDER_EXTERNAL_URL
     || (process.env.NODE_ENV === "production" ? "https://apexlabs.achzodcoaching.com" : `http://localhost:${process.env.PORT || 5000}`);
   return raw.replace(/\/+$/, "");
+}
+
+async function dbPool() {
+  const { pool } = await import("../db");
+  return pool;
 }
 
 async function stripeClient(): Promise<Stripe> {
@@ -105,7 +115,7 @@ export async function fulfillFormcheckCheckoutSession(session: Stripe.Checkout.S
         orderId: orderNumber,
         orderNumber,
         stripeSessionId: session.id,
-        channel: `Stripe${sent ? "" : " (email d'accès NON envoyé)"}`,
+        channel: `${checkoutChannelLabel(session)}${sent ? "" : " (email d'accès NON envoyé)"}`,
       });
       await sendPurchaseTransactionalEmail({ to: getFormcheckAdminEmail(), ...admin, emailType: "sendPurchaseAdminNotification", metadata: { stripeSessionId: session.id, pack: pack.id } });
     } catch (adminError: any) {
@@ -194,6 +204,19 @@ export function registerFormcheckRoutes(app: Express) {
       if (!EMAIL_RE.test(email)) return res.status(400).json({ error: "INVALID_EMAIL", message: "Indique une adresse email valide : c'est là que tu recevras ton lien et tes rapports." });
       const base = getFormcheckBaseUrl();
       const metadata = { planType: FORMCHECK_PLAN_TYPE, formcheckPack: pack.id, email };
+      if (isWhopPaymentProvider()) {
+        // Whop : variante en ligne au prix du pack ; retour sur la même page avec la référence wr_….
+        const whop = await startWhopCheckout(await dbPool(), {
+          planType: FORMCHECK_PLAN_TYPE,
+          email,
+          title: `FormCheck : ${pack.label}`,
+          amountCents: pack.amountCents,
+          offerKey: "FORMCHECK",
+          redirectUrlTemplate: `${base}/formcheck/upload?session_id={CHECKOUT_SESSION_ID}`,
+          metadata: { formcheckPack: pack.id },
+        });
+        return res.json({ url: whop.url });
+      }
       const session = await createCheckoutSessionWithPaymentMethodFallback(
         await stripeClient(),
         {
@@ -220,6 +243,17 @@ export function registerFormcheckRoutes(app: Express) {
   app.get("/api/formcheck/session/:sessionId", async (req, res) => {
     try {
       const sessionId = String(req.params.sessionId || "");
+      if (isWhopCheckoutRef(sessionId)) {
+        // Retour Whop : le paiement est relu chez Whop, jamais déduit de l'URL.
+        const resolved = await resolveWhopReturnSession(await dbPool(), sessionId);
+        if (resolved.kind === "unknown_ref") return res.status(404).json({ error: "INVALID_SESSION" });
+        if (resolved.ref.planType !== FORMCHECK_PLAN_TYPE) return res.status(404).json({ error: "NOT_FORMCHECK" });
+        if (resolved.kind === "pending") return res.status(202).json({ status: "pending", message: "Paiement en cours de confirmation." });
+        const fulfilled = await fulfillFormcheckCheckoutSession(resolved.session as any);
+        const email = fulfilled?.email || "";
+        const balance = await store.getFormcheckBalance(email);
+        return res.json({ status: "paid", email, token: formcheckLinks(getFormcheckBaseUrl(), email).token, balance });
+      }
       if (!/^cs_(test|live)_[A-Za-z0-9]+$/.test(sessionId)) return res.status(400).json({ error: "INVALID_SESSION" });
       const session = await (await stripeClient()).checkout.sessions.retrieve(sessionId);
       if (!isFormcheckCheckoutSession(session as any)) return res.status(404).json({ error: "NOT_FORMCHECK" });

@@ -667,7 +667,7 @@ export default function Dashboard() {
           if (response.status === 202) {
             setCheckoutSuccess({
               title: "Paiement en attente",
-              message: "Ton moyen de paiement n'a pas encore confirmé le règlement. Dès confirmation par Stripe, ta commande sera activée et tu recevras un email. Aucun nouvel achat n'est nécessaire.",
+              message: "Ton moyen de paiement n'a pas encore confirmé le règlement. Dès confirmation du paiement, ta commande sera activée et tu recevras un email. Aucun nouvel achat n'est nécessaire.",
               cta: { label: "Retour au tableau de bord", href: "/dashboard" },
             });
             return;

@@ -19,7 +19,8 @@ export default function GuidePeptidesMerci() {
 
   useEffect(() => {
     const sessionId = new URLSearchParams(window.location.search).get("session_id") || "";
-    if (!/^cs_(test|live)_[A-Za-z0-9]+$/.test(sessionId)) {
+    // cs_… = retour Stripe, wr_… = référence de retour Whop.
+    if (!/^cs_(test|live)_[A-Za-z0-9]+$/.test(sessionId) && !/^wr_[a-f0-9]{36}$/.test(sessionId)) {
       setState({ kind: "error", message: "Je ne retrouve pas ton paiement sur cette page. Ton lien de téléchargement arrive par email." });
       return;
     }

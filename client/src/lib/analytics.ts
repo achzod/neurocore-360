@@ -422,7 +422,7 @@ export function getMetaAttribution(): {
 // Build a deterministic event_id for a Stripe/PayPal Purchase. Must match the
 // server's event_id in the CAPI call so Meta dedups the client Pixel event and
 // the server CAPI event into a single Purchase.
-export function buildPurchaseEventId(provider: 'stripe' | 'paypal', externalId: string): string {
+export function buildPurchaseEventId(provider: 'stripe' | 'paypal' | 'whop', externalId: string): string {
   return `${provider}_${externalId}`;
 }
 
@@ -433,7 +433,7 @@ export function trackPurchase(
   itemName: string,
   price: number,
   currency = 'EUR',
-  opts?: { provider?: 'stripe' | 'paypal' }
+  opts?: { provider?: 'stripe' | 'paypal' | 'whop' }
 ) {
   const provider = opts?.provider ?? 'stripe';
   const eventId = buildPurchaseEventId(provider, transactionId);
@@ -476,6 +476,8 @@ export type VerifiedStripePurchase = {
   itemName: string;
   value: number;
   currency: string;
+  /** Absent = Stripe. "whop" : transactionId = id de paiement Whop (pay_…), event_id CAPI = whop_<pay_…>. */
+  provider?: 'stripe' | 'whop';
 };
 
 // A Stripe return can be revisited or retried. Count each verified session once
@@ -486,14 +488,16 @@ export function trackVerifiedStripePurchase(purchase: VerifiedStripePurchase | n
     // GA4/Ads purchase goes out for every buyer (Consent Mode v2 strips
     // identifiers without consent); the Meta Pixel part of trackPurchase stays
     // consent-gated inside fbq().
-    if (!purchase.transactionId.startsWith('cs_') ||
+    const provider = purchase.provider === 'whop' ? 'whop' : 'stripe';
+    const expectedPrefix = provider === 'whop' ? 'pay_' : 'cs_';
+    if (!purchase.transactionId.startsWith(expectedPrefix) ||
         !purchase.itemId || !purchase.itemName ||
         !Number.isFinite(purchase.value) || purchase.value <= 0 ||
         !/^[A-Z]{3}$/.test(purchase.currency)) return false;
     const key = `stripe_purchase_tracked_${purchase.transactionId}`;
     if (window.sessionStorage.getItem(key)) return false;
     trackPurchase(purchase.transactionId, purchase.itemId, purchase.itemName,
-      purchase.value, purchase.currency, { provider: 'stripe' });
+      purchase.value, purchase.currency, { provider });
     window.sessionStorage.setItem(key, '1');
     return true;
   } catch {

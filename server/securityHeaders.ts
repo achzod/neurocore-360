@@ -56,7 +56,7 @@ const CSP_DIRECTIVES: Record<string, string[]> = {
     "https://www.youtube-nocookie.com",
     "https://www.facebook.com",
   ],
-  "form-action": ["'self'", "https://checkout.stripe.com"],
+  "form-action": ["'self'", "https://checkout.stripe.com", "https://whop.com"],
   "frame-ancestors": ["'self'"],
   "base-uri": ["'self'"],
   "object-src": ["'none'"],

@@ -42,7 +42,7 @@ export default function BloodAnalysisStart() {
             navigate("/auth/login?next=/blood-dashboard&paid=true");
             return;
           }
-          setConfirmError(data?.error || "Erreur de confirmation Stripe.");
+          setConfirmError(data?.error || "Erreur de confirmation du paiement.");
         } catch {
           setConfirmError("Erreur de confirmation du paiement.");
         } finally {

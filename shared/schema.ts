@@ -484,6 +484,14 @@ export interface Order {
   stripePaymentIntentId: string | null;
   stripeCustomerId: string | null;
   paypalOrderId: string | null;
+  /** "stripe" (historique), "paypal" ou "whop". Absent sur les anciennes lignes = Stripe/PayPal selon les colonnes. */
+  paymentProvider?: string | null;
+  /** Whop : id de la checkout configuration (`ch_…`). */
+  providerCheckoutId?: string | null;
+  /** Whop : id du paiement (`pay_…`). */
+  providerPaymentId?: string | null;
+  /** Whop : id du dernier remboursement (`rf_…`) ou du paiement remboursé. */
+  providerRefundId?: string | null;
   status: OrderStatusEnum;
   refundAmountCents: number;
   refundReason: string | null;
@@ -513,6 +521,8 @@ export interface CreateOrderInput {
   finalAmountCents?: number;
   stripeCheckoutSessionId?: string | null;
   paypalOrderId?: string | null;
+  paymentProvider?: string | null;
+  providerCheckoutId?: string | null;
   ipAddress?: string | null;
   userAgent?: string | null;
   metadata?: Record<string, unknown> | null;
