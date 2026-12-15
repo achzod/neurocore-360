@@ -25,6 +25,8 @@ export interface WhopConfig {
   disabledPaymentMethods: string[];
   /** Types explicitement activés (ex. klarna, scalapay, splitit) ; vide = défauts Whop + financement approuvé. */
   enabledPaymentMethods: string[];
+  /** Traitement TVA de la variante en ligne (null = réglage du compte Whop). Défaut inclusive : prix affichés TTC. */
+  taxType: "inclusive" | "exclusive" | "unspecified" | null;
 }
 
 type Env = Record<string, string | undefined>;
@@ -36,6 +38,12 @@ function list(value: string | undefined, fallback: string[]): string[] {
 
 export function isWhopPaymentProvider(env: Env = process.env): boolean {
   return String(env.PAYMENT_PROVIDER || "stripe").trim().toLowerCase() === "whop";
+}
+
+function whopTaxType(value: string | undefined): WhopConfig["taxType"] {
+  const v = String(value || "inclusive").trim().toLowerCase();
+  if (v === "account" || v === "default") return null;
+  return v === "exclusive" || v === "unspecified" ? v : "inclusive";
 }
 
 export function readWhopConfig(env: Env = process.env): WhopConfig {
@@ -51,6 +59,8 @@ export function readWhopConfig(env: Env = process.env): WhopConfig {
     baseUrl: environment === "sandbox" ? "https://sandbox-api.whop.com/api/v1" : "https://api.whop.com/api/v1",
     disabledPaymentMethods: list(env.WHOP_DISABLED_PAYMENT_METHODS, ["paypal", "paypal_express"]),
     enabledPaymentMethods: list(env.WHOP_ENABLED_PAYMENT_METHODS, []),
+    // Sans cela, Whop ajoute la TVA par-dessus le prix (compte « exclusive » par défaut, vu en sandbox le 15/12/2026).
+    taxType: whopTaxType(env.WHOP_TAX_TYPE),
   };
 }
 

@@ -166,6 +166,7 @@ export function buildWhopCheckoutBody(input: CreateWhopCheckoutInput, config: Wh
       ...(input.description ? { description: String(input.description).slice(0, 1000) } : {}),
       visibility: "hidden",
       unlimited_stock: true,
+      ...(config.taxType ? { override_tax_type: config.taxType } : {}),
     },
     metadata: sanitizeWhopMetadata(input.metadata),
     redirect_url: input.redirectUrl,
