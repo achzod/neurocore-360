@@ -42,6 +42,15 @@ export function isWhopPaymentProvider(env: Env = process.env): boolean {
   return String(env.PAYMENT_PROVIDER || "stripe").trim().toLowerCase() === "whop";
 }
 
+/**
+ * Config de paiement exposée au front (GET /api/config/payment), sans secret.
+ * Klarna n'est proposé que par le checkout Stripe : masqué quand Whop est actif.
+ */
+export function getPublicPaymentConfig(env: Env = process.env): { provider: "stripe" | "whop"; klarna: boolean } {
+  const whop = isWhopPaymentProvider(env);
+  return { provider: whop ? "whop" : "stripe", klarna: !whop };
+}
+
 function whopTaxType(value: string | undefined): WhopConfig["taxType"] {
   const v = String(value || "inclusive").trim().toLowerCase();
   if (v === "account" || v === "default") return null;

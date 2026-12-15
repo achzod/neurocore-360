@@ -14,7 +14,7 @@ import { z } from "zod";
 import { getStripeKlarnaClient, getUncachableStripeClient, getStripePublishableKey } from "./stripeClient";
 import { createCheckoutSessionWithPaymentMethodFallback } from "./stripeCheckoutPaymentMethods";
 import { createProductCheckoutLineItem, usesInlineCheckoutLineItem } from "./stripeCheckoutProducts";
-import { isWhopPaymentProvider, missingWhopConfig, readWhopConfig } from "./whop/config";
+import { getPublicPaymentConfig, isWhopPaymentProvider, missingWhopConfig, readWhopConfig } from "./whop/config";
 import { deleteWhopCheckoutConfiguration, getWhopPayment, refundWhopPayment, whopAmountToCents } from "./whop/client";
 import { startWhopCheckout } from "./whop/checkout";
 import { getWhopCheckoutRef, getWhopCheckoutRefByCheckoutId, isWhopCheckoutRef, markWhopCheckoutRefPaid } from "./whop/checkoutRefs";
@@ -4474,6 +4474,13 @@ export async function registerRoutes(
       console.error("[User Receipt] Error:", error);
       res.status(500).json({ error: "Erreur serveur" });
     }
+  });
+
+  // Config de paiement publique pour le front : Klarna n'existe que dans le checkout
+  // Stripe ; en PAYMENT_PROVIDER=whop, le sélecteur n'affiche que la carte.
+  app.get("/api/config/payment", (_req, res) => {
+    res.setHeader("Cache-Control", "no-store");
+    res.json(getPublicPaymentConfig());
   });
 
   app.get("/api/config/delivery-mode", async (req, res) => {

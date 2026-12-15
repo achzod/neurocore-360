@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from "react";
 import { useLocation } from "wouter";
+import { usePaymentConfig } from "@/hooks/use-payment-config";
 import { motion, AnimatePresence } from "framer-motion";
 import { useMutation } from "@tanstack/react-query";
 import {
@@ -349,6 +350,7 @@ function CheckoutCard({
   onProfileConfirmedChange,
   paymentRail,
   onPaymentRailChange,
+  klarnaAvailable,
   tier,
   onTierChange,
 }: {
@@ -363,6 +365,7 @@ function CheckoutCard({
   onProfileConfirmedChange: (v: boolean) => void;
   paymentRail: PaymentRail;
   onPaymentRailChange: (v: PaymentRail) => void;
+  klarnaAvailable: boolean;
   tier: PeptidesTier;
   onTierChange: (t: PeptidesTier) => void;
 }) {
@@ -478,7 +481,7 @@ function CheckoutCard({
       )}
 
       {!safetyCheck.blocked && (
-        <div className="grid grid-cols-2 gap-2">
+        <div className={`grid ${klarnaAvailable ? "grid-cols-2" : "grid-cols-1"} gap-2`}>
           <button
             type="button"
             onClick={() => onPaymentRailChange("card")}
@@ -491,18 +494,20 @@ function CheckoutCard({
           >
             Carte
           </button>
-          <button
-            type="button"
-            onClick={() => onPaymentRailChange("klarna")}
-            className={`rounded-lg border px-4 py-3 text-sm font-semibold transition-colors ${
-              paymentRail === "klarna"
-                ? "border-amber-500 bg-amber-500/10 text-amber-400"
-                : "border-white/10 bg-white/5 text-white/50 hover:border-white/30"
-            }`}
-            aria-pressed={paymentRail === "klarna"}
-          >
-            Klarna
-          </button>
+          {klarnaAvailable && (
+            <button
+              type="button"
+              onClick={() => onPaymentRailChange("klarna")}
+              className={`rounded-lg border px-4 py-3 text-sm font-semibold transition-colors ${
+                paymentRail === "klarna"
+                  ? "border-amber-500 bg-amber-500/10 text-amber-400"
+                  : "border-white/10 bg-white/5 text-white/50 hover:border-white/30"
+              }`}
+              aria-pressed={paymentRail === "klarna"}
+            >
+              Klarna
+            </button>
+          )}
         </div>
       )}
 
@@ -636,7 +641,10 @@ export default function PeptidesEnginePage() {
   const [promoCode, setPromoCode] = useState("");
   const [acceptedTerms, setAcceptedTerms] = useState(false);
   const [profileConfirmed, setProfileConfirmed] = useState(false);
-  const [paymentRail, setPaymentRail] = useState<PaymentRail>("card");
+  const [selectedPaymentRail, setPaymentRail] = useState<PaymentRail>("card");
+  // Klarna n'existe que côté Stripe : en mode Whop (ou config inconnue), seule la carte reste.
+  const { klarnaAvailable } = usePaymentConfig();
+  const paymentRail: PaymentRail = klarnaAvailable ? selectedPaymentRail : "card";
   const [previewToken] = useState(() => {
     if (typeof window === "undefined") return "";
     const fragmentToken = new URLSearchParams(window.location.hash.replace(/^#/, "")).get("preview_token");
@@ -1248,6 +1256,7 @@ export default function PeptidesEnginePage() {
                 onProfileConfirmedChange={setProfileConfirmed}
                 paymentRail={paymentRail}
                 onPaymentRailChange={setPaymentRail}
+                klarnaAvailable={klarnaAvailable}
                 tier={tier}
                 onTierChange={(nextTier) => {
                   setTier(nextTier);
