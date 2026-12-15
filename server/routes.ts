@@ -14,6 +14,22 @@ import { z } from "zod";
 import { getStripeKlarnaClient, getUncachableStripeClient, getStripePublishableKey } from "./stripeClient";
 import { createCheckoutSessionWithPaymentMethodFallback } from "./stripeCheckoutPaymentMethods";
 import { createProductCheckoutLineItem, usesInlineCheckoutLineItem } from "./stripeCheckoutProducts";
+import { isWhopPaymentProvider, missingWhopConfig, readWhopConfig } from "./whop/config";
+import { deleteWhopCheckoutConfiguration, getWhopPayment, refundWhopPayment, whopAmountToCents } from "./whop/client";
+import { startWhopCheckout } from "./whop/checkout";
+import { getWhopCheckoutRef, getWhopCheckoutRefByCheckoutId, isWhopCheckoutRef, markWhopCheckoutRefPaid } from "./whop/checkoutRefs";
+import { checkoutChannelLabel, checkoutSessionAmountMatches, isWhopCheckoutSession, whopPaymentToCheckoutSession } from "./whop/checkoutSession";
+import { resolveWhopReturnSession } from "./whop/returnSession";
+import { dispatchWhopEvent, isLostDisputeStatus, type WhopEventHandlers } from "./whop/events";
+import {
+  claimWebhookEvent,
+  listFailedWebhookEvents,
+  markWebhookEventFailed,
+  markWebhookEventProcessed,
+  verifyWhopWebhook,
+  WhopWebhookVerificationError,
+  type WhopWebhookEvent,
+} from "./whop/webhook";
 import { validatePeptidesEngineResponses, validatePeptidesProfileConfirmation } from "./peptidesEngineQuestionnaire";
 import { isLikelyDeliverableEmail, suggestedEmailCorrection } from "@shared/emailAddressPolicy";
 import { recommendDiscoveryOfferForReport } from "@shared/discoveryOfferRecommendation";
@@ -5536,6 +5552,8 @@ export async function registerRoutes(
       const paymentRail = planType === "PEPTIDES_ENGINE" && req.body?.paymentRail === "klarna"
         ? "klarna"
         : "standard";
+      // PAYMENT_PROVIDER=whop : carte et paiement en plusieurs fois sur Whop (défaut : Stripe, inchangé).
+      const useWhop = isWhopPaymentProvider();
       if (planType === "PEPTIDES_ENGINE" && PEPTIDES_ENGINE_CHECKOUT_PAUSED) {
         rejectPausedPeptidesCheckout(res);
         return;
@@ -5686,7 +5704,10 @@ export async function registerRoutes(
       }
 
       // APEX stays on Stripe AE. Klarna alone uses the Stripe FR rail.
-      const stripe = paymentRail === "klarna"
+      // Whop : un seul compte, pas de rail FR ; aucun client Stripe n'est créé.
+      const stripe: any = useWhop
+        ? null
+        : paymentRail === "klarna"
         ? getStripeKlarnaClient()
         : await getUncachableStripeClient();
 
@@ -5704,8 +5725,8 @@ export async function registerRoutes(
         if (validation.valid) {
           validatedPromoCode = promoCodeNormalized;
 
-          // Create a Stripe coupon dynamically
-          try {
+          // Create a Stripe coupon dynamically (Whop : la remise est déjà dans le prix de la variante en ligne)
+          if (!useWhop) try {
             const couponId = `NEUROCORE_${promoCodeNormalized}_${Date.now()}`;
             // Flash campaign: PEPTIDES100 = exact -100€ off (not %, regardless of DB %).
             // Marc M. 2026-05-11 22:02 incident: PEPTIDES100 applied to an ELITE (79€)
@@ -5846,6 +5867,167 @@ export async function registerRoutes(
       const peptidesTier = planType === "PEPTIDES_ENGINE" ? resolvePeptidesTier(rawTier) : null;
       const peptidesTierCents = peptidesTier ? PEPTIDES_TIER_PRICE_CENTS[peptidesTier] : 0;
 
+      // Commande pending : mêmes montants, consentements et métadonnées pour Stripe et Whop.
+      const paymentMethodLabel = useWhop ? "whop" : "stripe";
+      const createPendingCheckoutOrder = async (link: { stripeCheckoutSessionId?: string | null; paymentProvider?: string | null }) => {
+        const pType = (planType as ProductTypeEnum) || "PREMIUM";
+        // For PEPTIDES_ENGINE the amount depends on the selected tier (Solo
+        // 199 / Coached 299 / Tracked 399). For other product types we still
+        // use the static ProductPriceCents map.
+        const baseCents = pType === "PEPTIDES_ENGINE" && peptidesTier
+          ? PEPTIDES_TIER_PRICE_CENTS[peptidesTier]
+          : (ProductPriceCents[pType] ?? 0);
+        const promoObj = validatedPromoCode ? await storage.getPromoCode(validatedPromoCode) : null;
+        // PEPTIDES100 uses amount_off=10000 cents at Stripe, regardless of stored %.
+        // Guard on planType so the flat -100€ never applies to another product
+        // (Marc M. 2026-05-11 ELITE 0€ incident).
+        // BOOKPEPTIDES99 = flat 9900 cents, same rule (server/peptidesFlatPromos.ts).
+        const discountCents = promoObj
+          ? resolvePromoDiscountCents({ code: validatedPromoCode, planType: pType, baseCents, discountPercent: promoObj.discountPercent })
+          : 0;
+
+        // Persist consent record with server-authoritative timestamp + IP + UA.
+        // This is the legal evidence pack we hand to Stripe/PayPal in a dispute.
+        const peptidesConsentRecord = (planType === "PEPTIDES_ENGINE" && peptidesEngineConsent)
+          ? {
+              accepted: true,
+              version: String(peptidesEngineConsent.version),
+              text: typeof peptidesEngineConsent.text === "string"
+                ? String(peptidesEngineConsent.text).slice(0, 4000)
+                : undefined,
+              clientAcceptedAt: typeof peptidesEngineConsent.clientAcceptedAt === "string"
+                ? peptidesEngineConsent.clientAcceptedAt
+                : undefined,
+              serverAcceptedAt: new Date().toISOString(),
+              ipAddress: (req.headers["x-forwarded-for"] as string)?.split(",")[0]?.trim() || req.ip || null,
+              userAgent: req.headers["user-agent"] || null,
+              paymentMethod: paymentMethodLabel,
+            }
+          : undefined;
+
+        const order = await storage.createOrder({
+          email,
+          productType: pType,
+          amountCents: baseCents,
+          discountCents,
+          promoCode: validatedPromoCode,
+          promoCodeId: promoObj?.id || null,
+          finalAmountCents: Math.max(0, baseCents - discountCents),
+          stripeCheckoutSessionId: link.stripeCheckoutSessionId || null,
+          paymentProvider: link.paymentProvider || null,
+          ipAddress: (req.headers["x-forwarded-for"] as string)?.split(",")[0]?.trim() || req.ip || null,
+          userAgent: req.headers["user-agent"] || null,
+          metadata: {
+            planType,
+            questionnaireResponses: ["PREMIUM", "ELITE", "GRATUIT"].includes(planType) ? responses : undefined,
+            peptidesTier: peptidesTier || undefined,
+            peptidesResponses: planType === "PEPTIDES_ENGINE" ? responses : undefined,
+            peptidesResponsesSha256: planType === "PEPTIDES_ENGINE"
+              ? sealedPeptidesResponsesHash(responses)
+              : undefined,
+            peptidesSourceSealedAt: planType === "PEPTIDES_ENGINE" ? new Date().toISOString() : undefined,
+            peptidesEngineConsent: peptidesConsentRecord,
+            healthDataConsent: planType === "BLOOD_ANALYSIS" ? {
+              accepted: true,
+              version: "blood-health-consent-v1",
+              clientAcceptedAt: typeof healthDataConsent.acceptedAt === "string" ? healthDataConsent.acceptedAt : undefined,
+              serverAcceptedAt: new Date().toISOString(),
+              ipAddress: (req.headers["x-forwarded-for"] as string)?.split(",")[0]?.trim() || req.ip || null,
+              userAgent: req.headers["user-agent"] || null,
+              paymentMethod: paymentMethodLabel,
+            } : undefined,
+            peptidesProfileConfirmation: planType === "PEPTIDES_ENGINE" ? {
+              accepted: true,
+              pep_name: String(responses.pep_name).trim(),
+              pep_age: Number(responses.pep_age),
+              pep_weight: Number(responses.pep_weight),
+              pep_height: Number(responses.pep_height),
+              clientAcceptedAt: typeof peptidesProfileConfirmation?.clientAcceptedAt === "string"
+                ? peptidesProfileConfirmation.clientAcceptedAt
+                : undefined,
+              serverAcceptedAt: new Date().toISOString(),
+            } : undefined,
+            previewLeadId: previewLeadId || undefined,
+            paymentRail,
+          },
+        });
+
+        // Track promo code usage on the order
+        if (validatedPromoCode && promoObj) {
+          await storage.incrementPromoCodeUse(validatedPromoCode);
+          await storage.createPromoCodeUsage({
+            promoCodeId: promoObj.id,
+            promoCode: validatedPromoCode,
+            userId: null,
+            email,
+            orderId: order.id,
+            discountPercent: promoObj.discountPercent,
+            discountAmountCents: discountCents,
+          });
+        }
+        return order;
+      };
+
+      if (useWhop) {
+        // Whop : la commande est créée AVANT le checkout pour que son id parte dans les
+        // métadonnées (order_id) ; le prix de la variante en ligne est le montant final
+        // calculé ici (prix du tier ou du produit, moins la remise validée).
+        let order: any;
+        try {
+          order = await createPendingCheckoutOrder({ paymentProvider: "whop" });
+        } catch (orderErr) {
+          console.error("[Orders] Error creating pending order (Whop):", orderErr);
+          if (planType === "PEPTIDES_ENGINE") throw new Error("PEPTIDES_ORDER_PERSIST_FAILED");
+          throw orderErr;
+        }
+        const tierLabel = peptidesTier ? ` ${peptidesTier.charAt(0).toUpperCase() + peptidesTier.slice(1)}` : "";
+        let whopCheckout: Awaited<ReturnType<typeof startWhopCheckout>>;
+        try {
+          whopCheckout = await startWhopCheckout(pool, {
+            planType,
+            email,
+            title: `${ProductDisplayNames[planType as ProductTypeEnum] || planType}${tierLabel}`,
+            amountCents: order.finalAmountCents,
+            offerKey: planType,
+            orderId: order.id,
+            redirectUrlTemplate: successUrl,
+            metadata: {
+              peptidesTier: peptidesTier || "",
+              promoCode: validatedPromoCode || "",
+              referrer: referrer || "",
+              fbp: (fbp || "").toString().slice(0, 500),
+              fbc: (fbc || "").toString().slice(0, 500),
+              user_agent: (userAgent || req.get("user-agent") || "").toString().slice(0, 500),
+              client_ip: (req.ip || "").toString().slice(0, 45),
+              source_url: (sourceUrl || referrer || "").toString().slice(0, 500),
+              health_consent_version: planType === "BLOOD_ANALYSIS" ? "blood-health-consent-v1" : "",
+            },
+          });
+        } catch (whopErr) {
+          await storage.updateOrder(order.id, { status: "cancelled" }).catch(() => undefined);
+          throw whopErr;
+        }
+        try {
+          await storage.updateOrder(order.id, { providerCheckoutId: whopCheckout.checkoutId });
+        } catch (linkErr) {
+          console.error("[Orders] Failed to link Whop checkout to order:", linkErr);
+          if (planType === "PEPTIDES_ENGINE") {
+            // Même règle que Stripe : jamais de checkout payable sans commande durable reliée.
+            await deleteWhopCheckoutConfiguration(whopCheckout.checkoutId).catch(() => undefined);
+            throw new Error("PEPTIDES_ORDER_PERSIST_FAILED");
+          }
+        }
+        if (previewLeadId) {
+          await recordPeptidesPreviewConversionEvent(previewLeadId, "checkout_created", {
+            tier: peptidesTier || "coached",
+            paymentRail: "whop",
+            checkoutSessionId: whopCheckout.checkoutId,
+          }).catch((error) => console.error("[PeptidesPreview] checkout_created tracking failed", error));
+        }
+        res.json({ sessionId: whopCheckout.checkoutId, url: whopCheckout.url });
+        return;
+      }
+
       const lineItems = peptidesTier
         ? [{
             quantity: 1,
@@ -5905,100 +6087,7 @@ export async function registerRoutes(
 
       // Create pending order
       try {
-        const pType = (planType as ProductTypeEnum) || "PREMIUM";
-        // For PEPTIDES_ENGINE the amount depends on the selected tier (Solo
-        // 199 / Coached 299 / Tracked 399). For other product types we still
-        // use the static ProductPriceCents map.
-        const baseCents = pType === "PEPTIDES_ENGINE" && peptidesTier
-          ? PEPTIDES_TIER_PRICE_CENTS[peptidesTier]
-          : (ProductPriceCents[pType] ?? 0);
-        const promoObj = validatedPromoCode ? await storage.getPromoCode(validatedPromoCode) : null;
-        // PEPTIDES100 uses amount_off=10000 cents at Stripe, regardless of stored %.
-        // Guard on planType so the flat -100€ never applies to another product
-        // (Marc M. 2026-05-11 ELITE 0€ incident).
-        // BOOKPEPTIDES99 = flat 9900 cents, same rule (server/peptidesFlatPromos.ts).
-        const discountCents = promoObj
-          ? resolvePromoDiscountCents({ code: validatedPromoCode, planType: pType, baseCents, discountPercent: promoObj.discountPercent })
-          : 0;
-
-        // Persist consent record with server-authoritative timestamp + IP + UA.
-        // This is the legal evidence pack we hand to Stripe/PayPal in a dispute.
-        const peptidesConsentRecord = (planType === "PEPTIDES_ENGINE" && peptidesEngineConsent)
-          ? {
-              accepted: true,
-              version: String(peptidesEngineConsent.version),
-              text: typeof peptidesEngineConsent.text === "string"
-                ? String(peptidesEngineConsent.text).slice(0, 4000)
-                : undefined,
-              clientAcceptedAt: typeof peptidesEngineConsent.clientAcceptedAt === "string"
-                ? peptidesEngineConsent.clientAcceptedAt
-                : undefined,
-              serverAcceptedAt: new Date().toISOString(),
-              ipAddress: (req.headers["x-forwarded-for"] as string)?.split(",")[0]?.trim() || req.ip || null,
-              userAgent: req.headers["user-agent"] || null,
-              paymentMethod: "stripe" as const,
-            }
-          : undefined;
-
-        const order = await storage.createOrder({
-          email,
-          productType: pType,
-          amountCents: baseCents,
-          discountCents,
-          promoCode: validatedPromoCode,
-          promoCodeId: promoObj?.id || null,
-          finalAmountCents: Math.max(0, baseCents - discountCents),
-          stripeCheckoutSessionId: session.id,
-          ipAddress: (req.headers["x-forwarded-for"] as string)?.split(",")[0]?.trim() || req.ip || null,
-          userAgent: req.headers["user-agent"] || null,
-          metadata: {
-            planType,
-            questionnaireResponses: ["PREMIUM", "ELITE", "GRATUIT"].includes(planType) ? responses : undefined,
-            peptidesTier: peptidesTier || undefined,
-            peptidesResponses: planType === "PEPTIDES_ENGINE" ? responses : undefined,
-            peptidesResponsesSha256: planType === "PEPTIDES_ENGINE"
-              ? sealedPeptidesResponsesHash(responses)
-              : undefined,
-            peptidesSourceSealedAt: planType === "PEPTIDES_ENGINE" ? new Date().toISOString() : undefined,
-            peptidesEngineConsent: peptidesConsentRecord,
-            healthDataConsent: planType === "BLOOD_ANALYSIS" ? {
-              accepted: true,
-              version: "blood-health-consent-v1",
-              clientAcceptedAt: typeof healthDataConsent.acceptedAt === "string" ? healthDataConsent.acceptedAt : undefined,
-              serverAcceptedAt: new Date().toISOString(),
-              ipAddress: (req.headers["x-forwarded-for"] as string)?.split(",")[0]?.trim() || req.ip || null,
-              userAgent: req.headers["user-agent"] || null,
-              paymentMethod: "stripe",
-            } : undefined,
-            peptidesProfileConfirmation: planType === "PEPTIDES_ENGINE" ? {
-              accepted: true,
-              pep_name: String(responses.pep_name).trim(),
-              pep_age: Number(responses.pep_age),
-              pep_weight: Number(responses.pep_weight),
-              pep_height: Number(responses.pep_height),
-              clientAcceptedAt: typeof peptidesProfileConfirmation?.clientAcceptedAt === "string"
-                ? peptidesProfileConfirmation.clientAcceptedAt
-                : undefined,
-              serverAcceptedAt: new Date().toISOString(),
-            } : undefined,
-            previewLeadId: previewLeadId || undefined,
-            paymentRail,
-          },
-        });
-
-        // Track promo code usage on the order
-        if (validatedPromoCode && promoObj) {
-          await storage.incrementPromoCodeUse(validatedPromoCode);
-          await storage.createPromoCodeUsage({
-            promoCodeId: promoObj.id,
-            promoCode: validatedPromoCode,
-            userId: null,
-            email,
-            orderId: order.id,
-            discountPercent: promoObj.discountPercent,
-            discountAmountCents: discountCents,
-          });
-        }
+        await createPendingCheckoutOrder({ stripeCheckoutSessionId: session.id });
       } catch (orderErr) {
         console.error("[Orders] Error creating pending order:", orderErr);
         if (planType === "PEPTIDES_ENGINE") {
@@ -6021,7 +6110,7 @@ export async function registerRoutes(
 
       res.json({ sessionId: session.id, url: session.url });
     } catch (error: any) {
-      console.error("Stripe checkout error:", error);
+      console.error(`${isWhopPaymentProvider() ? "Whop" : "Stripe"} checkout error:`, error);
       res.status(500).json({ error: "Erreur création session" });
     }
   });
@@ -6060,6 +6149,64 @@ export async function registerRoutes(
       if (!isRecoveryLinkValid(sequence, config, new Date())
         || (original.productType === "PEPTIDES_ENGINE" && PEPTIDES_ENGINE_CHECKOUT_PAUSED)) {
         res.redirect(302, `${baseUrl}${plan.cancelPath.replace(/\?cancelled=true$/, "")}`);
+        return;
+      }
+
+      if (isWhopPaymentProvider()) {
+        // Whop : nouvelle commande d'abord (son id part dans les métadonnées), puis
+        // checkout au même montant final ; l'ancien checkout encore ouvert est retiré.
+        let newOrder: any;
+        try {
+          newOrder = await storage.createOrder({
+            email: plan.orderInput.email,
+            productType: plan.orderInput.productType as ProductTypeEnum,
+            amountCents: plan.orderInput.amountCents,
+            discountCents: plan.orderInput.discountCents,
+            finalAmountCents: plan.orderInput.finalAmountCents,
+            promoCode: plan.orderInput.promoCode,
+            promoCodeId: plan.orderInput.promoCodeId,
+            paymentProvider: "whop",
+            ipAddress: (req.headers["x-forwarded-for"] as string)?.split(",")[0]?.trim() || req.ip || null,
+            userAgent: req.headers["user-agent"] || null,
+            metadata: plan.orderInput.metadata,
+          });
+        } catch (orderErr) {
+          console.error("[CheckoutRecovery] order persist failed (Whop):", orderErr);
+          res.redirect(302, `${baseUrl}${plan.cancelPath}`);
+          return;
+        }
+        let whopCheckout: Awaited<ReturnType<typeof startWhopCheckout>>;
+        try {
+          whopCheckout = await startWhopCheckout(pool, {
+            planType: original.productType,
+            email: plan.orderInput.email,
+            title: plan.lineItem.price_data.product_data.name,
+            amountCents: plan.orderInput.finalAmountCents,
+            offerKey: original.productType,
+            orderId: newOrder.id,
+            redirectUrlTemplate: `${baseUrl}${plan.successPath}`,
+            metadata: Object.fromEntries(
+              Object.entries(plan.sessionMetadata).filter(([key]) => !["email", "planType", "payment_rail"].includes(key)),
+            ),
+          });
+          await storage.updateOrder(newOrder.id, { providerCheckoutId: whopCheckout.checkoutId });
+        } catch (whopErr) {
+          console.error("[CheckoutRecovery] Whop checkout failed:", whopErr);
+          await storage.updateOrder(newOrder.id, { status: "cancelled" }).catch(() => undefined);
+          res.redirect(302, `${baseUrl}${plan.cancelPath}`);
+          return;
+        }
+        await markRecoveryCheckoutCreated(pool, sequence.id, newOrder.id).catch(() => undefined);
+        if (original.status === "pending" && original.providerCheckoutId) {
+          await deleteWhopCheckoutConfiguration(original.providerCheckoutId).catch(() => undefined);
+        }
+        if (original.status === "pending" && original.stripeCheckoutSessionId) {
+          const originalStripe = (original.metadata as any)?.paymentRail === "klarna"
+            ? getStripeKlarnaClient()
+            : await getUncachableStripeClient();
+          await originalStripe.checkout.sessions.expire(original.stripeCheckoutSessionId).catch(() => undefined);
+        }
+        res.redirect(303, whopCheckout.url || fallback);
         return;
       }
 
@@ -6570,10 +6717,72 @@ export async function registerRoutes(
     return { success: true, auditId: audit.id, auditType: audit.type };
   }
 
+  // ==================== FOURNISSEUR DE PAIEMENT (Stripe historique / Whop) ====================
+  // Les paiements Whop sont présentés sous la forme d'une session Stripe Checkout
+  // (adaptateur server/whop/checkoutSession.ts : id = ch_…, payment_intent = pay_…,
+  // amount_total en centimes, metadata posées à la création). Les helpers ci-dessous
+  // choisissent la bonne colonne selon le fournisseur ; tout le reste de la livraison
+  // (commande payée, emails, crédits, rapports, CAPI) est commun.
+  const getOrderForCheckoutSession = async (session: any): Promise<any | undefined> => {
+    if (isWhopCheckoutSession(session)) {
+      const byCheckout = session.id ? await storage.getOrderByProviderCheckoutId(session.id) : undefined;
+      if (byCheckout) return byCheckout;
+      const orderId = String(session.metadata?.order_id || "");
+      if (!orderId) return undefined;
+      const byId = await storage.getOrder(orderId);
+      if (byId && byId.paymentProvider === "whop" && (!byId.providerCheckoutId || byId.providerCheckoutId === session.id)) {
+        return byId;
+      }
+      return undefined;
+    }
+    return storage.getOrderByStripeSession(session.id);
+  };
+
+  // Une checkout configuration Whop n'expire pas comme une session Stripe : un paiement
+  // peut arriver après le nettoyage des commandes pending (24 h). On rouvre alors la
+  // commande pour qu'elle suive la livraison normale au lieu d'être ignorée.
+  const reopenCancelledWhopOrder = async (order: any, session: any): Promise<any> => {
+    if (!order || !isWhopCheckoutSession(session) || order.status !== "cancelled") return order;
+    await pool.query(
+      `UPDATE orders SET status = 'pending', updated_at = NOW() WHERE id = $1 AND status = 'cancelled'`,
+      [order.id],
+    );
+    console.warn(`[Whop] Commande ${order.id} annulée puis payée (${session.whop_payment_id}) : rouverte pour livraison`);
+    return (await storage.getOrder(order.id)) || order;
+  };
+
+  const activatePendingOrderForCheckout = async (orderId: string, session: any): Promise<boolean> => {
+    const activated = isWhopCheckoutSession(session)
+      ? await pool.query(
+          `UPDATE orders
+              SET status = 'paid', paid_at = NOW(), payment_provider = 'whop',
+                  provider_checkout_id = COALESCE(provider_checkout_id, $2),
+                  provider_payment_id = $3, updated_at = NOW()
+            WHERE id = $1 AND status = 'pending'
+            RETURNING id`,
+          [orderId, session.id || null, session.whop_payment_id || null],
+        )
+      : await pool.query(
+          `UPDATE orders
+              SET status = 'paid', paid_at = NOW(), stripe_payment_intent_id = $2,
+                  stripe_customer_id = $3, updated_at = NOW()
+            WHERE id = $1 AND status = 'pending'
+            RETURNING id`,
+          [orderId, session.payment_intent || null, session.customer || null],
+        );
+    return (activated.rowCount ?? 0) === 1;
+  };
+
+  /** Référence de paiement pour les emails admin : pay_… (Whop) ou cs_… (Stripe). */
+  const checkoutReferenceId = (session: any): string =>
+    isWhopCheckoutSession(session) ? session.whop_payment_id : String(session?.id || "");
+
   const stripeSessionMatchesOrder = (session: any, order: any): boolean => {
     const amount = Number(session?.amount_total);
-    return Number.isInteger(amount)
-      && amount === Number(order?.finalAmountCents)
+    const amountMatches = isWhopCheckoutSession(session)
+      ? checkoutSessionAmountMatches(session, Number(order?.finalAmountCents))
+      : Number.isInteger(amount) && amount === Number(order?.finalAmountCents);
+    return amountMatches
       && String(session?.currency || "").toLowerCase() === "eur"
       && String(session?.metadata?.planType || "") === String(order?.productType || "")
       && String(session?.customer_details?.email || session?.customer_email || session?.metadata?.email || "").trim().toLowerCase()
@@ -6581,8 +6790,9 @@ export async function registerRoutes(
   };
 
   const persistOrphanStripePeptidesPaymentIncident = async (session: any, email: string): Promise<string | null> => {
-    const alreadyPersisted = await storage.getOrderByStripeSession(String(session?.id || "")).catch(() => null);
+    const alreadyPersisted = await getOrderForCheckoutSession(session).catch(() => null);
     if (alreadyPersisted) return alreadyPersisted.id;
+    const whop = isWhopCheckoutSession(session);
     try {
       const tier = resolvePeptidesTier(session?.metadata?.peptidesTier);
       const amountTotal = Number.isInteger(Number(session?.amount_total)) ? Number(session.amount_total) : 0;
@@ -6593,7 +6803,9 @@ export async function registerRoutes(
         amountCents: baseCents,
         discountCents: Math.max(0, baseCents - amountTotal),
         finalAmountCents: amountTotal,
-        stripeCheckoutSessionId: String(session?.id || ""),
+        stripeCheckoutSessionId: whop ? null : String(session?.id || ""),
+        paymentProvider: whop ? "whop" : null,
+        providerCheckoutId: whop ? String(session?.id || "") : null,
         metadata: {
           planType: "PEPTIDES_ENGINE",
           peptidesTier: tier,
@@ -6603,20 +6815,27 @@ export async function registerRoutes(
           peptidesManualFulfillment: true,
           peptidesManualFulfillmentState: "PAYMENT_REVIEW_REQUIRED",
           paymentReviewReason: "STRIPE_PAID_WITHOUT_LOCAL_ORDER",
+          paymentProvider: whop ? "whop" : "stripe",
           stripeObservedAmountCents: amountTotal,
           stripeObservedCurrency: String(session?.currency || "").toUpperCase(),
           stripeIncidentAt: new Date().toISOString(),
         },
       });
-      await storage.updateOrder(incidentOrder.id, {
-        status: "payment_review",
-        paidAt: new Date(),
-        stripePaymentIntentId: String(session?.payment_intent || "") || null,
-        stripeCustomerId: String(session?.customer || "") || null,
-      });
+      await storage.updateOrder(incidentOrder.id, whop
+        ? {
+            status: "payment_review",
+            paidAt: new Date(),
+            providerPaymentId: String(session?.whop_payment_id || "") || null,
+          }
+        : {
+            status: "payment_review",
+            paidAt: new Date(),
+            stripePaymentIntentId: String(session?.payment_intent || "") || null,
+            stripeCustomerId: String(session?.customer || "") || null,
+          });
       return incidentOrder.id;
     } catch (error) {
-      console.error("[Stripe] Failed to persist orphan Peptides payment incident:", error);
+      console.error(`[${whop ? "Whop" : "Stripe"}] Failed to persist orphan Peptides payment incident:`, error);
       return null;
     }
   };
@@ -6642,10 +6861,27 @@ export async function registerRoutes(
         return;
       }
 
-      const stripe = await getUncachableStripeClient();
-      const session = await stripe.checkout.sessions.retrieve(sessionId, {
-        expand: ["customer"],
-      });
+      // Retour Whop : sessionId = référence wr_… posée dans le redirect_url. Le paiement
+      // est relu chez Whop (jamais déduit de l'URL) puis présenté comme une session
+      // Stripe, pour suivre exactement la même confirmation que ci-dessous.
+      let session: any;
+      if (isWhopCheckoutRef(sessionId)) {
+        const resolved = await resolveWhopReturnSession(pool, sessionId);
+        if (resolved.kind === "unknown_ref") {
+          res.status(404).json({ error: "CHECKOUT_REF_UNKNOWN" });
+          return;
+        }
+        if (resolved.kind === "pending") {
+          res.status(202).json({ success: false, status: "pending" });
+          return;
+        }
+        session = resolved.session;
+      } else {
+        const stripe = await getUncachableStripeClient();
+        session = await stripe.checkout.sessions.retrieve(sessionId, {
+          expand: ["customer"],
+        });
+      }
 
       if (!isStripeCheckoutPaid(session)) {
         res.status(202).json({ success: false, status: session.payment_status || session.status });
@@ -6660,7 +6896,7 @@ export async function registerRoutes(
       const planType = session.metadata?.planType;
 
       if (!email || !planType) {
-        res.status(400).json({ error: "Metadata Stripe manquante" });
+        res.status(400).json({ error: "Metadata paiement manquante" });
         return;
       }
 
@@ -6674,7 +6910,7 @@ export async function registerRoutes(
       // generation separately from the audit pipeline. Confirm-session should
       // acknowledge the payment and redirect without trying to create an audit.
       if (planType === "PEPTIDES_ENGINE") {
-        const existingOrder = await storage.getOrderByStripeSession(sessionId);
+        const existingOrder = await reopenCancelledWhopOrder(await getOrderForCheckoutSession(session), session);
         if (!existingOrder) {
           const incidentOrderId = await persistOrphanStripePeptidesPaymentIncident(session, email);
           if (!incidentOrderId) {
@@ -6727,15 +6963,8 @@ export async function registerRoutes(
           return;
         }
         if (confirmationDecision === "ACTIVATE_PENDING") {
-          const activated = await pool.query(
-            `UPDATE orders
-                SET status = 'paid', paid_at = NOW(), stripe_payment_intent_id = $2,
-                    stripe_customer_id = $3, updated_at = NOW()
-              WHERE id = $1 AND status = 'pending'
-              RETURNING id`,
-            [existingOrder.id, (session as any).payment_intent || null, (session as any).customer || null],
-          );
-          if ((activated.rowCount ?? 0) !== 1) {
+          const activated = await activatePendingOrderForCheckout(existingOrder.id, session);
+          if (!activated) {
             res.status(409).json({ success: false, error: "ORDER_STATUS_CHANGED_DURING_STRIPE_CONFIRM" });
             return;
           }
@@ -6759,7 +6988,7 @@ export async function registerRoutes(
       }
 
       // Update order to paid if exists
-      const existingOrder = await storage.getOrderByStripeSession(sessionId);
+      const existingOrder = await reopenCancelledWhopOrder(await getOrderForCheckoutSession(session), session);
       if (existingOrder && isActivePaidOrderStatus(existingOrder.status) && existingOrder.auditId) {
         await ensurePaidOrderNotifications(existingOrder);
         res.json({ success: true, auditId: existingOrder.auditId, auditType: planType, existing: true, purchaseTracking });
@@ -6777,12 +7006,16 @@ export async function registerRoutes(
         return;
       }
       if (existingOrder && confirmationDecision === "ACTIVATE_PENDING") {
-        await storage.updateOrder(existingOrder.id, {
-          status: "paid",
-          paidAt: new Date(),
-          stripePaymentIntentId: (session as any).payment_intent || null,
-          stripeCustomerId: (session as any).customer || null,
-        });
+        if (isWhopCheckoutSession(session)) {
+          await activatePendingOrderForCheckout(existingOrder.id, session);
+        } else {
+          await storage.updateOrder(existingOrder.id, {
+            status: "paid",
+            paidAt: new Date(),
+            stripePaymentIntentId: (session as any).payment_intent || null,
+            stripeCustomerId: (session as any).customer || null,
+          });
+        }
       }
 
       if (planType === "BLOOD_ANALYSIS") {
@@ -6812,7 +7045,8 @@ export async function registerRoutes(
           await runOnceOnOrder(existingOrder.id, "adminPaymentNotifSentAt", async () => {
             return sendPurchaseAdminNotification(existingOrder as any, {
               clientName: (session as any)?.customer_details?.name || null,
-              stripeSessionId: sessionId,
+              stripeSessionId: checkoutReferenceId(session),
+              channel: checkoutChannelLabel(session),
             });
           });
         }
@@ -6829,7 +7063,7 @@ export async function registerRoutes(
       }
       res.json({ ...result, purchaseTracking });
     } catch (error: any) {
-      console.error("Stripe confirmation error:", error);
+      console.error("Checkout confirmation error:", error);
       res.status(500).json({ error: "Erreur confirmation paiement" });
     }
   });
@@ -11087,9 +11321,31 @@ export async function registerRoutes(
         return;
       }
 
+      // Whop : remboursement par l'API Whop (montant en euros ; refusé sur un paiement en litige).
+      let whopRefundRef: string | null = null;
+      if (order.paymentProvider === "whop" && order.providerPaymentId) {
+        if ((order.metadata as any)?.whopDispute && !["won", "closed", "warning_closed"].includes(String((order.metadata as any).whopDispute.status || ""))) {
+          res.status(409).json({ success: false, error: "Paiement en litige chez Whop : remboursement impossible par l'API, à traiter dans le tableau de bord Whop" });
+          return;
+        }
+        try {
+          const isFull = refundAmount >= maxRefundable;
+          await refundWhopPayment(order.providerPaymentId, {
+            // Sans montant, Whop rembourse tout ce qui reste.
+            amountCents: isFull ? null : refundAmount,
+            metadata: { order_id: order.id, refunded_by: "admin", ...(reason ? { reason: String(reason).slice(0, 400) } : {}) },
+          });
+          whopRefundRef = order.providerPaymentId;
+        } catch (whopErr: any) {
+          console.error("[Admin Orders] Whop refund error:", whopErr);
+          res.status(500).json({ success: false, error: "Erreur Whop lors du remboursement" });
+          return;
+        }
+      }
+
       // Process Stripe refund
       let stripeRefundId: string | null = null;
-      if (order.stripePaymentIntentId) {
+      if (!whopRefundRef && order.stripePaymentIntentId) {
         try {
           const stripe = await getUncachableStripeClient();
           const refund = await stripe.refunds.create({
@@ -11118,7 +11374,7 @@ export async function registerRoutes(
       });
 
       const updated = await storage.getOrder(order.id);
-      res.json({ success: true, order: updated, stripeRefundId });
+      res.json({ success: true, order: updated, stripeRefundId, whopPaymentId: whopRefundRef });
     } catch (error) {
       console.error("[Admin Orders] Error processing refund:", error);
       res.status(500).json({ success: false, error: "Erreur serveur" });
@@ -13233,6 +13489,306 @@ export async function registerRoutes(
   registerFormcheckRoutes(app);
   registerGuidePeptidesRoutes(app);
 
+  // ==================== LIVRAISON D'UN PAIEMENT CONFIRMÉ (Stripe et Whop) ====================
+  // Appelée par le webhook Stripe (checkout.session.completed / async_payment_succeeded)
+  // et par le webhook Whop (payment.succeeded, via l'adaptateur de session). Idempotente :
+  // passage pending -> paid en CAS, envois protégés par runOnceOnOrder, crédits et audits
+  // protégés par leurs propres verrous.
+  async function fulfillPaidCheckoutSession(session: any): Promise<void> {
+    // Checkout completion is not proof of payment for delayed methods.
+    // The later async success event fulfills those orders instead.
+    if (!isStripeCheckoutPaid(session)) return;
+    {
+      // Client payé → liste SendPulse « My emails » (fire-and-forget).
+      const offer = isFormcheckCheckoutSession(session)
+        ? "formcheck"
+        : isGuidePeptidesCheckoutSession(session)
+          ? "guide_peptides"
+          : String(session?.metadata?.planType || session?.metadata?.productType || "commande");
+      const fullName = String(session?.customer_details?.name || "").trim();
+      queueSendPulseListSync({
+        email: session?.customer_details?.email || session?.customer_email || session?.metadata?.email,
+        firstName: session?.metadata?.firstName || session?.metadata?.prenom || fullName.split(/\s+/)[0] || "",
+        source: `apex_achat_${offer}`,
+      });
+    }
+    // FormCheck V2 : crédits d'analyse par email, hors table orders.
+    if (isFormcheckCheckoutSession(session)) {
+      await fulfillFormcheckCheckoutSession(session);
+      return;
+    }
+    // Guide Peptides (ebook PDF) : lien de téléchargement par email, hors table orders.
+    if (isGuidePeptidesCheckoutSession(session)) {
+      await fulfillGuidePeptidesCheckoutSession(session);
+      return;
+    }
+    const order = await reopenCancelledWhopOrder(await getOrderForCheckoutSession(session), session);
+    if (isWhopCheckoutSession(session)) {
+      await markWhopCheckoutRefPaid(pool, session.id, session.whop_payment_id).catch(() => undefined);
+    }
+    const sessionPlanType = String(session?.metadata?.planType || "");
+    const sessionEmail = String(
+      session?.customer_details?.email || session?.customer_email || session?.metadata?.email || "",
+    ).trim().toLowerCase();
+    if (!order && sessionPlanType === "PEPTIDES_ENGINE") {
+      const incidentOrderId = await persistOrphanStripePeptidesPaymentIncident(session, sessionEmail);
+      if (!incidentOrderId) {
+        throw new Error(`STRIPE_ORPHAN_INCIDENT_PERSIST_FAILED:${session.id}`);
+      }
+      console.error(`[Webhook] Paid Peptides session ${session.id} (${checkoutChannelLabel(session)}) had no durable local order; incident persisted`);
+      return;
+    }
+    if (order && !stripeSessionMatchesOrder(session, order)) {
+      const reviewMeta = {
+        ...((order.metadata as any) || {}),
+        ...(order.productType === "PEPTIDES_ENGINE" ? {
+          peptidesEmailHold: true,
+          peptidesEmailHoldReason: "STRIPE_COMMERCIAL_PARITY_FAILED",
+          peptidesFulfillmentState: "ACTION_REQUIRED",
+          peptidesManualFulfillment: true,
+          peptidesManualFulfillmentState: "PAYMENT_REVIEW_REQUIRED",
+        } : {}),
+        paymentReviewReason: "STRIPE_COMMERCIAL_PARITY_FAILED",
+        stripeObservedAmountCents: Number(session.amount_total),
+        stripeExpectedAmountCents: order.finalAmountCents,
+        stripeObservedCurrency: String(session.currency || "").toUpperCase(),
+      };
+      await pool.query(
+        `UPDATE orders
+            SET status = 'payment_review', paid_at = NOW(),
+                metadata = COALESCE(metadata, '{}'::jsonb) || $2::jsonb, updated_at = NOW()
+          WHERE id = $1 AND status = 'pending'`,
+        [order.id, JSON.stringify(reviewMeta)],
+      );
+      console.error(`[Webhook] Commercial parity failed for order ${order.id}; fulfillment blocked`);
+      return;
+    }
+    if (order && order.status === "pending") {
+      const activated = await activatePendingOrderForCheckout(order.id, session);
+      if (!activated) {
+        throw new Error(`ORDER_STATUS_CHANGED_DURING_STRIPE_WEBHOOK:${order.id}`);
+      }
+      console.log(`[Webhook] Order ${order.id} marked as paid via webhook (${checkoutChannelLabel(session)})`);
+
+      // Meta CAPI , server-side Purchase event (recovers 30-50% lost to ITP/adblockers)
+      // event_id must match the client-side Pixel eventID for Meta to dedup correctly.
+      // Any failure is swallowed , CAPI must never block the webhook response.
+      try {
+        const { sendMetaPurchase } = await import("./metaCapi.js");
+        const stripeMeta = (session.metadata ?? {}) as Record<string, string | undefined>;
+        const sessionEmail = session.customer_details?.email || session.customer_email || order.email || undefined;
+        const sessionPhone = session.customer_details?.phone || undefined;
+        const fullName = session.customer_details?.name || "";
+        const [firstName, ...lastParts] = fullName.trim().split(/\s+/);
+        const valueEUR = (order.finalAmountCents ?? 0) / 100;
+        const eventSourceUrl = session.success_url || stripeMeta.source_url || `${getBaseUrl()}/`;
+        await sendMetaPurchase({
+          // Même event_id que le Pixel côté client (buildPurchaseEventId).
+          eventId: isWhopCheckoutSession(session) ? `whop_${session.whop_payment_id}` : `stripe_${session.id}`,
+          eventSourceUrl,
+          valueEUR,
+          currency: (session.currency || "eur").toUpperCase(),
+          contentIds: [order.productType || "unknown"],
+          contentName: order.productName || order.productType || undefined,
+          orderId: order.id,
+          userData: {
+            email: sessionEmail,
+            phone: sessionPhone,
+            firstName: firstName || undefined,
+            lastName: lastParts.join(" ") || undefined,
+            fbp: stripeMeta.fbp,
+            fbc: stripeMeta.fbc,
+            ip: stripeMeta.client_ip,
+            userAgent: stripeMeta.user_agent,
+            externalId: sessionEmail,
+          },
+        });
+      } catch (capiErr) {
+        console.error(`[Webhook] Meta CAPI Purchase (${isWhopCheckoutSession(session) ? "whop" : "stripe"}) failed (non-blocking):`, capiErr);
+      }
+
+      // Admin notification for PAID orders (idempotent ,  confirm-session
+      // may have already sent it for BLOOD_ANALYSIS)
+      await runOnceOnOrder(order.id, "adminPaymentNotifSentAt", async () => {
+        const sent = await sendPurchaseAdminNotification(order as any, {
+          clientName: session.customer_details?.name || null,
+          stripeSessionId: checkoutReferenceId(session),
+          channel: checkoutChannelLabel(session),
+        });
+        if (!sent) return false;
+        console.log(`[Webhook] Admin payment notification sent for order ${order.id}`);
+        return true;
+      });
+
+      // Send confirmation email to client (Stripe webhook = payment confirmed)
+      // Idempotent ,  confirm-session may have already sent it.
+      await runOnceOnOrder(order.id, "customerConfirmEmailSentAt", async () => {
+        const clientEmail2 = session.customer_details?.email || session.customer_email || order.email;
+        const clientName2 = session.customer_details?.name || "";
+        // Les codes de déduction coaching (BIOSCAN59, ULTIMATE79, BLOOD99) sont dans
+        // server/purchaseEmails.ts ; Peptides Engine envoie le sien avec le rapport.
+        if (["ELITE", "PREMIUM", "BLOOD_ANALYSIS", "PEPTIDES_ENGINE"].includes(order.productType)) {
+          const isPeptides = order.productType === "PEPTIDES_ENGINE";
+          if (isPeptides) {
+            const freshPeptidesOrder = await storage.getOrder(order.id);
+            if (!freshPeptidesOrder) return false;
+            const scheduledAt = await resolvePeptidesEmailScheduledAt(freshPeptidesOrder);
+            const responses = (freshPeptidesOrder.metadata as any)?.peptidesResponses || {};
+            return sendPeptidesOrderConfirmationOnce(freshPeptidesOrder, {
+              firstName: responses.pep_name || clientName2,
+              amountEur: (freshPeptidesOrder.finalAmountCents || 0) / 100,
+              promoCode: (freshPeptidesOrder as any).promoCode || null,
+              scheduledDeliveryAt: scheduledAt,
+              bloodCreditsCount: peptidesBloodCreditsForTier((freshPeptidesOrder.metadata as any)?.peptidesTier),
+              orderId: freshPeptidesOrder.id,
+            });
+          }
+          const sent = await sendScanPurchaseConfirmation(
+            { ...(order as any), email: clientEmail2 || order.email },
+            { firstName: session.customer_details?.name || null, baseUrl: getBaseUrl() },
+          );
+          if (!sent) return false;
+        }
+        return true;
+      });
+
+      // ✅ FIX: Create audit automatically in webhook (prevents missing audits)
+      const email = session.customer_details?.email || session.customer_email || session.metadata?.email || order.email;
+      const planType = order.productType;
+
+      // REFERRAL: if this order has a referrer, reward them with 1 Blood Analysis credit
+      const referrerEmail = session.metadata?.referrer;
+      if (referrerEmail && referrerEmail.includes("@") && planType === "PEPTIDES_ENGINE") {
+        try {
+          let referrerUser = await storage.getUserByEmail(referrerEmail);
+          if (!referrerUser) {
+            referrerUser = await storage.createUser({ email: referrerEmail, credits: 1 });
+          } else {
+            await pool.query("UPDATE users SET credits = credits + 1 WHERE email = $1", [referrerEmail]);
+          }
+          console.log(`[Webhook] ✅ Referral reward: +1 Blood credit for ${referrerEmail} (referred by ${email})`);
+          // Notify the referrer
+          await sendCTAEmail(
+            referrerEmail,
+            "Tu as gagne 1 Blood Analysis gratuite !",
+            `Bonne nouvelle !\n\nQuelqu'un a achete Peptides Engine grace a ton lien de parrainage. Tu recois 1 Blood Analysis gratuite en recompense.\n\nAccede a Blood Analysis : https://apexlabs.achzodcoaching.com/offers/blood-analysis\n\nMerci pour ta confiance.\n\nAchzod`
+          ).catch(() => {});
+        } catch (refErr) {
+          console.error(`[Webhook] Referral error:`, refErr);
+        }
+      }
+
+      // Peptides Engine: grant the exact tier entitlement once.
+      if (email && planType === "PEPTIDES_ENGINE") {
+        await grantBloodCreditsForOrder(
+          order.id,
+          email,
+          peptidesBloodCreditsForTier((order.metadata as any)?.peptidesTier),
+          "peptidesCreditsGranted",
+        );
+      }
+
+      // Blood Analysis: add the two credits included in the offer.
+      if (email && planType === "BLOOD_ANALYSIS") {
+        await grantBloodCreditsForOrder(
+          order.id,
+          email,
+          BLOOD_ANALYSIS_PURCHASE_CREDITS,
+          "bloodCreditGranted",
+        );
+      }
+
+      // Peptides Engine: DO NOT generate here , setInterval handles it
+      // Generating in webhook causes double reports (webhook + setInterval race condition)
+      if (email && planType === "PEPTIDES_ENGINE") {
+        console.log(`[Webhook] Peptides Engine paid for ${email} , setInterval will generate`);
+      }
+
+      if (email && planType && !order.auditId && ["GRATUIT", "PREMIUM", "ELITE"].includes(planType)) {
+        console.log(`[Webhook] Creating audit automatically for order ${order.id} (${email}, ${planType})`);
+
+        try {
+          const progress = await storage.getProgress(email);
+          let responses = progress?.responses as Record<string, unknown> | string | undefined;
+
+          if (typeof responses === "string") {
+            try { responses = JSON.parse(responses); } catch { responses = undefined; }
+          }
+          if ((!responses || Object.keys(responses).length === 0) && order.metadata && typeof order.metadata === "object") {
+            const orderResponses = (order.metadata as Record<string, unknown>).questionnaireResponses;
+            if (orderResponses && typeof orderResponses === "object") {
+              responses = orderResponses as Record<string, unknown>;
+            }
+          }
+
+          if (responses && Object.keys(responses).length > 0) {
+            // Check for 3 photos if ELITE
+            if (planType === "ELITE" && !hasThreePhotos(responses as Record<string, unknown>)) {
+              console.warn(`[Webhook] ⚠️  3 photos obligatoires pour Ultimate Scan: ${email}`);
+            } else {
+              // IDEMPOTENCY: if /api/audit/create already ran, or the webhook fires
+              // twice (Stripe retries), we reuse the recent audit. Prevents two
+              // audits → two generations → two different reports landing in inbox.
+              const recent = await storage.findRecentAuditByEmailAndType(email, planType as any, 30).catch(() => undefined);
+              const audit = recent ?? await storage.createAudit({
+                userId: "",
+                type: planType as any,
+                email,
+                responses: responses as Record<string, unknown>,
+              });
+
+              if (recent) {
+                console.log(`[Webhook] ♻️  Reusing recent audit ${audit.id} for ${email} (${planType}) , no duplicate creation`);
+              } else {
+                console.log(`[Webhook] ✅ Audit ${audit.id} created automatically for order ${order.id}`);
+              }
+
+              // Link order to audit (CAS-style: sets audit_id only if currently NULL)
+              await storage.claimOrderForAudit(order.id, audit.id);
+
+              // Clean up questionnaire progress
+              await storage.deleteProgress(email).catch(() => {});
+
+              // Trigger report generation + email for PREMIUM/ELITE, but only if we
+              // win the atomic CAS on report_delivery_status. Losing the CAS means
+              // another caller (inline create, prior webhook fire) already has it.
+              if (planType === "PREMIUM" || planType === "ELITE") {
+                const claimed = await storage.claimAuditForGeneration(audit.id).catch(() => false);
+                if (!claimed) {
+                  console.warn(`[Webhook] ⏭️ Could not claim audit ${audit.id} for generation , another process owns it, NOT triggering parallel gen`);
+                } else {
+                  try {
+                    await startReportGeneration(audit.id, responses as Record<string, unknown>, {}, planType);
+                    processReportAndSendEmail(audit.id, email, planType).catch((err) => {
+                      console.error(`[Webhook] processReportAndSendEmail failed for ${audit.id}:`, err);
+                      storage.updateAudit(audit.id, { reportDeliveryStatus: "EMAIL_FAILED" }).catch(() => {});
+                    });
+                    console.log(`[Webhook] ✅ Report generation triggered for ${audit.id} (${planType})`);
+                  } catch (genErr) {
+                    console.error(`[Webhook] ❌ Failed to trigger generation for ${audit.id}:`, genErr);
+                  }
+                }
+              }
+            }
+          } else {
+            console.warn(`[Webhook] ⚠️  No questionnaire data found for ${email}, audit not created`);
+          }
+        } catch (auditError) {
+          console.error(`[Webhook] ❌ Failed to create audit for order ${order.id}:`, auditError);
+          // Don't fail the webhook, just log the error
+        }
+      }
+    }
+    // Reconcile notifications even when confirm-session marked the order
+    // paid before this webhook arrived. Previously the entire block above
+    // was skipped in that race, so a transient provider failure became a
+    // permanently lost customer and admin confirmation.
+    if (order) {
+      const paidOrder = await storage.getOrder(order.id).catch(() => undefined);
+      if (paidOrder) await ensurePaidOrderNotifications(paidOrder);
+    }
+  }
+
   // ==================== STRIPE WEBHOOK ====================
   // Idempotency guard: track recently processed Stripe event IDs (TTL 1h)
   const processedWebhookEvents = new Map<string, number>();
@@ -13289,297 +13845,7 @@ export async function registerRoutes(
           // Checkout completion is not proof of payment for delayed methods.
           // The later async success event fulfills those orders instead.
           if (!isStripeCheckoutPaid(session)) break;
-          {
-            // Client payé → liste SendPulse « My emails » (fire-and-forget).
-            const offer = isFormcheckCheckoutSession(session)
-              ? "formcheck"
-              : isGuidePeptidesCheckoutSession(session)
-                ? "guide_peptides"
-                : String(session?.metadata?.planType || session?.metadata?.productType || "commande");
-            const fullName = String(session?.customer_details?.name || "").trim();
-            queueSendPulseListSync({
-              email: session?.customer_details?.email || session?.customer_email || session?.metadata?.email,
-              firstName: session?.metadata?.firstName || session?.metadata?.prenom || fullName.split(/\s+/)[0] || "",
-              source: `apex_achat_${offer}`,
-            });
-          }
-          // FormCheck V2 : crédits d'analyse par email, hors table orders.
-          if (isFormcheckCheckoutSession(session)) {
-            await fulfillFormcheckCheckoutSession(session);
-            break;
-          }
-          // Guide Peptides (ebook PDF) : lien de téléchargement par email, hors table orders.
-          if (isGuidePeptidesCheckoutSession(session)) {
-            await fulfillGuidePeptidesCheckoutSession(session);
-            break;
-          }
-          const order = await storage.getOrderByStripeSession(session.id);
-          const sessionPlanType = String(session?.metadata?.planType || "");
-          const sessionEmail = String(
-            session?.customer_details?.email || session?.customer_email || session?.metadata?.email || "",
-          ).trim().toLowerCase();
-          if (!order && sessionPlanType === "PEPTIDES_ENGINE") {
-            const incidentOrderId = await persistOrphanStripePeptidesPaymentIncident(session, sessionEmail);
-            if (!incidentOrderId) {
-              throw new Error(`STRIPE_ORPHAN_INCIDENT_PERSIST_FAILED:${session.id}`);
-            }
-            console.error(`[Webhook] Paid Peptides session ${session.id} had no durable local order; incident persisted`);
-            break;
-          }
-          if (order && !stripeSessionMatchesOrder(session, order)) {
-            const reviewMeta = {
-              ...((order.metadata as any) || {}),
-              ...(order.productType === "PEPTIDES_ENGINE" ? {
-                peptidesEmailHold: true,
-                peptidesEmailHoldReason: "STRIPE_COMMERCIAL_PARITY_FAILED",
-                peptidesFulfillmentState: "ACTION_REQUIRED",
-                peptidesManualFulfillment: true,
-                peptidesManualFulfillmentState: "PAYMENT_REVIEW_REQUIRED",
-              } : {}),
-              paymentReviewReason: "STRIPE_COMMERCIAL_PARITY_FAILED",
-              stripeObservedAmountCents: Number(session.amount_total),
-              stripeExpectedAmountCents: order.finalAmountCents,
-              stripeObservedCurrency: String(session.currency || "").toUpperCase(),
-            };
-            await pool.query(
-              `UPDATE orders
-                  SET status = 'payment_review', paid_at = NOW(),
-                      metadata = COALESCE(metadata, '{}'::jsonb) || $2::jsonb, updated_at = NOW()
-                WHERE id = $1 AND status = 'pending'`,
-              [order.id, JSON.stringify(reviewMeta)],
-            );
-            console.error(`[Webhook] Commercial parity failed for order ${order.id}; fulfillment blocked`);
-            break;
-          }
-          if (order && order.status === "pending") {
-            const activated = await pool.query(
-              `UPDATE orders
-                  SET status = 'paid', paid_at = NOW(), stripe_payment_intent_id = $2,
-                      stripe_customer_id = $3, updated_at = NOW()
-                WHERE id = $1 AND status = 'pending'
-                RETURNING id`,
-              [order.id, session.payment_intent || null, session.customer || null],
-            );
-            if ((activated.rowCount ?? 0) !== 1) {
-              throw new Error(`ORDER_STATUS_CHANGED_DURING_STRIPE_WEBHOOK:${order.id}`);
-            }
-            console.log(`[Webhook] Order ${order.id} marked as paid via webhook`);
-
-            // Meta CAPI , server-side Purchase event (recovers 30-50% lost to ITP/adblockers)
-            // event_id must match the client-side Pixel eventID for Meta to dedup correctly.
-            // Any failure is swallowed , CAPI must never block the webhook response.
-            try {
-              const { sendMetaPurchase } = await import("./metaCapi.js");
-              const stripeMeta = (session.metadata ?? {}) as Record<string, string | undefined>;
-              const sessionEmail = session.customer_details?.email || session.customer_email || order.email || undefined;
-              const sessionPhone = session.customer_details?.phone || undefined;
-              const fullName = session.customer_details?.name || "";
-              const [firstName, ...lastParts] = fullName.trim().split(/\s+/);
-              const valueEUR = (order.finalAmountCents ?? 0) / 100;
-              const eventSourceUrl = session.success_url || stripeMeta.source_url || `${getBaseUrl()}/`;
-              await sendMetaPurchase({
-                eventId: `stripe_${session.id}`,
-                eventSourceUrl,
-                valueEUR,
-                currency: (session.currency || "eur").toUpperCase(),
-                contentIds: [order.productType || "unknown"],
-                contentName: order.productName || order.productType || undefined,
-                orderId: order.id,
-                userData: {
-                  email: sessionEmail,
-                  phone: sessionPhone,
-                  firstName: firstName || undefined,
-                  lastName: lastParts.join(" ") || undefined,
-                  fbp: stripeMeta.fbp,
-                  fbc: stripeMeta.fbc,
-                  ip: stripeMeta.client_ip,
-                  userAgent: stripeMeta.user_agent,
-                  externalId: sessionEmail,
-                },
-              });
-            } catch (capiErr) {
-              console.error(`[Webhook] Meta CAPI Purchase (stripe) failed (non-blocking):`, capiErr);
-            }
-
-            // Admin notification for PAID orders (idempotent ,  confirm-session
-            // may have already sent it for BLOOD_ANALYSIS)
-            await runOnceOnOrder(order.id, "adminPaymentNotifSentAt", async () => {
-              const sent = await sendPurchaseAdminNotification(order as any, {
-                clientName: session.customer_details?.name || null,
-                stripeSessionId: session.id,
-              });
-              if (!sent) return false;
-              console.log(`[Webhook] Admin payment notification sent for order ${order.id}`);
-              return true;
-            });
-
-            // Send confirmation email to client (Stripe webhook = payment confirmed)
-            // Idempotent ,  confirm-session may have already sent it.
-            await runOnceOnOrder(order.id, "customerConfirmEmailSentAt", async () => {
-              const clientEmail2 = session.customer_details?.email || session.customer_email || order.email;
-              const clientName2 = session.customer_details?.name || "";
-              // Les codes de déduction coaching (BIOSCAN59, ULTIMATE79, BLOOD99) sont dans
-              // server/purchaseEmails.ts ; Peptides Engine envoie le sien avec le rapport.
-              if (["ELITE", "PREMIUM", "BLOOD_ANALYSIS", "PEPTIDES_ENGINE"].includes(order.productType)) {
-                const isPeptides = order.productType === "PEPTIDES_ENGINE";
-                if (isPeptides) {
-                  const freshPeptidesOrder = await storage.getOrder(order.id);
-                  if (!freshPeptidesOrder) return false;
-                  const scheduledAt = await resolvePeptidesEmailScheduledAt(freshPeptidesOrder);
-                  const responses = (freshPeptidesOrder.metadata as any)?.peptidesResponses || {};
-                  return sendPeptidesOrderConfirmationOnce(freshPeptidesOrder, {
-                    firstName: responses.pep_name || clientName2,
-                    amountEur: (freshPeptidesOrder.finalAmountCents || 0) / 100,
-                    promoCode: (freshPeptidesOrder as any).promoCode || null,
-                    scheduledDeliveryAt: scheduledAt,
-                    bloodCreditsCount: peptidesBloodCreditsForTier((freshPeptidesOrder.metadata as any)?.peptidesTier),
-                    orderId: freshPeptidesOrder.id,
-                  });
-                }
-                const sent = await sendScanPurchaseConfirmation(
-                  { ...(order as any), email: clientEmail2 || order.email },
-                  { firstName: session.customer_details?.name || null, baseUrl: getBaseUrl() },
-                );
-                if (!sent) return false;
-              }
-              return true;
-            });
-
-            // ✅ FIX: Create audit automatically in webhook (prevents missing audits)
-            const email = session.customer_details?.email || session.customer_email || session.metadata?.email || order.email;
-            const planType = order.productType;
-
-            // REFERRAL: if this order has a referrer, reward them with 1 Blood Analysis credit
-            const referrerEmail = session.metadata?.referrer;
-            if (referrerEmail && referrerEmail.includes("@") && planType === "PEPTIDES_ENGINE") {
-              try {
-                let referrerUser = await storage.getUserByEmail(referrerEmail);
-                if (!referrerUser) {
-                  referrerUser = await storage.createUser({ email: referrerEmail, credits: 1 });
-                } else {
-                  await pool.query("UPDATE users SET credits = credits + 1 WHERE email = $1", [referrerEmail]);
-                }
-                console.log(`[Webhook] ✅ Referral reward: +1 Blood credit for ${referrerEmail} (referred by ${email})`);
-                // Notify the referrer
-                await sendCTAEmail(
-                  referrerEmail,
-                  "Tu as gagne 1 Blood Analysis gratuite !",
-                  `Bonne nouvelle !\n\nQuelqu'un a achete Peptides Engine grace a ton lien de parrainage. Tu recois 1 Blood Analysis gratuite en recompense.\n\nAccede a Blood Analysis : https://apexlabs.achzodcoaching.com/offers/blood-analysis\n\nMerci pour ta confiance.\n\nAchzod`
-                ).catch(() => {});
-              } catch (refErr) {
-                console.error(`[Webhook] Referral error:`, refErr);
-              }
-            }
-
-            // Peptides Engine: grant the exact tier entitlement once.
-            if (email && planType === "PEPTIDES_ENGINE") {
-              await grantBloodCreditsForOrder(
-                order.id,
-                email,
-                peptidesBloodCreditsForTier((order.metadata as any)?.peptidesTier),
-                "peptidesCreditsGranted",
-              );
-            }
-
-            // Blood Analysis: add the two credits included in the offer.
-            if (email && planType === "BLOOD_ANALYSIS") {
-              await grantBloodCreditsForOrder(
-                order.id,
-                email,
-                BLOOD_ANALYSIS_PURCHASE_CREDITS,
-                "bloodCreditGranted",
-              );
-            }
-
-            // Peptides Engine: DO NOT generate here , setInterval handles it
-            // Generating in webhook causes double reports (webhook + setInterval race condition)
-            if (email && planType === "PEPTIDES_ENGINE") {
-              console.log(`[Webhook] Peptides Engine paid for ${email} , setInterval will generate`);
-            }
-
-            if (email && planType && !order.auditId && ["GRATUIT", "PREMIUM", "ELITE"].includes(planType)) {
-              console.log(`[Webhook] Creating audit automatically for order ${order.id} (${email}, ${planType})`);
-
-              try {
-                const progress = await storage.getProgress(email);
-                let responses = progress?.responses as Record<string, unknown> | string | undefined;
-
-                if (typeof responses === "string") {
-                  try { responses = JSON.parse(responses); } catch { responses = undefined; }
-                }
-                if ((!responses || Object.keys(responses).length === 0) && order.metadata && typeof order.metadata === "object") {
-                  const orderResponses = (order.metadata as Record<string, unknown>).questionnaireResponses;
-                  if (orderResponses && typeof orderResponses === "object") {
-                    responses = orderResponses as Record<string, unknown>;
-                  }
-                }
-
-                if (responses && Object.keys(responses).length > 0) {
-                  // Check for 3 photos if ELITE
-                  if (planType === "ELITE" && !hasThreePhotos(responses as Record<string, unknown>)) {
-                    console.warn(`[Webhook] ⚠️  3 photos obligatoires pour Ultimate Scan: ${email}`);
-                  } else {
-                    // IDEMPOTENCY: if /api/audit/create already ran, or the webhook fires
-                    // twice (Stripe retries), we reuse the recent audit. Prevents two
-                    // audits → two generations → two different reports landing in inbox.
-                    const recent = await storage.findRecentAuditByEmailAndType(email, planType as any, 30).catch(() => undefined);
-                    const audit = recent ?? await storage.createAudit({
-                      userId: "",
-                      type: planType as any,
-                      email,
-                      responses: responses as Record<string, unknown>,
-                    });
-
-                    if (recent) {
-                      console.log(`[Webhook] ♻️  Reusing recent audit ${audit.id} for ${email} (${planType}) , no duplicate creation`);
-                    } else {
-                      console.log(`[Webhook] ✅ Audit ${audit.id} created automatically for order ${order.id}`);
-                    }
-
-                    // Link order to audit (CAS-style: sets audit_id only if currently NULL)
-                    await storage.claimOrderForAudit(order.id, audit.id);
-
-                    // Clean up questionnaire progress
-                    await storage.deleteProgress(email).catch(() => {});
-
-                    // Trigger report generation + email for PREMIUM/ELITE, but only if we
-                    // win the atomic CAS on report_delivery_status. Losing the CAS means
-                    // another caller (inline create, prior webhook fire) already has it.
-                    if (planType === "PREMIUM" || planType === "ELITE") {
-                      const claimed = await storage.claimAuditForGeneration(audit.id).catch(() => false);
-                      if (!claimed) {
-                        console.warn(`[Webhook] ⏭️ Could not claim audit ${audit.id} for generation , another process owns it, NOT triggering parallel gen`);
-                      } else {
-                        try {
-                          await startReportGeneration(audit.id, responses as Record<string, unknown>, {}, planType);
-                          processReportAndSendEmail(audit.id, email, planType).catch((err) => {
-                            console.error(`[Webhook] processReportAndSendEmail failed for ${audit.id}:`, err);
-                            storage.updateAudit(audit.id, { reportDeliveryStatus: "EMAIL_FAILED" }).catch(() => {});
-                          });
-                          console.log(`[Webhook] ✅ Report generation triggered for ${audit.id} (${planType})`);
-                        } catch (genErr) {
-                          console.error(`[Webhook] ❌ Failed to trigger generation for ${audit.id}:`, genErr);
-                        }
-                      }
-                    }
-                  }
-                } else {
-                  console.warn(`[Webhook] ⚠️  No questionnaire data found for ${email}, audit not created`);
-                }
-              } catch (auditError) {
-                console.error(`[Webhook] ❌ Failed to create audit for order ${order.id}:`, auditError);
-                // Don't fail the webhook, just log the error
-              }
-            }
-          }
-          // Reconcile notifications even when confirm-session marked the order
-          // paid before this webhook arrived. Previously the entire block above
-          // was skipped in that race, so a transient provider failure became a
-          // permanently lost customer and admin confirmation.
-          if (order) {
-            const paidOrder = await storage.getOrder(order.id).catch(() => undefined);
-            if (paidOrder) await ensurePaidOrderNotifications(paidOrder);
-          }
+          await fulfillPaidCheckoutSession(session);
           break;
         }
         case "charge.refunded": {
@@ -13617,6 +13883,218 @@ export async function registerRoutes(
       console.error("[Webhook] Processing error:", error);
       res.status(500).json({ error: "Webhook processing failed" });
     }
+  });
+
+  // ==================== WHOP WEBHOOK ====================
+  // Standard Webhooks (https://docs.whop.com/developer/guides/webhooks.md) : signature
+  // vérifiée sur le corps brut avec WHOP_WEBHOOK_SECRET, ids traités gardés EN BASE
+  // (payment_webhook_events) pour survivre aux redéploiements, réponse 200 immédiate
+  // (Whop exige < 5 s) puis traitement ; un événement en échec est repris toutes les 5 min.
+
+  /** Montant Whop en centimes EUR, ou null si la devise n'est pas l'euro. */
+  const whopEurCents = (value: unknown, fallbackCurrency?: string | null): number | null => {
+    const amount = whopAmountToCents(value);
+    if (amount === null) return null;
+    const currency = String((value && typeof value === "object" ? (value as any).currency : null) || fallbackCurrency || "").toLowerCase();
+    return currency === "eur" ? amount : null;
+  };
+
+  const findOrderForWhopPayment = async (paymentId: string, metadata: Record<string, unknown> = {}): Promise<any | undefined> => {
+    if (paymentId) {
+      const byPayment = await storage.getOrderByProviderPaymentId(paymentId);
+      if (byPayment) return byPayment;
+    }
+    const orderId = String(metadata.order_id || "");
+    if (orderId) {
+      const byId = await storage.getOrder(orderId);
+      if (byId && byId.paymentProvider === "whop") return byId;
+    }
+    return undefined;
+  };
+
+  const notifyWhopIncident = async (subject: string, details: string): Promise<void> => {
+    try {
+      const { sendOperationalAlertEmail } = await import("./emailService");
+      await sendOperationalAlertEmail(subject, details);
+    } catch (error) {
+      console.error("[WhopWebhook] admin alert failed:", error);
+    }
+  };
+
+  const whopEventHandlers: WhopEventHandlers = {
+    async onPaymentSucceeded(payment: any) {
+      const checkoutId = String(payment?.checkout_configuration_id || "");
+      const meta = (payment?.metadata || {}) as Record<string, unknown>;
+      const ref = (checkoutId ? await getWhopCheckoutRefByCheckoutId(pool, checkoutId) : null)
+        || (typeof meta.ref === "string" ? await getWhopCheckoutRef(pool, meta.ref) : null);
+      if (!ref && !meta.planType) {
+        // Vente Whop qui ne vient pas d'un checkout créé par Apex (lien produit direct, autre app).
+        console.warn(`[WhopWebhook] payment.succeeded ${payment?.id} sans référence Apex : ignoré`);
+        return;
+      }
+      const session = whopPaymentToCheckoutSession(payment, {
+        checkoutId: checkoutId || ref?.checkoutId || null,
+        metadata: ref
+          ? { planType: ref.planType, email: ref.email, ref: ref.ref, ...(ref.orderId ? { order_id: ref.orderId } : {}) }
+          : null,
+      });
+      await fulfillPaidCheckoutSession(session);
+    },
+    async onPaymentFailed(payment: any, event: WhopWebhookEvent) {
+      // La commande reste pending : l'acheteur peut réessayer sur le même checkout,
+      // et le nettoyage à 24 h (cleanup-expired) l'annule sinon.
+      console.log(`[WhopWebhook] ${event.type} ${payment?.id} (checkout ${payment?.checkout_configuration_id || "?"}) : ${payment?.failure_message || payment?.decline_code || "sans détail"}`);
+    },
+    async onRefund(refund) {
+      if (refund.status !== "succeeded") {
+        console.log(`[WhopWebhook] remboursement ${refund.refundId} au statut ${refund.status} : en attente`);
+        return;
+      }
+      const order = await findOrderForWhopPayment(refund.paymentId, refund.paymentMetadata);
+      if (!order) {
+        // FormCheck / Guide Peptides (hors table orders) : même comportement que le webhook Stripe (rien à révoquer).
+        console.log(`[WhopWebhook] remboursement ${refund.refundId} du paiement ${refund.paymentId} sans commande Apex`);
+        return;
+      }
+      // Total remboursé relu chez Whop : juste même si les événements arrivent dans le désordre
+      // ou si le remboursement vient de l'admin Apex (déjà compté sur la commande).
+      let refundedCents: number | null = null;
+      try {
+        const payment = await getWhopPayment(refund.paymentId);
+        refundedCents = whopEurCents(payment?.presentment_refunded_amount, null)
+          ?? whopEurCents(payment?.refunded_amount, payment?.currency);
+      } catch (error) {
+        console.warn(`[WhopWebhook] lecture du paiement ${refund.paymentId} impossible:`, (error as Error)?.message || error);
+      }
+      if (refundedCents === null) {
+        const eventCents = refund.currency === "eur" ? (refund.amountCents ?? 0) : 0;
+        refundedCents = order.providerRefundId === refund.refundId
+          ? order.refundAmountCents
+          : (order.refundAmountCents || 0) + eventCents;
+      }
+      if (!refundedCents || refundedCents <= 0) return;
+      const isFullRefund = refundedCents >= order.finalAmountCents;
+      await storage.updateOrder(order.id, {
+        status: isFullRefund ? "refunded" : "partial_refund",
+        refundAmountCents: Math.min(refundedCents, order.finalAmountCents),
+        providerRefundId: refund.refundId,
+        refundedAt: new Date(),
+      });
+      console.log(`[WhopWebhook] Order ${order.id} refund processed (${refundedCents} cents, ${isFullRefund ? "total" : "partiel"})`);
+    },
+    async onDispute(dispute, event) {
+      const order = await findOrderForWhopPayment(dispute.paymentId);
+      const record = {
+        id: dispute.disputeId,
+        status: dispute.status,
+        reason: dispute.reason,
+        amountCents: dispute.amountCents,
+        currency: dispute.currency,
+        evidenceDueAt: dispute.evidenceDueAt,
+        updatedAt: new Date().toISOString(),
+      };
+      if (order) {
+        await pool.query(
+          `UPDATE orders SET metadata = COALESCE(metadata, '{}'::jsonb) || $2::jsonb, updated_at = NOW() WHERE id = $1`,
+          [order.id, JSON.stringify({ whopDispute: record })],
+        );
+        if (isLostDisputeStatus(dispute.status) && order.status !== "refunded") {
+          // Litige perdu : Whop ne crée pas d'objet Refund, l'argent est reparti.
+          await storage.updateOrder(order.id, {
+            status: "refunded",
+            refundAmountCents: order.finalAmountCents,
+            refundReason: `Litige perdu (Whop ${dispute.disputeId}${dispute.reason ? `, ${dispute.reason}` : ""})`,
+            refundedAt: new Date(),
+            refundedBy: "dispute",
+          });
+        }
+      }
+      if (event.type === "dispute.created" || isLostDisputeStatus(dispute.status)) {
+        await notifyWhopIncident(
+          `Litige Whop ${dispute.status} : ${order ? order.productType : "paiement"} ${dispute.paymentId}`,
+          [
+            `Litige ${dispute.disputeId} (${dispute.status}${dispute.reason ? `, motif ${dispute.reason}` : ""}).`,
+            `Paiement ${dispute.paymentId}${order ? `, commande ${order.id} (${order.email})` : " (FormCheck, Guide Peptides ou hors Apex)"}.`,
+            dispute.amountCents !== null ? `Montant : ${(dispute.amountCents / 100).toFixed(2)} ${dispute.currency.toUpperCase()}.` : "",
+            dispute.evidenceDueAt ? `Preuves à fournir avant le ${dispute.evidenceDueAt} dans le tableau de bord Whop.` : "",
+            "Un paiement en litige ne peut pas être remboursé par l'API Whop.",
+          ].filter(Boolean).join("\n"),
+        );
+      }
+    },
+  };
+
+  async function processWhopWebhookEvent(event: WhopWebhookEvent): Promise<void> {
+    try {
+      await dispatchWhopEvent(event, whopEventHandlers);
+      await markWebhookEventProcessed(pool, "whop", event.id);
+    } catch (error) {
+      console.error(`[WhopWebhook] ${event.type} ${event.id} failed:`, error);
+      await markWebhookEventFailed(pool, "whop", event.id, error).catch(() => undefined);
+    }
+  }
+
+  app.post("/api/whop/webhook", async (req, res) => {
+    const secret = readWhopConfig().webhookSecret;
+    if (!secret) {
+      res.status(503).json({ error: "Missing webhook configuration" });
+      return;
+    }
+    let event: WhopWebhookEvent;
+    try {
+      event = verifyWhopWebhook(req.rawBody as Buffer | undefined, req.headers as Record<string, unknown>, secret);
+    } catch (err) {
+      const message = err instanceof WhopWebhookVerificationError ? err.message : "verification error";
+      console.error("[WhopWebhook] Signature verification failed:", message);
+      res.status(400).json({ error: "Invalid signature" });
+      return;
+    }
+    let claim: Awaited<ReturnType<typeof claimWebhookEvent>>;
+    try {
+      claim = await claimWebhookEvent(pool, "whop", event, event);
+    } catch (err) {
+      // Sans journal d'idempotence on ne traite pas : Whop renverra l'événement.
+      console.error("[WhopWebhook] event journal unavailable:", err);
+      res.status(500).json({ error: "Webhook storage failed" });
+      return;
+    }
+    res.json({ received: true, ...(claim === "process" ? {} : { duplicate: claim }) });
+    if (claim === "process") void processWhopWebhookEvent(event);
+  });
+
+  let whopWebhookRetryRunning = false;
+  setInterval(async () => {
+    if (whopWebhookRetryRunning || !readWhopConfig().webhookSecret) return;
+    whopWebhookRetryRunning = true;
+    try {
+      const failed = await listFailedWebhookEvents(pool, "whop", { maxAttempts: 6, limit: 20 });
+      for (const row of failed) {
+        const claim = await claimWebhookEvent(pool, "whop", { id: row.event_id, type: row.event_type }, row.payload);
+        if (claim !== "process") continue;
+        const payload = (row.payload && typeof row.payload === "object") ? row.payload : {};
+        await processWhopWebhookEvent({ ...payload, id: row.event_id, type: row.event_type, data: payload.data });
+      }
+    } catch (error) {
+      console.error("[WhopWebhook] retry loop error:", error);
+    } finally {
+      whopWebhookRetryRunning = false;
+    }
+  }, 5 * 60 * 1000).unref();
+
+  // État de la bascule de paiement (admin) : fournisseur actif et variables Whop manquantes.
+  app.get("/api/admin/payments/provider", (req, res) => {
+    if (!requireAdminAuth(req, res)) return;
+    const config = readWhopConfig();
+    res.json({
+      provider: isWhopPaymentProvider() ? "whop" : "stripe",
+      whop: {
+        environment: config.environment,
+        apiVersion: config.apiVersion,
+        companyId: config.accountId || null,
+        missing: missingWhopConfig(),
+        webhookUrl: `${getBaseUrl()}/api/whop/webhook`,
+      },
+    });
   });
 
   // ==================== ADMIN CSV EXPORT ====================
@@ -13659,6 +14137,10 @@ export async function registerRoutes(
       for (const order of orders) {
         if (new Date(order.createdAt).getTime() < cutoff) {
           await storage.updateOrder(order.id, { status: "cancelled" });
+          // Whop : le checkout n'expire pas tout seul, on le retire pour éviter un paiement tardif.
+          if (order.paymentProvider === "whop" && order.providerCheckoutId) {
+            await deleteWhopCheckoutConfiguration(order.providerCheckoutId).catch(() => undefined);
+          }
           cancelled++;
         }
       }

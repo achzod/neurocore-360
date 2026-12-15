@@ -310,7 +310,10 @@ export function buildPurchaseAdminNotificationEmail(input: {
     ["N° de commande", input.orderNumber || purchaseOrderNumber(input.orderId)],
   ];
   if (input.orderId && input.orderId !== input.orderNumber) rows.push(["Order ID", input.orderId]);
-  if (input.stripeSessionId) rows.push(["Session Stripe", String(input.stripeSessionId)]);
+  if (input.stripeSessionId) {
+    const id = String(input.stripeSessionId);
+    rows.push([/^(pay|ch)_/.test(id) ? "Référence Whop" : "Session Stripe", id]);
+  }
   if (input.channel) rows.push(["Paiement", input.channel]);
   const html = wrapPurchaseEmail({
     tag: "VENTE",

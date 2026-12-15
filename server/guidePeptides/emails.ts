@@ -107,7 +107,7 @@ export function buildGuideAdminSaleEmail(input: {
     ["Client", input.email],
     ["Commande", input.orderNumber],
     ["Montant", amount],
-    ["Session Stripe", input.stripeSessionId],
+    [String(input.stripeSessionId || "").startsWith("ch_") ? "Checkout Whop" : "Session Stripe", input.stripeSessionId],
     ["Email de livraison", input.deliveryEmailSent ? "envoyé" : "NON envoyé, à renvoyer"],
   ];
   const html = wrapGuideEmail(

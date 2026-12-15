@@ -495,13 +495,21 @@ test("frame extraction works end to end on a generated video", { skip: spawnSync
   }
 });
 
-test("Stripe webhook routes FormCheck sessions to credit fulfillment before the orders table", () => {
+test("Stripe and Whop webhooks route FormCheck sessions to credit fulfillment before the orders table", () => {
   const routes = read("server/routes.ts");
+  // La livraison est partagée entre le webhook Stripe et le webhook Whop.
   const webhook = routes.slice(routes.indexOf('app.post("/api/stripe/webhook"'));
-  const branch = webhook.indexOf("isFormcheckCheckoutSession(session)");
+  assert.ok(webhook.indexOf("if (!isStripeCheckoutPaid(session)) break;") > 0);
+  assert.ok(webhook.indexOf("await fulfillPaidCheckoutSession(session)") > webhook.indexOf("if (!isStripeCheckoutPaid(session)) break;"));
+  const whopWebhook = routes.slice(routes.indexOf('app.post("/api/whop/webhook"'));
+  assert.ok(routes.indexOf('app.post("/api/whop/webhook"') > 0);
+  assert.match(routes, /onPaymentSucceeded[\s\S]*fulfillPaidCheckoutSession\(session\)/);
+  assert.ok(whopWebhook.length > 0);
+  const fulfil = routes.slice(routes.indexOf("async function fulfillPaidCheckoutSession("));
+  const branch = fulfil.indexOf("isFormcheckCheckoutSession(session)");
   assert.ok(branch > 0);
-  assert.ok(branch > webhook.indexOf("if (!isStripeCheckoutPaid(session)) break;"));
-  assert.ok(branch < webhook.indexOf("storage.getOrderByStripeSession(session.id)"));
+  assert.ok(branch > fulfil.indexOf("if (!isStripeCheckoutPaid(session)) return;"));
+  assert.ok(branch < fulfil.indexOf("getOrderForCheckoutSession(session)"));
   assert.match(routes, /registerFormcheckRoutes\(app\)/);
 });
 

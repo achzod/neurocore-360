@@ -81,6 +81,8 @@ export interface RecoveryOrder {
   promoCode?: string | null;
   promoCodeId?: string | null;
   stripeCheckoutSessionId?: string | null;
+  /** Whop : checkout configuration `ch_…` (commandes créées avec PAYMENT_PROVIDER=whop). */
+  providerCheckoutId?: string | null;
   createdAt: Date | string;
   paidAt?: Date | string | null;
   metadata?: Record<string, any> | null;
@@ -123,7 +125,7 @@ export function isInternalOrTestEmail(email: string): boolean {
 
 export function isAbandonedCheckoutCandidate(order: RecoveryOrder, cutoff: Date, now: Date): boolean {
   if (!ABANDONED_STATUSES.has(String(order.status || "").toLowerCase())) return false;
-  if (!order.stripeCheckoutSessionId) return false;
+  if (!order.stripeCheckoutSessionId && !order.providerCheckoutId) return false;
   if (!order.productType || order.productType === "GRATUIT") return false;
   if (!Number.isInteger(order.finalAmountCents) || order.finalAmountCents <= 0) return false;
   if (order.metadata?.freeViaPromo) return false;

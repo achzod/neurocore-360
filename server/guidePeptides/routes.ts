@@ -13,6 +13,10 @@ import { GUIDE_PEPTIDES_DOWNLOAD_TTL_DAYS, signGuidePeptidesDownloadToken, verif
 import { createRateLimiter } from "../middleware/rateLimit";
 import { createCheckoutSessionWithPaymentMethodFallback } from "../stripeCheckoutPaymentMethods";
 import { isStripeCheckoutPaid } from "../stripePurchaseTracking";
+import { isWhopPaymentProvider } from "../whop/config";
+import { startWhopCheckout } from "../whop/checkout";
+import { isWhopCheckoutRef } from "../whop/checkoutRefs";
+import { resolveWhopReturnSession } from "../whop/returnSession";
 import {
   buildGuidePeptidesLineItem,
   getGuidePeptidesAdminEmail,
@@ -41,6 +45,11 @@ export function getGuidePeptidesBaseUrl(): string {
 export function guidePeptidesDownloadUrl(baseUrl: string, email: string, stripeSessionId: string): string {
   const token = signGuidePeptidesDownloadToken(email, stripeSessionId);
   return `${baseUrl.replace(/\/+$/, "")}/api/guide-peptides/download?token=${encodeURIComponent(token)}`;
+}
+
+async function dbPool() {
+  const { pool } = await import("../db");
+  return pool;
 }
 
 async function stripeClient(): Promise<Stripe> {
@@ -159,6 +168,19 @@ export function registerGuidePeptidesRoutes(app: Express) {
         digitalDeliveryConsent: GUIDE_PEPTIDES_CONSENT_VERSION,
         digitalDeliveryConsentAt: new Date().toISOString(),
       };
+      if (isWhopPaymentProvider()) {
+        // Whop : variante en ligne au prix remisé validé ci-dessus ; mêmes métadonnées que Stripe.
+        const whop = await startWhopCheckout(await dbPool(), {
+          planType: GUIDE_PEPTIDES_PLAN_TYPE,
+          email,
+          title: "Guide Peptides (ebook PDF)",
+          amountCents: quote.amountCents,
+          offerKey: "GUIDE_PEPTIDES",
+          redirectUrlTemplate: `${base}${GUIDE_PEPTIDES_THANKS_PATH}?session_id={CHECKOUT_SESSION_ID}`,
+          metadata,
+        });
+        return res.json({ url: whop.url, amountCents: quote.amountCents, promoCode: quote.code });
+      }
       const session = await createCheckoutSessionWithPaymentMethodFallback(
         await stripeClient(),
         {
@@ -186,6 +208,22 @@ export function registerGuidePeptidesRoutes(app: Express) {
   app.get("/api/guide-peptides/session/:sessionId", async (req, res) => {
     try {
       const sessionId = String(req.params.sessionId || "");
+      if (isWhopCheckoutRef(sessionId)) {
+        // Retour Whop : paiement relu chez Whop, même livraison idempotente que le webhook.
+        const resolved = await resolveWhopReturnSession(await dbPool(), sessionId);
+        if (resolved.kind === "unknown_ref") return res.status(404).json({ error: "INVALID_SESSION" });
+        if (resolved.ref.planType !== GUIDE_PEPTIDES_PLAN_TYPE) return res.status(404).json({ error: "NOT_GUIDE_PEPTIDES" });
+        if (resolved.kind === "pending") return res.status(202).json({ status: "pending", message: "Paiement en cours de confirmation." });
+        const fulfilled = await fulfillGuidePeptidesCheckoutSession(resolved.session as any);
+        if (!fulfilled) return res.status(202).json({ status: "pending" });
+        res.setHeader("Cache-Control", "private, no-store");
+        return res.json({
+          status: "paid",
+          email: fulfilled.email,
+          orderNumber: fulfilled.orderNumber,
+          downloadUrl: guidePeptidesDownloadUrl("", fulfilled.email, resolved.session.id),
+        });
+      }
       if (!SESSION_RE.test(sessionId)) return res.status(400).json({ error: "INVALID_SESSION" });
       const session = await (await stripeClient()).checkout.sessions.retrieve(sessionId);
       if (!isGuidePeptidesCheckoutSession(session as any)) return res.status(404).json({ error: "NOT_GUIDE_PEPTIDES" });

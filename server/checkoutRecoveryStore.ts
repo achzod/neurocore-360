@@ -46,6 +46,8 @@ export async function ensureCheckoutRecoveryTable(pool: Queryable): Promise<void
       CONSTRAINT checkout_recovery_one_per_email_product UNIQUE (email, product_type)
     )
   `);
+  // Colonne Whop lue par les requêtes de relance (créée aussi par PgStorage.ensureOrdersTableCreated).
+  await pool.query(`ALTER TABLE orders ADD COLUMN IF NOT EXISTS provider_checkout_id VARCHAR(255)`);
   tableEnsured = true;
 }
 
@@ -77,6 +79,7 @@ export function rowToRecoveryOrder(row: any): RecoveryOrder {
     promoCode: row.promo_code ?? row.promoCode ?? null,
     promoCodeId: row.promo_code_id ?? row.promoCodeId ?? null,
     stripeCheckoutSessionId: row.stripe_checkout_session_id ?? row.stripeCheckoutSessionId ?? null,
+    providerCheckoutId: row.provider_checkout_id ?? row.providerCheckoutId ?? null,
     createdAt: row.created_at ?? row.createdAt,
     paidAt: row.paid_at ?? row.paidAt ?? null,
     metadata: (row.metadata as Record<string, any>) ?? null,
@@ -140,11 +143,11 @@ export function createPgCheckoutRecoveryDeps(options: {
       await ensureCheckoutRecoveryTable(pool);
       const res = await pool.query(
         `SELECT id, email, product_type, product_name, status, amount_cents, discount_cents,
-                final_amount_cents, promo_code, promo_code_id, stripe_checkout_session_id,
+                final_amount_cents, promo_code, promo_code_id, stripe_checkout_session_id, provider_checkout_id,
                 created_at, paid_at, metadata
            FROM orders
           WHERE status IN ('pending', 'cancelled')
-            AND stripe_checkout_session_id IS NOT NULL
+            AND (stripe_checkout_session_id IS NOT NULL OR provider_checkout_id IS NOT NULL)
             AND product_type <> 'GRATUIT'
             AND final_amount_cents > 0
             AND created_at >= $1
@@ -155,9 +158,10 @@ export function createPgCheckoutRecoveryDeps(options: {
       return res.rows.map(rowToRecoveryOrder);
     },
     async listOrdersForEmail(email: string) {
+      await ensureCheckoutRecoveryTable(pool);
       const res = await pool.query(
         `SELECT id, email, product_type, product_name, status, amount_cents, discount_cents,
-                final_amount_cents, promo_code, promo_code_id, stripe_checkout_session_id,
+                final_amount_cents, promo_code, promo_code_id, stripe_checkout_session_id, provider_checkout_id,
                 created_at, paid_at, metadata
            FROM orders
           WHERE LOWER(email) = $1

@@ -19,6 +19,10 @@ export interface PurchaseOrderLike {
   finalAmountCents: number;
   promoCode?: string | null;
   stripeCheckoutSessionId?: string | null;
+  /** "whop" pour les commandes payées sur Whop (sinon Stripe/PayPal historique). */
+  paymentProvider?: string | null;
+  providerCheckoutId?: string | null;
+  providerPaymentId?: string | null;
   metadata?: Record<string, unknown> | null;
 }
 
@@ -73,7 +77,11 @@ export async function sendPurchaseAdminNotification(
   opts: { clientName?: string | null; stripeSessionId?: string | null; channel?: string | null } = {},
 ): Promise<boolean> {
   const adminEmail = process.env.ADMIN_NOTIFICATION_EMAIL || "coaching@achzodcoaching.com";
-  const sessionId = opts.stripeSessionId || order.stripeCheckoutSessionId || null;
+  const isWhop = order.paymentProvider === "whop";
+  const sessionId = opts.stripeSessionId
+    || (isWhop ? (order.providerPaymentId || order.providerCheckoutId || null) : null)
+    || order.stripeCheckoutSessionId
+    || null;
   const mail = buildPurchaseAdminNotificationEmail({
     productLabel: purchaseProductLabel(order),
     email: order.email,
@@ -82,7 +90,7 @@ export async function sendPurchaseAdminNotification(
     promoCode: order.promoCode || null,
     orderId: order.id,
     stripeSessionId: sessionId,
-    channel: opts.channel || "Stripe",
+    channel: opts.channel || (isWhop ? "Whop" : "Stripe"),
     isTest: (order.metadata as any)?.hark_audit_test === true,
   });
   const { sendPurchaseTransactionalEmail } = await import("./emailService");
