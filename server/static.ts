@@ -1447,7 +1447,7 @@ ${sorted
         {
           title: "Livraison",
           body: [
-            "Ebook PDF, 99 €. Paiement sécurisé par Stripe, sans compte. Le lien de téléchargement arrive par email juste après le paiement, avec un code de 99 € valable sur Peptides Engine ou un coaching AchZod.",
+            "Ebook PDF, 99 €. Paiement sécurisé par Whop, sans compte. Le lien de téléchargement arrive par email juste après le paiement, avec un code de 99 € valable sur Peptides Engine ou un coaching AchZod.",
           ],
         },
       ],

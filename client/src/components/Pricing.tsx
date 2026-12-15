@@ -267,7 +267,7 @@ export function Pricing() {
           <div className="flex flex-wrap items-center justify-center gap-6 text-white/40 text-sm">
             <div className="flex items-center gap-2">
               <Check className="w-4 h-4 text-primary" />
-              <span>Paiement sécurisé Stripe</span>
+              <span>Paiement sécurisé par Whop</span>
             </div>
             <div className="flex items-center gap-2">
               <Check className="w-4 h-4 text-primary" />

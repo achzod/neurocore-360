@@ -12,7 +12,7 @@ const STEPS = [
   {
     icon: CreditCard,
     title: "Choisis ton pack",
-    text: "Paiement unique et sécurisé par Stripe. Ton lien d'envoi personnel arrive par email : pas de compte à créer.",
+    text: "Paiement unique et sécurisé par Whop. Ton lien d'envoi personnel arrive par email : pas de compte à créer.",
   },
   {
     icon: Video,
@@ -63,7 +63,7 @@ function PayScreen({ animate: run }: { animate: boolean }) {
           <Check className="h-4 w-4" /> Paiement validé
         </motion.div>
       </div>
-      <div className="mt-2 text-center text-[10px] text-white/50">Sécurisé par Stripe</div>
+      <div className="mt-2 text-center text-[10px] text-white/50">Sécurisé par Whop</div>
     </div>
   );
 }

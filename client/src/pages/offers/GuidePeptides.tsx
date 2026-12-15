@@ -541,7 +541,7 @@ export default function GuidePeptides() {
               {loading ? "Redirection vers le paiement" : `Je veux le guide · ${checkoutPrice}`}
             </button>
             <p className="mt-4 flex items-center justify-center gap-2 text-xs" style={{ color: GP.muted }}>
-              <Lock className="h-3.5 w-3.5" /> Paiement sécurisé par Stripe. Aucun compte à créer.
+              <Lock className="h-3.5 w-3.5" /> Paiement sécurisé par Whop. Aucun compte à créer.
             </p>
           </div>
         </div>
