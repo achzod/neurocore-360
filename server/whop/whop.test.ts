@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { readWhopConfig, isWhopPaymentProvider, missingWhopConfig } from "./config";
-import { buildWhopCheckoutBody, whopAmountToCents, type WhopFetch } from "./client";
+import { buildWhopCheckoutBody, ensureEurOnlyVariant, whopAmountToCents, type WhopFetch } from "./client";
 import { buildWhopRedirectUrl, startWhopCheckout } from "./checkout";
 import { isWhopCheckoutRef, resetWhopCheckoutRefsTableCache } from "./checkoutRefs";
 import { checkoutChannelLabel, checkoutSessionAmountMatches, whopPaymentToCheckoutSession } from "./checkoutSession";
@@ -156,7 +156,8 @@ test("startWhopCheckout posts the configuration, stores the ref, and deletes the
   const calls: Array<{ url: string; method: string; headers: Record<string, string>; body?: any }> = [];
   const fetchImpl: WhopFetch = async (url, init) => {
     calls.push({ url, method: init.method, headers: init.headers, body: init.body ? JSON.parse(init.body) : undefined });
-    if (init.method === "POST") return { ok: true, status: 200, text: async () => JSON.stringify({ id: "ch_123", purchase_url: "https://whop.com/checkout/ch_123" }) };
+    if (init.method === "POST") return { ok: true, status: 200, text: async () => JSON.stringify({ id: "ch_123", purchase_url: "https://whop.com/checkout/ch_123", variant: { id: "plan_123", currency: "eur", adaptive_pricing_enabled: true } }) };
+    if (init.method === "PATCH") return { ok: true, status: 200, text: async () => JSON.stringify({ id: "plan_123", adaptive_pricing_enabled: false }) };
     return { ok: true, status: 200, text: async () => "" };
   };
   const config = readWhopConfig(ENV);
@@ -175,6 +176,10 @@ test("startWhopCheckout posts the configuration, stores the ref, and deletes the
   assert.equal(calls[0].body.metadata.order_id, "ord_9");
   assert.equal(calls[0].body.metadata.ref, started.ref);
   assert.equal(calls[0].body.redirect_url, `https://a.fr/blood-analysis?session_id=${started.ref}`);
+  // Adaptive pricing coupé juste après la création : prix affiché et payé en EUR.
+  assert.equal(calls[1].method, "PATCH");
+  assert.equal(calls[1].url, "https://api.whop.com/api/v1/variants/plan_123");
+  assert.deepEqual(calls[1].body, { adaptive_pricing_enabled: false });
   assert.deepEqual(ok.inserted[0], [started.ref, "ch_123", "BLOOD_ANALYSIS", "a@b.fr", "ord_9"]);
 
   calls.length = 0;
@@ -184,8 +189,35 @@ test("startWhopCheckout posts the configuration, stores the ref, and deletes the
     planType: "FORMCHECK", email: "a@b.fr", title: "FormCheck", amountCents: 990, offerKey: "FORMCHECK",
     redirectUrlTemplate: "https://a.fr/formcheck/upload?session_id={CHECKOUT_SESSION_ID}",
   }, { config, fetchImpl }), /db down/);
-  assert.equal(calls[1].method, "DELETE");
-  assert.equal(calls[1].url, "https://api.whop.com/api/v1/checkout_configurations/ch_123");
+  assert.equal(calls[2].method, "DELETE");
+  assert.equal(calls[2].url, "https://api.whop.com/api/v1/checkout_configurations/ch_123");
+});
+
+test("ensureEurOnlyVariant skips when already off or WHOP_ADAPTIVE_PRICING=true, retries once then keeps the checkout", async () => {
+  const calls: string[] = [];
+  const okFetch: WhopFetch = async (url, init) => {
+    calls.push(`${init.method} ${url}`);
+    return { ok: true, status: 200, text: async () => JSON.stringify({ adaptive_pricing_enabled: false }) };
+  };
+  const config = readWhopConfig(ENV);
+  assert.equal(config.adaptivePricing, false);
+  await ensureEurOnlyVariant({ id: "ch_y", purchase_url: "u", variant: { id: "plan_y", adaptive_pricing_enabled: false } }, { config, fetchImpl: okFetch });
+  await ensureEurOnlyVariant(
+    { id: "ch_z", purchase_url: "u", variant: { id: "plan_z", adaptive_pricing_enabled: true } },
+    { config: readWhopConfig({ ...ENV, WHOP_ADAPTIVE_PRICING: "true" }), fetchImpl: okFetch },
+  );
+  assert.equal(calls.length, 0);
+  let n = 0;
+  const failFetch: WhopFetch = async () => { n += 1; return { ok: false, status: 500, text: async () => '{"error":{"message":"boom"}}' }; };
+  const origError = console.error;
+  console.error = () => {};
+  try {
+    const kept = await ensureEurOnlyVariant({ id: "ch_f", purchase_url: "u", variant: { id: "plan_f", adaptive_pricing_enabled: true } }, { config, fetchImpl: failFetch });
+    assert.equal(kept.id, "ch_f");
+  } finally {
+    console.error = origError;
+  }
+  assert.equal(n, 2);
 });
 
 // ---------------------------------------------------------------------------

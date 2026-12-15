@@ -27,6 +27,8 @@ export interface WhopConfig {
   enabledPaymentMethods: string[];
   /** Traitement TVA de la variante en ligne (null = réglage du compte Whop). Défaut inclusive : prix affichés TTC. */
   taxType: "inclusive" | "exclusive" | "unspecified" | null;
+  /** Adaptive pricing Whop (prix converti dans la devise locale). Défaut false : prix et paiement en EUR. WHOP_ADAPTIVE_PRICING=true pour le rallumer. */
+  adaptivePricing: boolean;
 }
 
 type Env = Record<string, string | undefined>;
@@ -61,6 +63,8 @@ export function readWhopConfig(env: Env = process.env): WhopConfig {
     enabledPaymentMethods: list(env.WHOP_ENABLED_PAYMENT_METHODS, []),
     // Sans cela, Whop ajoute la TVA par-dessus le prix (compte « exclusive » par défaut, vu en sandbox le 15/12/2026).
     taxType: whopTaxType(env.WHOP_TAX_TYPE),
+    // Sans cela, Whop affiche p. ex. $10.84 « Converted from EUR » au lieu de 9,90 € selon le pays de l'acheteur.
+    adaptivePricing: ["1", "true", "yes", "on"].includes(String(env.WHOP_ADAPTIVE_PRICING || "").trim().toLowerCase()),
   };
 }
 

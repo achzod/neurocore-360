@@ -5,6 +5,7 @@
  *   POST   /checkout_configurations          (variante en ligne au prix calculé par le serveur)
  *   GET    /checkout_configurations/{id}
  *   DELETE /checkout_configurations/{id}
+ *   PATCH  /variants/{id}                    (adaptive_pricing_enabled: false, prix en EUR sans conversion)
  *   GET    /payments/{id}
  *   GET    /payments                          (recherche du paiement d'un checkout au retour)
  *   POST   /payments/{id}/refund              (montant en unités majeures, ex. 49.5)
@@ -130,6 +131,7 @@ export interface WhopCheckoutConfiguration {
   metadata?: Record<string, unknown> | null;
   created_at?: string;
   redirect_url?: string | null;
+  variant?: { id?: string; currency?: string; adaptive_pricing_enabled?: boolean } | null;
 }
 
 /** Whop limite les valeurs de métadonnées : on garde des chaînes courtes. */
@@ -187,6 +189,36 @@ export async function createWhopCheckoutConfiguration(
   });
   if (!created?.id || !created.purchase_url) {
     throw new WhopApiError("Réponse Whop sans id ou purchase_url", 0, created);
+  }
+  await ensureEurOnlyVariant(created, { ...options, config });
+  return created;
+}
+
+/**
+ * POST /checkout_configurations n'accepte pas `adaptive_pricing_enabled` dans la variante en ligne
+ * (spec 2026-12-14) et Whop la crée avec `true`. On la coupe par PATCH /variants/{id}
+ * (permission plan:update). Vérifié en prod le 15/12/2026 : la config renvoie ensuite `false`.
+ * Échec = journalisé, le checkout reste utilisable (l'acheteur peut choisir « Pay in EUR »).
+ */
+export async function ensureEurOnlyVariant(
+  created: WhopCheckoutConfiguration,
+  options: WhopClientOptions = {},
+): Promise<WhopCheckoutConfiguration> {
+  const config = options.config || readWhopConfig();
+  const variant = created?.variant;
+  if (config.adaptivePricing || !variant?.id || variant.adaptive_pricing_enabled === false) return created;
+  for (let attempt = 1; attempt <= 2; attempt += 1) {
+    try {
+      const updated = await whopRequest<any>("PATCH", `/variants/${encodeURIComponent(variant.id)}`, {
+        ...options,
+        config,
+        body: { adaptive_pricing_enabled: false },
+      });
+      variant.adaptive_pricing_enabled = typeof updated?.adaptive_pricing_enabled === "boolean" ? updated.adaptive_pricing_enabled : false;
+      return created;
+    } catch (error: any) {
+      console.error(`[Whop] adaptive pricing non coupé (variante ${variant.id}, essai ${attempt}) :`, error?.message || error);
+    }
   }
   return created;
 }
