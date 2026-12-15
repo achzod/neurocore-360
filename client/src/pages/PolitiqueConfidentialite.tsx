@@ -34,7 +34,7 @@ export default function PolitiqueConfidentialite() {
         <div className="space-y-10">
 
           <p className="text-white/60 leading-relaxed">
-            Dernière mise à jour : Mars 2026. La présente politique de confidentialite décrit comment AchzodCoaching FZO ("nous", "notre", "APEXLABS") collecte, utilise et protège vos données personnelles conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi francaise Informatique et Libertes.
+            Dernière mise à jour : Décembre 2026. La présente politique de confidentialite décrit comment AchzodCoaching FZO ("nous", "notre", "APEXLABS") collecte, utilise et protège vos données personnelles conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi francaise Informatique et Libertes.
           </p>
 
           <Section title="1. Responsable du traitement">
@@ -49,7 +49,7 @@ export default function PolitiqueConfidentialite() {
             <ul className="list-disc list-inside space-y-1 text-white/60">
               <li><strong className="text-white">Données d'identification :</strong> adresse email, nom/prenom (si fourni)</li>
               <li><strong className="text-white">Données de santé :</strong> réponses aux questionnaires (sommeil, stress, nutrition, entraînement, hormones), résultats d'analyses sanguines (PDF uploade), photos corporelles (Ultimate Scan)</li>
-              <li><strong className="text-white">Données de paiement :</strong> traitees directement par Stripe, nous ne stockons jamais vos coordonnees bancaires</li>
+              <li><strong className="text-white">Données de paiement :</strong> traitees directement par Whop, Inc. (paiements par carte), nous ne stockons jamais vos coordonnees bancaires</li>
               <li><strong className="text-white">Données techniques :</strong> adresse IP, user-agent, cookies essentiels</li>
               <li><strong className="text-white">Données analytiques :</strong> pages visitees, interactions (uniquement avec votre consentement via Google Analytics)</li>
             </ul>
@@ -85,7 +85,8 @@ export default function PolitiqueConfidentialite() {
           <Section title="6. Destinataires des données">
             <p className="mb-3">Vos données peuvent être partagees avec :</p>
             <ul className="list-disc list-inside space-y-1 text-white/60">
-              <li><strong className="text-white">Stripe :</strong> traitement des paiements</li>
+              <li><strong className="text-white">Whop, Inc. :</strong> traitement des paiements par carte</li>
+              <li><strong className="text-white">Stripe :</strong> traitement des paiements par carte effectués avant le 15/12/2026</li>
               <li><strong className="text-white">Google AI (Gemini) :</strong> génération des rapports d'analyse (données anonymisees)</li>
               <li><strong className="text-white">SendPulse :</strong> envoi des emails transactionnels</li>
               <li><strong className="text-white">Render :</strong> hebergement des serveurs</li>
