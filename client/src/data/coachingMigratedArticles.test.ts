@@ -27,7 +27,7 @@ test("les 10 articles repris de achzodcoaching.com sont dans le blog Apex, même
     assert.ok(a.content.startsWith(`# ${a.title}\n`), `titre en tête : ${slug}`);
     assert.ok(a.content.length > 5000, `corps complet : ${slug}`);
     assert.ok(a.image?.startsWith("https://cdn.prod.website-files.com/"), `image d'origine : ${slug}`);
-    assert.ok(!a.content.includes("oaicite"), `artefacts retirés : ${slug}`);
+    assert.ok(!a.content.includes("oaicite") && !a.content.includes("[/color-box}"), `artefacts retirés : ${slug}`);
     assert.ok(!/achzodcoaching\.com\/blog\/(?:steroides|sarms|trt|clen)/.test(a.content), `liens internes migrés : ${slug}`);
   }
   const ids = new Set(all.map((a) => a.id));
