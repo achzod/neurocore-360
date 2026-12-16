@@ -100,7 +100,7 @@ test("unknown pages are real 404/noindex and SARMs remain available but noindex"
   assert.match(staticServer, /return res\.status\(404\)\.type\("html"\)\.send\(renderNotFound\(pathname\)\)/);
   assert.match(staticServer, /return res\.status\(404\)\.type\("text\/plain"\)\.send\("Not Found"\)/);
   assert.match(staticServer, /robots: "noindex, follow"/);
-  assert.match(staticServer, /const shouldNoindex = category === "sarms"/);
+  assert.match(staticServer, /const shouldNoindex = !isIndexableBlogArticle\(\{ slug: article.slug, category \}\)/);
   assert.match(staticServer, /const shouldNoindex = slug === "sarms"/);
 });
 

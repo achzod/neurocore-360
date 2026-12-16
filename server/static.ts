@@ -5,6 +5,7 @@ import { marked } from "marked";
 import {
   BLOG_ARTICLE_REDIRECTS,
   BLOG_INDEXATION_PRIORITY_SLUGS,
+  isIndexableBlogArticle,
 } from "../client/src/data/blogSeo";
 import { PEPTIDES_OFFER_FAQ } from "../shared/peptidesOfferFaq";
 import { isNoindexPath } from "../shared/indexingRules";
@@ -899,8 +900,9 @@ ${relatedHtml}
 
     const escTitle = esc(title);
     // Conservative, reversible compliance measure: SARMs/PED articles remain
-    // available for editorial review, but are removed from search indexing.
-    const shouldNoindex = category === "sarms";
+    // available for editorial review, but are removed from search indexing,
+    // except the explicit allowlist BLOG_SARMS_INDEXABLE_SLUGS (blogSeo.ts).
+    const shouldNoindex = !isIndexableBlogArticle({ slug: article.slug, category });
     // Inject meta tags into the HTML <head>, then push the noscript body
     // block right before </body> so crawlers see full content even with an
     // empty React root.
