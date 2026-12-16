@@ -16,6 +16,7 @@ export const FLOW_CANONICAL_OVERRIDES: Readonly<Record<string, string>> = {
   "/audit-complet/questionnaire": "/questionnaire",
   "/formcheck/upload": "/offers/formcheck",
   "/guide-peptides/merci": "/offers/guide-peptides",
+  "/anabolic-code/merci": "/offers/anabolic-code",
   "/blood-analysis": "/offers/blood-analysis",
 };
 
@@ -31,6 +32,7 @@ export const NOINDEX_PATH_PATTERNS: readonly RegExp[] = [
   /^\/audit-complet\/checkout$/,
   /^\/formcheck\/upload$/,
   /^\/guide-peptides\/merci$/,
+  /^\/anabolic-code\/merci$/,
   /^\/blood-analysis$/,
   /^\/dashboard(?:\/|$)/,
   /^\/blood-dashboard(?:\/|$)/,

@@ -207,3 +207,27 @@ export const verifyGuidePeptidesDownloadToken = (token: string): { email: string
     return null;
   }
 };
+
+// Anabolic Code : lien de téléchargement privé du PDF (via Apex), valable 30 jours.
+export const ANABOLIC_CODE_DOWNLOAD_TTL_DAYS = 30;
+type AnabolicCodeDownloadPayload = { tokenType: "anabolic_code_download"; email: string; sessionId: string };
+
+export const signAnabolicCodeDownloadToken = (email: string, sessionId: string): string => jwt.sign(
+  { tokenType: "anabolic_code_download", email: email.trim().toLowerCase(), sessionId } satisfies AnabolicCodeDownloadPayload,
+  getAuthSecret(),
+  { issuer: "apexlabs", audience: "anabolic-code-download", expiresIn: `${ANABOLIC_CODE_DOWNLOAD_TTL_DAYS}d` },
+);
+
+export const verifyAnabolicCodeDownloadToken = (token: string): { email: string; sessionId: string } | null => {
+  try {
+    const payload = jwt.verify(token, getAuthSecret(), {
+      issuer: "apexlabs",
+      audience: "anabolic-code-download",
+    }) as AnabolicCodeDownloadPayload;
+    if (payload.tokenType !== "anabolic_code_download" || typeof payload.email !== "string" || !payload.email) return null;
+    if (typeof payload.sessionId !== "string" || !payload.sessionId) return null;
+    return { email: payload.email, sessionId: payload.sessionId };
+  } catch {
+    return null;
+  }
+};

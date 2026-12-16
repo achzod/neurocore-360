@@ -89,6 +89,8 @@ const ProPanel = lazy(() => import("@/pages/offers/ProPanel"));
 const FormCheck = lazy(() => import("@/pages/offers/FormCheck"));
 const GuidePeptides = lazy(() => import("@/pages/offers/GuidePeptides"));
 const GuidePeptidesMerci = lazy(() => import("@/pages/GuidePeptidesMerci"));
+const AnabolicCode = lazy(() => import("@/pages/offers/AnabolicCode"));
+const AnabolicCodeMerci = lazy(() => import("@/pages/AnabolicCodeMerci"));
 const FormCheckUpload = lazy(() => import("@/pages/FormCheckUpload"));
 const DiscoveryScanAds = lazy(() => import("@/pages/DiscoveryScanAds"));
 
@@ -103,6 +105,8 @@ const PAGE_TITLES: Record<string, string> = {
   "/formcheck/upload": "Envoyer ma vidéo FormCheck | APEXLABS",
   "/offers/guide-peptides": "Peptides, le guide de référence par AchZod | Ebook PDF 99 €",
   "/guide-peptides/merci": "Merci, ton guide Peptides arrive | AchZod",
+  "/offers/anabolic-code": "Anabolic Code : HGH, IGF-1 et peptides | Ebook PDF 59 €",
+  "/anabolic-code/merci": "Merci, ton ebook Anabolic Code arrive | AchZod",
   "/offers/peptides-engine": "Peptides Engine - Protocole Peptides Personnalisé | APEXLABS",
   "/peptides-engine": "Questionnaire Peptides | APEXLABS",
   "/peptides-preview": "Aperçu Peptides Personnalisé | APEXLABS",
@@ -204,6 +208,7 @@ function ConditionalWhatsAppConversionHub() {
   if (location === "/peptides-preview" || location === "/offers/peptides-engine" || location === "/offre-coaching") return null;
   // Guide Peptides : page de vente claire, un seul appel à l'action.
   if (location === "/offers/guide-peptides" || location === "/guide-peptides/merci") return null;
+  if (location === "/offers/anabolic-code" || location === "/anabolic-code/merci") return null;
   return <WhatsAppConversionHub />;
 }
 
@@ -243,6 +248,8 @@ function Router() {
         <Route path="/formcheck/upload" component={FormCheckUpload} />
         <Route path="/offers/guide-peptides" component={GuidePeptides} />
         <Route path="/guide-peptides/merci" component={GuidePeptidesMerci} />
+        <Route path="/offers/anabolic-code" component={AnabolicCode} />
+        <Route path="/anabolic-code/merci" component={AnabolicCodeMerci} />
         <Route path="/offers/peptides-engine" component={PeptidesEngineOffer} />
         <Route path="/peptides-preview" component={PeptidesPreviewPage} />
         <Route path="/peptides-engine" component={PeptidesEnginePage} />

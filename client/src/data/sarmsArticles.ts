@@ -384,10 +384,10 @@ Il existe aujourd'hui de nombreux SARMs, chacun avec ses usages. Le choix dépen
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle. 
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---
 `,
@@ -609,10 +609,10 @@ L'Ostarine est considérée comme l'un des SARMs les plus sûrs pour les femmes,
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle. 
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---`,
   },
@@ -1179,10 +1179,10 @@ Non, le LGD-4033 ne s'aromatise pas en estrogènes et ne cause pas de gynécomas
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle. 
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---`,
   },
@@ -1452,10 +1452,10 @@ Les effets sur l'endurance sont généralement perceptibles dès la première se
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle. 
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---`,
   },
@@ -1642,10 +1642,10 @@ Si vous êtes sportif amateur ou que vous cherchez simplement à améliorer votr
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle. 
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---
 `,
@@ -2011,10 +2011,10 @@ Enfin, si vous êtes un athlète soumis à des contrôles antidopage, tous ces p
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle. 
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---
 `,
@@ -2297,10 +2297,10 @@ Les symptômes (fatigue, baisse de libido) et les analyses sanguines (testostér
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **Rejoindre l'élite** : découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle. 
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---`,
   },
@@ -2559,10 +2559,10 @@ Les SARMs restent des composés expérimentaux dont la sécurité à long terme 
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle. 
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---`,
   },
@@ -2844,10 +2844,10 @@ Oui, certains SARMs comme l'Ostarine et l'Andarine à faible dose sont utilisés
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle. 
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---
 `,
@@ -3073,10 +3073,10 @@ Les SARMs ne sont pas des raccourcis. Ils amplifient les résultats d'une nutrit
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle. 
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---
 `,
@@ -3334,10 +3334,10 @@ Comme toujours, l'utilisation de SARMs doit être une décision éclairée, fond
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle. 
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---
 `,
@@ -3554,10 +3554,10 @@ Pour la majorité des utilisateurs, des options plus sûres comme l'Ostarine, le
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle. 
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---
 `,
@@ -3823,10 +3823,10 @@ Rappelez-vous que ni le SR9009 ni la Cardarine ne sont autorisés pour la consom
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle. 
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---
 `,

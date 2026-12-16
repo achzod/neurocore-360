@@ -11,6 +11,8 @@ import { isNoindexPath } from "../shared/indexingRules";
 import { INTERACTIVE_FLOW_CACHE_CONTROL, resolveSsrCacheControl } from "./cachePolicy";
 
 const BASE_URL = "https://apexlabs.achzodcoaching.com";
+const ANABOLIC_CODE_OG_IMAGE =
+  "https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg";
 const DEFAULT_OG_IMAGE = `${BASE_URL}/og-default.png`;
 
 // marked: GFM + breaks. Output is injected into a server-side <noscript>
@@ -1258,7 +1260,12 @@ ${sorted
     "peptides-engine": {
       title: "Peptides Engine - Protocole Peptides Personnalisé | APEXLABS",
       desc: "Protocole peptides sur-mesure basé sur ton profil hormonal et tes objectifs. Stack, dosage, timing, monitoring. Approche structurée par ACHZOD.",
-    },    "guide-peptides": {
+    },
+    "anabolic-code": {
+      title: "Anabolic Code : HGH, IGF-1 et peptides | Ebook PDF 59 €",
+      desc: "Le guide de référence d'AchZod sur les mécanismes de la GH, de l'IGF-1, des stéroïdes anabolisants et des peptides. Ebook PDF à garder à vie, 59 € TTC.",
+    },
+    "guide-peptides": {
       title: "Peptides, le guide de référence par AchZod | Ebook PDF 99 €",
       desc: "194 pages, 83 molécules décryptées : mécanismes, ce que dit la science face au marketing, repérer une source fiable, reconstitution, logique de stacking et de timing. Ebook PDF par AchZod.",
     },
@@ -1425,6 +1432,24 @@ ${sorted
         },
       ],
     },
+    "anabolic-code": {
+      h1: "Anabolic Code : la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle",
+      lead:
+        "Le guide de référence définitif pour maîtriser les mécanismes scientifiques de la GH, des stéroïdes anabolisants et des peptides. Débloquez les stratégies avancées pour la perte de graisse ciblée, l'hypertrophie musculaire et la maîtrise de votre métabolisme. Passez de la théorie à l'application et devenez l'architecte de votre propre physiologie.",
+      sections: [
+        {
+          title: "Quel programme ?",
+          body: [
+            "Cet ebook n'est pas une encyclopédie de faits, c'est un système d'apprentissage structuré. Il est conçu pour vous prendre par la main et vous guider, étape par étape, d'une connaissance parcellaire à une maîtrise complète.",
+            "Étape 1 : Maîtriser l'Axe GH/IGF-1 – Le Chef d'Orchestre Métabolique. Étape 2 : Décoder les Stéroïdes Androgènes – La Puissance Directe. Étape 3 : Explorer le Monde des Peptides – La Précision Chirurgicale. Étape 4 : L'Art de la Synergie – Le Niveau Expert.",
+          ],
+        },
+        {
+          title: "Comment ça marche ?",
+          body: ["Le fichier est un PDF, vous pouvez le lire sur votre téléphone ou ordinateur et le garder à vie. 59 € TTC, paiement unique, lien de téléchargement par email."],
+        },
+      ],
+    },
     "guide-peptides": {
       h1: "Peptides, le guide de référence",
       lead:
@@ -1539,7 +1564,26 @@ ${sorted
     const body = offerContent[offerSlug]
       ? renderNoscriptPage(offerContent[offerSlug])
       : "";
-    const productSchema = offerSlug === "guide-peptides"
+    const productSchema = offerSlug === "anabolic-code"
+      ? {
+          "@context": "https://schema.org",
+          "@type": "Book",
+          name: "Anabolic Code",
+          description: meta.desc,
+          author: { "@type": "Person", name: "AchZod" },
+          bookFormat: "https://schema.org/EBook",
+          inLanguage: "fr",
+          image: ANABOLIC_CODE_OG_IMAGE,
+          url,
+          offers: {
+            "@type": "Offer",
+            price: "59.00",
+            priceCurrency: "EUR",
+            availability: "https://schema.org/InStock",
+            url,
+          },
+        }
+      : offerSlug === "guide-peptides"
       ? {
           "@context": "https://schema.org",
           "@type": "Book",
@@ -1605,7 +1649,12 @@ ${sorted
       .replace("</body>", `${body}\n</body>`);
 
     // Guide Peptides : la couverture du guide comme image de partage.
-    const finalHtml = offerSlug === "guide-peptides"
+    const finalHtml = offerSlug === "anabolic-code"
+      ? injectedHtml
+          .replace(/<meta property="og:image" content="[^"]*"/, `<meta property="og:image" content="${ANABOLIC_CODE_OG_IMAGE}"`)
+          .replace(/<meta property="og:image:type" content="[^"]*"/, `<meta property="og:image:type" content="image/jpeg"`)
+          .replace(/<meta name="twitter:image" content="[^"]*"/, `<meta name="twitter:image" content="${ANABOLIC_CODE_OG_IMAGE}"`)
+      : offerSlug === "guide-peptides"
       ? injectedHtml
           .replace(/<meta property="og:image" content="[^"]*"/, `<meta property="og:image" content="${BASE_URL}/images/guide-peptides/guide-peptides-og.jpg"`)
           .replace(/<meta property="og:image:type" content="[^"]*"/, `<meta property="og:image:type" content="image/jpeg"`)
@@ -1897,6 +1946,14 @@ ${sorted
 
   // Page d'envoi de vidéo FormCheck : lien personnel reçu par email après paiement.
   // Route SPA réelle (pas de 404), jamais indexée.
+  ssrSimplePage(["/anabolic-code/merci"], {
+    title: "Merci, ton ebook Anabolic Code arrive | AchZod",
+    desc: "Ton paiement est confirmé : télécharge ton ebook Anabolic Code. Le lien arrive aussi par email.",
+    canonical: `${BASE_URL}/offers/anabolic-code`,
+    robots: "noindex, follow",
+    cacheControl: INTERACTIVE_FLOW_CACHE_CONTROL,
+  });
+
   ssrSimplePage(["/guide-peptides/merci"], {
     title: "Merci, ton guide Peptides arrive | AchZod",
     desc: "Ton paiement est confirmé : télécharge ton guide Peptides. Le lien arrive aussi par email.",

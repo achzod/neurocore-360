@@ -120,6 +120,7 @@ async function buildAll() {
     "/offers/formcheck",
     "/offers/peptides-engine",
     "/offers/guide-peptides",
+    "/offers/anabolic-code",
     "/blog",
     "/faq",
     "/press",

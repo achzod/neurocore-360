@@ -118,6 +118,7 @@ import { registerBloodAnalysisRoutes } from "./blood-analysis/routes";
 import { registerBloodTestsRoutes } from "./blood-tests/routes";
 import { fulfillFormcheckCheckoutSession, isFormcheckCheckoutSession, registerFormcheckRoutes } from "./formcheck/routes";
 import { fulfillGuidePeptidesCheckoutSession, isGuidePeptidesCheckoutSession, registerGuidePeptidesRoutes } from "./guidePeptides/routes";
+import { fulfillAnabolicCodeCheckoutSession, isAnabolicCodeCheckoutSession, registerAnabolicCodeRoutes } from "./anabolicCode/routes";
 import { peptidesFlatPromoAmountOffCents, resolvePromoDiscountCents } from "./peptidesFlatPromos";
 import { signAuthToken } from "./auth";
 import {
@@ -13495,6 +13496,7 @@ export async function registerRoutes(
   registerBloodTestsRoutes(app);
   registerFormcheckRoutes(app);
   registerGuidePeptidesRoutes(app);
+  registerAnabolicCodeRoutes(app);
 
   // ==================== LIVRAISON D'UN PAIEMENT CONFIRMÉ (Stripe et Whop) ====================
   // Appelée par le webhook Stripe (checkout.session.completed / async_payment_succeeded)
@@ -13511,7 +13513,9 @@ export async function registerRoutes(
         ? "formcheck"
         : isGuidePeptidesCheckoutSession(session)
           ? "guide_peptides"
-          : String(session?.metadata?.planType || session?.metadata?.productType || "commande");
+          : isAnabolicCodeCheckoutSession(session)
+            ? "anabolic_code"
+            : String(session?.metadata?.planType || session?.metadata?.productType || "commande");
       const fullName = String(session?.customer_details?.name || "").trim();
       queueSendPulseListSync({
         email: session?.customer_details?.email || session?.customer_email || session?.metadata?.email,
@@ -13527,6 +13531,11 @@ export async function registerRoutes(
     // Guide Peptides (ebook PDF) : lien de téléchargement par email, hors table orders.
     if (isGuidePeptidesCheckoutSession(session)) {
       await fulfillGuidePeptidesCheckoutSession(session);
+      return;
+    }
+    // Anabolic Code (ebook PDF) : lien de téléchargement par email, hors table orders.
+    if (isAnabolicCodeCheckoutSession(session)) {
+      await fulfillAnabolicCodeCheckoutSession(session);
       return;
     }
     const order = await reopenCancelledWhopOrder(await getOrderForCheckoutSession(session), session);

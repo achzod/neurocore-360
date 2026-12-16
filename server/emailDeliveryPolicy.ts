@@ -21,6 +21,12 @@ export const GUIDE_PEPTIDES_TRANSACTIONAL_EMAIL_TYPES = new Set([
   "sendGuidePeptidesAdminSaleEmail",
 ]);
 
+/** Anabolic Code (ebook) : lien de téléchargement payé (et son renvoi), notification de vente. Jamais bloqués par un désabonnement marketing. */
+export const ANABOLIC_CODE_TRANSACTIONAL_EMAIL_TYPES = new Set([
+  "sendAnabolicCodeDeliveryEmail",
+  "sendAnabolicCodeAdminSaleEmail",
+]);
+
 /** Confirmations d'achat (scans, Blood Analysis) et notifications de vente. Jamais bloquées par un désabonnement marketing. */
 export const PURCHASE_TRANSACTIONAL_EMAIL_TYPES = new Set([
   "sendPurchaseConfirmationEmail",
@@ -35,6 +41,7 @@ export const isCriticalTransactionalEmail = (emailType: string, subject: string)
     || emailType === "sendPeptidesOrderConfirmation"
     || FORMCHECK_TRANSACTIONAL_EMAIL_TYPES.has(emailType)
     || GUIDE_PEPTIDES_TRANSACTIONAL_EMAIL_TYPES.has(emailType)
+    || ANABOLIC_CODE_TRANSACTIONAL_EMAIL_TYPES.has(emailType)
     || PURCHASE_TRANSACTIONAL_EMAIL_TYPES.has(emailType)
     || (emailType === "sendCTAEmail" && (
       normalized.includes("protocole peptides")
