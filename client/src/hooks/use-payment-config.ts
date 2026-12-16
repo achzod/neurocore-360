@@ -53,3 +53,13 @@ export function usePaymentConfig(): { klarnaAvailable: boolean; provider: Paymen
 
   return { klarnaAvailable: config?.klarna === true, provider: config?.provider ?? null };
 }
+
+/** Nom du prestataire affiché aux clients. Stripe par défaut (config inconnue ou provider=stripe). */
+export function paymentProviderLabel(provider: PaymentConfig["provider"] | null | undefined): "Stripe" | "Whop" {
+  return provider === "whop" ? "Whop" : "Stripe";
+}
+
+/** « Stripe » tant que la config n'est pas chargée, puis le prestataire actif. */
+export function usePaymentProviderLabel(): "Stripe" | "Whop" {
+  return paymentProviderLabel(usePaymentConfig().provider);
+}

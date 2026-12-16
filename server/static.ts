@@ -10,6 +10,7 @@ import {
 import { PEPTIDES_OFFER_FAQ } from "../shared/peptidesOfferFaq";
 import { isNoindexPath } from "../shared/indexingRules";
 import { INTERACTIVE_FLOW_CACHE_CONTROL, resolveSsrCacheControl } from "./cachePolicy";
+import { isWhopPaymentProvider } from "./whop/config";
 
 const BASE_URL = "https://apexlabs.achzodcoaching.com";
 const ANABOLIC_CODE_OG_IMAGE =
@@ -1474,7 +1475,7 @@ ${sorted
         {
           title: "Livraison",
           body: [
-            "Ebook PDF, 99 €. Paiement sécurisé par Whop, sans compte. Le lien de téléchargement arrive par email juste après le paiement, avec un code de 99 € valable sur Peptides Engine ou un coaching AchZod.",
+            `Ebook PDF, 99 €. Paiement sécurisé par ${isWhopPaymentProvider() ? "Whop" : "Stripe"}, sans compte. Le lien de téléchargement arrive par email juste après le paiement, avec un code de 99 € valable sur Peptides Engine ou un coaching AchZod.`,
           ],
         },
       ],

@@ -8,6 +8,7 @@ import { Footer } from "@/components/Footer";
 import { Loader2, ArrowRight, Check, Shield } from "lucide-react";
 import { getMetaAttribution } from "@/lib/analytics";
 import { LiveStatsBar } from "@/components/LiveStatsBar";
+import { PaymentProviderName } from "@/components/PaymentProviderName";
 
 const PRIMARY_BLUE = "rgb(2,121,232)";
 type PaymentRail = "card" | "klarna";
@@ -264,7 +265,7 @@ export default function BloodAnalysisStart() {
 
           <div className="flex items-center justify-center gap-3 text-[10px] text-white/30">
             <Shield className="w-3 h-3" />
-            <span>Paiement sécurisé par Whop · RGPD</span>
+            <span>Paiement sécurisé par <PaymentProviderName /> · RGPD</span>
           </div>
         </Card>
       </div>

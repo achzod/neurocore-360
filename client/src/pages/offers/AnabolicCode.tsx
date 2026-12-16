@@ -10,6 +10,7 @@ import { useState, type ReactNode } from "react";
 import { Link } from "wouter";
 import { ArrowRight, Check, ChevronDown, FileText, Loader2, Lock, MailCheck } from "lucide-react";
 import { AchzodWordmark, GP, GuideFooter, GuidePeptidesFonts, POPPINS } from "@/pages/offers/GuidePeptides";
+import { PaymentProviderName } from "@/components/PaymentProviderName";
 
 export const ANABOLIC_CODE_COVER =
   "https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg";
@@ -319,7 +320,7 @@ export default function AnabolicCode() {
               {loading ? "Redirection vers le paiement" : CTA_LABEL}
             </button>
             <p className="mt-4 flex items-center justify-center gap-2 text-xs" style={{ color: GP.muted }}>
-              <Lock className="h-3.5 w-3.5" /> Paiement sécurisé par Whop. Aucun compte à créer.
+              <Lock className="h-3.5 w-3.5" /> Paiement sécurisé par <PaymentProviderName />. Aucun compte à créer.
             </p>
           </div>
         </div>

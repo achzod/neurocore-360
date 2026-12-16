@@ -1,8 +1,11 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { motion } from "framer-motion";
+import { usePaymentConfig } from "@/hooks/use-payment-config";
 
 export default function CGV() {
+  // Mentions du prestataire selon PAYMENT_PROVIDER (Stripe par défaut tant que la config n'est pas chargée).
+  const whop = usePaymentConfig().provider === "whop";
   return (
     <div className="min-h-screen bg-[#050505]">
       <Header />
@@ -164,7 +167,9 @@ export default function CGV() {
           <section className="rounded-sm bg-white/[0.03] border border-white/10 p-6 md:p-8">
             <h2 className="mb-4 text-xl font-bold text-white">Article 4 - Commandes</h2>
             <p className="text-white/60 leading-relaxed">
-              L'acceptation d'une commande se fait via la plateforme de paiement securisee Whop.
+              {whop
+                ? "L'acceptation d'une commande se fait via la plateforme de paiement securisee Whop."
+                : "L'acceptation d'une commande se fait via ma plateforme de paiement securisee Stripe."}
               Une fois votre commande saisie, un mail de confirmation vous sera adresse et votre
               commande enregistree.
             </p>
@@ -177,12 +182,23 @@ export default function CGV() {
           <section className="rounded-sm bg-white/[0.03] border border-white/10 p-6 md:p-8">
             <h2 className="mb-4 text-xl font-bold text-white">Article 5 - Prix et Paiement</h2>
             <p className="text-white/60 leading-relaxed">
-              Les prix indiqués en euros sont TTC. Le paiement est exigible immédiatement à la commande
-              par carte bancaire. Le paiement securise en ligne est réalisé par l'intermédiaire de
-              Whop, Inc., qui traite les paiements par carte ; le reçu de paiement indique « Sold by
-              Whop Inc. on behalf of Achzod Coaching ». Les informations transmises sont chiffrees selon
-              les standards de sécurité les plus eleves. Les paiements effectués avant le 15/12/2026 ont
-              été traités par Stripe.
+              {whop ? (
+                <>
+                  Les prix indiqués en euros sont TTC. Le paiement est exigible immédiatement à la commande
+                  par carte bancaire. Le paiement securise en ligne est réalisé par l'intermédiaire de
+                  Whop, Inc., qui traite les paiements par carte ; le reçu de paiement indique « Sold by
+                  Whop Inc. on behalf of Achzod Coaching ». Les informations transmises sont chiffrees selon
+                  les standards de sécurité les plus eleves. Les paiements effectués avant le 15/12/2026 ont
+                  été traités par Stripe.
+                </>
+              ) : (
+                <>
+                  Les prix indiqués en euros sont TTC. Le paiement est exigible immédiatement à la commande
+                  via Stripe (carte bancaire). Le paiement securise en ligne est réalisé par l'intermédiaire
+                  de Stripe. Les informations transmises sont chiffrees selon les standards de sécurité les
+                  plus eleves.
+                </>
+              )}
             </p>
             <p className="mt-3 text-white/60 leading-relaxed">
               AchzodCoaching se réserve le droit de modifier les tarifs a tout moment.
@@ -263,7 +279,7 @@ export default function CGV() {
               </ul>
               <p className="mt-3 text-sm text-white/60">
                 Cette acceptation est horodatee cote serveur et conservee en preuve. En cas de litige
-                introduit auprès de Whop, de Stripe ou de tout autre prestataire de paiement, cette preuve
+                introduit auprès de {whop ? "Whop, de Stripe" : "Stripe"} ou de tout autre prestataire de paiement, cette preuve
                 d'acceptation explicite (version du texte, date, heure, adresse IP, user-agent) sera transmise
                 au prestataire et opposable au client.
               </p>

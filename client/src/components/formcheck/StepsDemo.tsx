@@ -7,12 +7,14 @@ import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useInView, useReducedMotion } from "framer-motion";
 import { Check, CreditCard, FileText, Lock, Mail, Upload, Video } from "lucide-react";
 import { ACCENT } from "./motion";
+import { PaymentProviderName } from "@/components/PaymentProviderName";
+import { usePaymentProviderLabel } from "@/hooks/use-payment-config";
 
-const STEPS = [
+const buildSteps = (provider: string) => [
   {
     icon: CreditCard,
     title: "Choisis ton pack",
-    text: "Paiement unique et sécurisé par Whop. Ton lien d'envoi personnel arrive par email : pas de compte à créer.",
+    text: `Paiement unique et sécurisé par ${provider}. Ton lien d'envoi personnel arrive par email : pas de compte à créer.`,
   },
   {
     icon: Video,
@@ -63,7 +65,7 @@ function PayScreen({ animate: run }: { animate: boolean }) {
           <Check className="h-4 w-4" /> Paiement validé
         </motion.div>
       </div>
-      <div className="mt-2 text-center text-[10px] text-white/50">Sécurisé par Whop</div>
+      <div className="mt-2 text-center text-[10px] text-white/50">Sécurisé par <PaymentProviderName /></div>
     </div>
   );
 }
@@ -156,10 +158,11 @@ export function StepsDemo() {
   const reduce = useReducedMotion();
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
+  const steps = buildSteps(usePaymentProviderLabel());
 
   useEffect(() => {
     if (!inView || reduce || paused) return;
-    const id = window.setTimeout(() => setActive((a) => (a + 1) % STEPS.length), STEP_MS);
+    const id = window.setTimeout(() => setActive((a) => (a + 1) % steps.length), STEP_MS);
     return () => window.clearTimeout(id);
   }, [active, inView, reduce, paused]);
 
@@ -170,7 +173,7 @@ export function StepsDemo() {
   return (
     <div ref={ref} className="grid items-center gap-10 lg:grid-cols-[1fr_auto] lg:gap-16">
       <ol className="space-y-3">
-        {STEPS.map((step, i) => {
+        {steps.map((step, i) => {
           const Icon = step.icon;
           const isActive = i === active;
           return (
@@ -236,7 +239,7 @@ export function StepsDemo() {
           </div>
         </div>
         <div className="mt-4 flex justify-center gap-2">
-          {STEPS.map((s, i) => (
+          {steps.map((s, i) => (
             <button
               key={s.title}
               type="button"

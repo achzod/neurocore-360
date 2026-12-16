@@ -1,8 +1,11 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { motion } from "framer-motion";
+import { usePaymentConfig } from "@/hooks/use-payment-config";
 
 export default function PolitiqueConfidentialite() {
+  // Mentions du prestataire selon PAYMENT_PROVIDER (Stripe par défaut tant que la config n'est pas chargée).
+  const whop = usePaymentConfig().provider === "whop";
   return (
     <div className="min-h-screen bg-[#050505]">
       <Header />
@@ -49,7 +52,7 @@ export default function PolitiqueConfidentialite() {
             <ul className="list-disc list-inside space-y-1 text-white/60">
               <li><strong className="text-white">Données d'identification :</strong> adresse email, nom/prenom (si fourni)</li>
               <li><strong className="text-white">Données de santé :</strong> réponses aux questionnaires (sommeil, stress, nutrition, entraînement, hormones), résultats d'analyses sanguines (PDF uploade), photos corporelles (Ultimate Scan)</li>
-              <li><strong className="text-white">Données de paiement :</strong> traitees directement par Whop, Inc. (paiements par carte), nous ne stockons jamais vos coordonnees bancaires</li>
+              <li><strong className="text-white">Données de paiement :</strong> {whop ? "traitees directement par Whop, Inc. (paiements par carte)" : "traitees directement par Stripe"}, nous ne stockons jamais vos coordonnees bancaires</li>
               <li><strong className="text-white">Données techniques :</strong> adresse IP, user-agent, cookies essentiels</li>
               <li><strong className="text-white">Données analytiques :</strong> pages visitees, interactions (uniquement avec votre consentement via Google Analytics)</li>
             </ul>
@@ -85,8 +88,14 @@ export default function PolitiqueConfidentialite() {
           <Section title="6. Destinataires des données">
             <p className="mb-3">Vos données peuvent être partagees avec :</p>
             <ul className="list-disc list-inside space-y-1 text-white/60">
-              <li><strong className="text-white">Whop, Inc. :</strong> traitement des paiements par carte</li>
-              <li><strong className="text-white">Stripe :</strong> traitement des paiements par carte effectués avant le 15/12/2026</li>
+              {whop ? (
+                <>
+                  <li><strong className="text-white">Whop, Inc. :</strong> traitement des paiements par carte</li>
+                  <li><strong className="text-white">Stripe :</strong> traitement des paiements par carte effectués avant le 15/12/2026</li>
+                </>
+              ) : (
+                <li><strong className="text-white">Stripe :</strong> traitement des paiements</li>
+              )}
               <li><strong className="text-white">Google AI (Gemini) :</strong> génération des rapports d'analyse (données anonymisees)</li>
               <li><strong className="text-white">SendPulse :</strong> envoi des emails transactionnels</li>
               <li><strong className="text-white">Render :</strong> hebergement des serveurs</li>

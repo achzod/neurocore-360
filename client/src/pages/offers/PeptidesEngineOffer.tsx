@@ -45,6 +45,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { trackClick, trackWhatsAppClick } from "@/lib/analytics";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
+import { PaymentProviderName } from "@/components/PaymentProviderName";
 
 // ============================================================================
 // CONSTANTS
@@ -1472,7 +1473,7 @@ function TrustSection() {
         >
           <div className="flex items-center gap-2">
             <Lock className="w-4 h-4" />
-            <span>Paiement sécurisé par Whop</span>
+            <span>Paiement sécurisé par <PaymentProviderName /></span>
           </div>
           <div className="flex items-center gap-2">
             <Shield className="w-4 h-4" />
@@ -1590,7 +1591,7 @@ function FinalCTA() {
             </span>
             <span className="flex items-center gap-1.5">
               <Lock className="h-3 w-3" style={{ color: PRIMARY }} />
-              Paiement sécurisé par Whop
+              Paiement sécurisé par <PaymentProviderName />
             </span>
           </div>
         </motion.div>
@@ -1802,7 +1803,7 @@ function PricingTiers() {
         </div>
 
         <p className="mt-10 text-center text-xs text-[#86868B] font-mono">
-          Paiement sécurisé par Whop · Carte bancaire · TVA incluse · Aucun remboursement après livraison du rapport (CGV art. 7)
+          Paiement sécurisé par <PaymentProviderName /> · Carte bancaire · TVA incluse · Aucun remboursement après livraison du rapport (CGV art. 7)
         </p>
       </div>
     </section>

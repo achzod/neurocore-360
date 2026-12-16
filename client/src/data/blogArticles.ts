@@ -37710,7 +37710,7 @@ Trop près, la perspective déforme : ce qui est proche de l'objectif paraît pl
 
 > **Vous savez filmer ? Faites analyser votre série par FormCheck**
 >
-> Vous filmez votre série en suivant ces repères, vous l'envoyez, et vous recevez sous 3 heures un rapport d'analyse biomécanique : les erreurs repérées, leur cause mécanique et les corrections à appliquer, établis selon ma grille d'analyse. Paiement sécurisé par Whop, sans création de compte, rapport accessible par lien magique. 9,90 € l'analyse, pack de 3 à 24,90 €, pack de 6 à 44,90 € pour suivre vos progrès sur plusieurs séances.
+> Vous filmez votre série en suivant ces repères, vous l'envoyez, et vous recevez sous 3 heures un rapport d'analyse biomécanique : les erreurs repérées, leur cause mécanique et les corrections à appliquer, établis selon ma grille d'analyse. Paiement sécurisé par Stripe, sans création de compte, rapport accessible par lien magique. 9,90 € l'analyse, pack de 3 à 24,90 €, pack de 6 à 44,90 € pour suivre vos progrès sur plusieurs séances.
 >
 > [Faire analyser ma vidéo avec FormCheck](/offers/formcheck)
 
@@ -37893,7 +37893,7 @@ Ma position : filmez vos exercices principaux chaque semaine, dans les mêmes co
 
 > **Faites lire votre vidéo par FormCheck**
 >
-> Filmez votre série de profil en suivant ces repères, envoyez-la, et recevez sous 3 heures un rapport d'analyse biomécanique avec vos erreurs, leur cause et les corrections à faire, selon ma méthode. Pas de compte à créer : paiement sécurisé par Whop, rapport accessible par lien magique. 9,90 € l'analyse, 24,90 € le pack de 3, 44,90 € le pack de 6, pour comparer vos vidéos avant et après correction.
+> Filmez votre série de profil en suivant ces repères, envoyez-la, et recevez sous 3 heures un rapport d'analyse biomécanique avec vos erreurs, leur cause et les corrections à faire, selon ma méthode. Pas de compte à créer : paiement par Stripe, rapport accessible par lien magique. 9,90 € l'analyse, 24,90 € le pack de 3, 44,90 € le pack de 6, pour comparer vos vidéos avant et après correction.
 >
 > [Envoyer ma vidéo à FormCheck](/offers/formcheck)
 
