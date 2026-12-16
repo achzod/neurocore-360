@@ -1,5 +1,6 @@
 // Blog articles data - ACHZOD
 import { SARMS_ARTICLES } from "./sarmsArticles";
+import { COACHING_MIGRATED_ARTICLES } from "./coachingMigratedArticles";
 import { ACHZOD_ARTICLES as MUSCLEPHD_ARTICLES } from "./musclephdArticles";
 import { ACHZODArticles as YAMAMOTO_ARTICLES } from "./yamamotoArticles";
 import {
@@ -12109,10 +12110,10 @@ Le timing parfait d'une alimentation médiocre reste médiocre. Le timing imparf
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle.
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---
 `,
@@ -21562,10 +21563,10 @@ Choisissez une source de qualité, soyez patient (les effets prennent du temps),
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle.
-👉 [Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+👉 [Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---`,
   },
@@ -23571,10 +23572,10 @@ L'approche doit être globale et patiente. Les changements hormonaux prennent 3 
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle.
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---
 `,
@@ -27055,10 +27056,10 @@ Pour les sportifs, les végétariens, les personnes âgées et tous ceux qui tra
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle.
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---
 `,
@@ -29765,10 +29766,10 @@ C'est un bon point de départ si vous cherchez un adaptogène pour mieux gérer 
 
 ---
 
-[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://images.unsplash.com/photo-1594882645126-14020914d58d?w=800&auto=format&fit=crop)](/offers/anabolic-code)
 
 **REJOINDRE L'ÉLITE** - Découvre la science interdite de l'HGH, de l'IGF-1 et des peptides au service de ta mutation corporelle.
-[Accéder à l'Anabolic Code](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[Accéder à l'Anabolic Code](/offers/anabolic-code)
 
 ---`,
   },
@@ -43909,13 +43910,14 @@ const ALL_ARTICLES: BlogArticle[] = [
   ...BLOG_ARTICLES,
   ...SARMS_ARTICLES,
   ...MUSCLEPHD_ARTICLES,
-  ...YAMAMOTO_ARTICLES
+  ...YAMAMOTO_ARTICLES,
+  ...COACHING_MIGRATED_ARTICLES,
 ];
 
 const ANABOLIC_CODE_PROMO_RE =
   /\n---\s*\n\[!\[Anabolic Code\]\([^)]+\)\]\([^)]+\)\s*\n\s*\*\*(?:Découvre|Decouvre|Decouvrez|REJOINDRE L[’']ÉLITE)[\s\S]*?(?=\n---`?$|$)/gi;
 const ANABOLIC_PRODUCT_PROMO_RE =
-  /\n---\s*\n\[!\[Anabolic Code\]\([^)]+\)\]\(https:\/\/www\.achzodcoaching\.com\/product\/anabolic-code[^)]*\)[\s\S]*?Accéder à l[’']Anabolic Code[\s\S]*?\n---/gi;
+  /\n---\s*\n\[!\[Anabolic Code\]\([^)]+\)\]\((?:https:\/\/www\.achzodcoaching\.com\/product\/anabolic-code|\/offers\/anabolic-code)[^)]*\)[\s\S]*?Accéder à l[’']Anabolic Code[\s\S]*?\n---/gi;
 
 const BLOG_CATEGORY_OVERRIDES: Record<string, string> = {
   "analgesiques-et-gains": "musculation",

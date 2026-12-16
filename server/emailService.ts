@@ -20,6 +20,7 @@ import {
 import {
   FORMCHECK_TRANSACTIONAL_EMAIL_TYPES,
   GUIDE_PEPTIDES_TRANSACTIONAL_EMAIL_TYPES,
+  ANABOLIC_CODE_TRANSACTIONAL_EMAIL_TYPES,
   isCriticalTransactionalEmail,
   shouldBlockForMarketingUnsubscribe,
 } from "./emailDeliveryPolicy";
@@ -760,7 +761,9 @@ async function sendEmailWithTracking(
       || FORMCHECK_TRANSACTIONAL_EMAIL_TYPES.has(trackingData.emailType)
       // Guide Peptides : l'email part une seule fois par achat, un faux échec
       // de vérification live déclencherait une alerte admin inutile.
-      || GUIDE_PEPTIDES_TRANSACTIONAL_EMAIL_TYPES.has(trackingData.emailType);
+      || GUIDE_PEPTIDES_TRANSACTIONAL_EMAIL_TYPES.has(trackingData.emailType)
+      // Anabolic Code : même logique que le Guide Peptides (un envoi par achat).
+      || ANABOLIC_CODE_TRANSACTIONAL_EMAIL_TYPES.has(trackingData.emailType);
     let liveDeliveryFailure: Record<string, unknown> | null = null;
 
     if (result.result && sendpulseTaskId) {
@@ -3959,6 +3962,43 @@ export async function sendGuidePeptidesTransactionalEmail(input: {
     return result.result === true;
   } catch (error) {
     console.error(`[GuidePeptides] ${input.emailType} send failed:`, error);
+    return false;
+  }
+}
+
+/**
+ * Anabolic Code (ebook) : envoi transactionnel (lien de téléchargement, notification de vente)
+ * via le même rail que le Guide Peptides (SendPulse, repli Brevo).
+ */
+export async function sendAnabolicCodeTransactionalEmail(input: {
+  to: string;
+  subject: string;
+  html: string;
+  text: string;
+  emailType: "sendAnabolicCodeDeliveryEmail" | "sendAnabolicCodeAdminSaleEmail";
+  metadata?: Record<string, any>;
+}): Promise<boolean> {
+  try {
+    const result = await sendEmailWithTracking(
+      {
+        html: encodeBase64(input.html),
+        text: input.text,
+        subject: input.subject,
+        from: { name: SENDER_NAME, email: SENDER_EMAIL },
+        to: [{ email: input.to }],
+      },
+      {
+        emailType: input.emailType,
+        recipientEmail: input.to,
+        auditType: "ANABOLIC_CODE",
+        metadata: input.metadata,
+        bccAdmin: false,
+        allowProviderFallback: true,
+      },
+    );
+    return result.result === true;
+  } catch (error) {
+    console.error(`[AnabolicCode] ${input.emailType} send failed:`, error);
     return false;
   }
 }

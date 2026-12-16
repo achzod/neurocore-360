@@ -90,9 +90,9 @@ Le Dr Jacob Wilson est PDG du laboratoire de performance humaine de l'Applied Sc
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-2",
     priority: 30,
@@ -273,9 +273,9 @@ Le Dr Jacob Wilson est PDG du laboratoire de performance humaine de l'Applied Sc
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-4",
     priority: 37,
@@ -410,9 +410,9 @@ Ceci est un résumé de nos connaissances scientifiques actuelles sur ce qui fai
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-5",
     priority: 24,
@@ -537,9 +537,9 @@ Si les squats vous inquiètent toujours, cherchez un bon entraîneur ou un entra
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-7",
     priority: 10,
@@ -680,9 +680,9 @@ Ces résultats expliquent pourquoi il est important d’inclure à la fois des j
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-8",
     priority: 42,
@@ -879,9 +879,9 @@ Nous n’avons pas besoin de résumer l’intégralité de l’article ici, mais
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-10",
     priority: 19,
@@ -1084,9 +1084,9 @@ Alors oui, je vois des gens cesser de faire des progrès après 5 à 6 ans de ca
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-12",
     priority: 11,
@@ -1225,9 +1225,9 @@ En fin de compte, il existe plusieurs façons de planifier une surcharge progres
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-13",
     priority: 51,
@@ -1438,9 +1438,9 @@ Gardez les yeux ouverts car nous rédigerons probablement et (espérons-le) publ
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-15",
     priority: 24,
@@ -2344,9 +2344,9 @@ Nous comprenons qu’il s’agit d’un long examen de cet article, mais il est 
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-22",
     priority: 54,
@@ -2972,9 +2972,9 @@ En fin de compte, ajouter de la variation à votre programme peut empêcher les 
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-26",
     priority: 21,
@@ -3262,9 +3262,9 @@ Nous savons que cet article contient probablement des passages ambigus - princip
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-28",
     priority: 57,
@@ -4475,9 +4475,9 @@ Nous ne savons toujours pas si l’hyperplasie est isolée ou non pour les bodyb
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-37",
     priority: 33,
@@ -4678,9 +4678,9 @@ Si vous savez ce que vous faites et disposez d’une forme de levage décente, l
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-39",
     priority: 49,
@@ -5188,9 +5188,9 @@ Les dorsaux échouent tous les trois pour le développé couché.
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-44",
     priority: 48,
@@ -5649,9 +5649,9 @@ Dans l’ensemble, il n’y a vraiment aucune raison de penser que les hommes et
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-46",
     priority: 50,
@@ -5903,9 +5903,9 @@ Nous résumerons l’intégralité de l’article avec la meilleure citation en 
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-48",
     priority: 28,
@@ -6067,9 +6067,9 @@ Alors, pouvez-vous faire des soulevés de terre le jour de l'arrière ? Bien sû
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-49",
     priority: 40,
@@ -6307,9 +6307,9 @@ Voilà pourquoi c’est important de concevoir votre formation autour de ces con
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-51",
     priority: 44,
@@ -8122,9 +8122,9 @@ En fin de compte, les parties excentriques et concentriques d’un ascenseur son
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-68",
     priority: 36,
@@ -8806,9 +8806,9 @@ Pour l’instant, amusez-vous à lire - nous avons certainement aimé collecter 
 
 ---
 
-[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)
+[![Anabolic Code](https://cdn.prod.website-files.com/5fd0a9c447b7bb9814a00d71/6851ebc888d485c358317cfe_Ebook%20Anabolic%20Code%20Cover-min.jpg)](/offers/anabolic-code)
 
-**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](https://www.achzodcoaching.com/product/anabolic-code-la-science-interdite-de-lhgh-de-ligf-1-et-des-peptides-au-service-de-ta-mutation-corporelle)`
+**Découvre Anabolic Code** - Le guide complet sur l'optimisation hormonale et la transformation physique → [clique ici pour accéder au programme](/offers/anabolic-code)`
   },
   {  id: "mph-72",
     priority: 39,
