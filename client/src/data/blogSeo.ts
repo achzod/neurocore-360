@@ -71,6 +71,26 @@ export const BLOG_CATEGORY_SLUGS = [
   "femmes",
 ] as const;
 
+// La categorie SARMs/PEDs reste noindex et hors sitemap par defaut.
+// Exception ciblee voulue par le proprietaire : ces 7 articles migres sur Apex
+// (PR #305) doivent etre indexables (index, follow + sitemap + canonical Apex).
+// Ne pas elargir cette liste sans decision explicite.
+export const BLOG_SARMS_INDEXABLE_SLUGS = new Set<string>([
+  "steroides-et-effets-partie-1",
+  "steroides-et-effets-partie-2",
+  "sarms-le-guide-complet",
+  "sarms-lillusion-dun-anabolisant-sans-danger",
+  "sarms-vs-steroides-differences-dangers-resultats",
+  "clen-steroides-recepteurs-androgenes-pourquoi-ils-arretent-de-fonctionner",
+  "testosterone-steroides-et-coeur-laspect-le-plus-sombre-des-anabolisants",
+]);
+
+/** Un article de blog est-il indexable (meta robots, X-Robots-Tag, sitemap) ? */
+export function isIndexableBlogArticle(article: { slug: string; category?: string }): boolean {
+  if (article.category !== "sarms") return true;
+  return BLOG_SARMS_INDEXABLE_SLUGS.has(article.slug);
+}
+
 export function isCanonicalBlogArticleSlug(slug: string): boolean {
   return !BLOG_REDIRECT_SLUGS.has(slug);
 }

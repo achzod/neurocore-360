@@ -5,6 +5,8 @@ import {
   BLOG_CATEGORY_SLUGS,
   BLOG_INDEXATION_PRIORITY_SLUGS,
   BLOG_REDIRECT_SLUGS,
+  BLOG_SARMS_INDEXABLE_SLUGS,
+  isIndexableBlogArticle,
 } from "../client/src/data/blogSeo";
 import { getAllArticles } from "../client/src/data/blogArticles";
 
@@ -13,11 +15,10 @@ const generatedArticles = JSON.parse(
   fs.readFileSync("client/public/blog-articles.json", "utf8"),
 ) as Array<{ slug: string; title: string; category: string }>;
 // SARMs/PED articles stay online but are intentionally kept out of the sitemap
-// (see script/build.ts). The sitemap only advertises the indexable subset.
+// (see script/build.ts), except the explicit allowlist BLOG_SARMS_INDEXABLE_SLUGS.
+// The sitemap only advertises the indexable subset.
 const SITEMAP_EXCLUDED_CATEGORIES = new Set(["sarms"]);
-const indexableArticles = generatedArticles.filter(
-  (article) => !SITEMAP_EXCLUDED_CATEGORIES.has(article.category),
-);
+const indexableArticles = generatedArticles.filter((article) => isIndexableBlogArticle(article));
 const indexableSlugs = new Set(indexableArticles.map((article) => article.slug));
 const sitemap = fs.readFileSync("client/public/sitemap.xml", "utf8");
 const serverSource = fs.readFileSync("server/static.ts", "utf8");
@@ -74,7 +75,7 @@ for (const article of generatedArticles) {
     .split("/")
     .map(encodeURIComponent)
     .join("/")}`;
-  if (SITEMAP_EXCLUDED_CATEGORIES.has(article.category)) {
+  if (!isIndexableBlogArticle(article)) {
     assert.ok(!sitemapUrls.includes(encodedUrl), `excluded article leaked into sitemap: ${article.slug}`);
     continue;
   }
@@ -87,6 +88,23 @@ for (const slug of BLOG_CATEGORY_SLUGS) {
   }
   if (!generatedArticles.some((article) => article.category === slug)) continue;
   assert.ok(sitemapUrls.includes(`${BASE}/blog/categorie/${slug}`), `category missing from sitemap: ${slug}`);
+}
+
+// Exception ciblee : exactement 7 articles SARMs/PEDs migres sont indexables,
+// les autres articles de la categorie restent exclus.
+assert.equal(BLOG_SARMS_INDEXABLE_SLUGS.size, 7, "SARMs indexable allowlist must stay at 7 slugs");
+for (const slug of BLOG_SARMS_INDEXABLE_SLUGS) {
+  const article = generatedArticles.find((a) => a.slug === slug);
+  assert.ok(article, `allowlisted SARMs article missing from feed: ${slug}`);
+  assert.equal(article.category, "sarms", `allowlisted article is not in sarms category: ${slug}`);
+  assert.ok(sitemapUrls.includes(`${BASE}/blog/${slug}`), `allowlisted SARMs article missing from sitemap: ${slug}`);
+}
+const otherSarms = generatedArticles.filter(
+  (a) => a.category === "sarms" && !BLOG_SARMS_INDEXABLE_SLUGS.has(a.slug),
+);
+assert.ok(otherSarms.length > 0, "expected non-allowlisted SARMs articles to remain");
+for (const article of otherSarms) {
+  assert.ok(!sitemapUrls.includes(`${BASE}/blog/${article.slug}`), `non-allowlisted SARMs article in sitemap: ${article.slug}`);
 }
 
 for (const slug of BLOG_INDEXATION_PRIORITY_SLUGS) {

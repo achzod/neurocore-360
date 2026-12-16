@@ -4,6 +4,7 @@ import { rm, readFile, readdir } from "fs/promises";
 import {
   BLOG_CATEGORY_SLUGS,
   isCanonicalBlogArticleSlug,
+  isIndexableBlogArticle,
 } from "../client/src/data/blogSeo";
 
 // server deps to bundle to reduce openat(2) syscalls
@@ -137,7 +138,7 @@ async function buildAll() {
   const sitemapEntries = [...staticPages, ...pillarPages].map(
     (pathname) => `  <url><loc>${sitemapLoc(pathname)}</loc></url>`
   );
-  const indexableArticles = articles.filter((article: any) => article.category !== "sarms");
+  const indexableArticles = articles.filter((article: any) => isIndexableBlogArticle(article));
   for (const article of indexableArticles) {
     sitemapEntries.push(
       `  <url><loc>${sitemapLoc(`/blog/${article.slug}`)}</loc></url>`
