@@ -8,6 +8,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link } from "wouter";
 import { ArrowRight, BookOpen, Check, ChevronDown, FileText, FlaskConical, Layers, Loader2, Lock, MailCheck, Microscope, Scale, ShieldCheck } from "lucide-react";
+import { PaymentProviderName } from "@/components/PaymentProviderName";
 
 export const GP = {
   cream: "#fffdf7",
@@ -541,7 +542,7 @@ export default function GuidePeptides() {
               {loading ? "Redirection vers le paiement" : `Je veux le guide · ${checkoutPrice}`}
             </button>
             <p className="mt-4 flex items-center justify-center gap-2 text-xs" style={{ color: GP.muted }}>
-              <Lock className="h-3.5 w-3.5" /> Paiement sécurisé par Whop. Aucun compte à créer.
+              <Lock className="h-3.5 w-3.5" /> Paiement sécurisé par <PaymentProviderName />. Aucun compte à créer.
             </p>
           </div>
         </div>

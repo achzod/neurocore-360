@@ -45,6 +45,7 @@ import {
   getQuestionsForSection,
   type PeptidesQuestion,
 } from "@/lib/peptides-questionnaire";
+import { PaymentProviderName } from "@/components/PaymentProviderName";
 
 // ─── Constants ──────────────────────────────────────────────────────────────
 
@@ -623,7 +624,7 @@ function CheckoutCard({
       {/* Trust line */}
       <p className="text-center text-xs text-white/30 flex items-center justify-center gap-1">
         <Lock className="h-3 w-3" aria-hidden="true" />
-        Paiement sécurisé par Whop
+        Paiement sécurisé par <PaymentProviderName />
       </p>
     </div>
   );

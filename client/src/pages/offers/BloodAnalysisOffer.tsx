@@ -6,6 +6,7 @@ import { AnimatedReportPreview } from "@/components/AnimatedReportPreview";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { PaymentProviderName } from "@/components/PaymentProviderName";
 
 const PRIMARY_BLUE = "rgb(2,121,232)";
 
@@ -635,7 +636,7 @@ export default function BloodAnalysisOffer() {
               </div>
 
               <div className="pt-3 text-xs text-white/40">
-                Paiement sécurisé par Whop · RGPD · Analyse basée sur ton PDF (pas un service de laboratoire propriétaire).
+                Paiement sécurisé par <PaymentProviderName /> · RGPD · Analyse basée sur ton PDF (pas un service de laboratoire propriétaire).
               </div>
               <div className="pt-2 flex items-center gap-2 text-xs font-medium" style={{ color: PRIMARY_BLUE }}>
                 <FlaskConical className="h-3.5 w-3.5" />
@@ -738,7 +739,7 @@ export default function BloodAnalysisOffer() {
               Obtenir mes 2 analyses, 99€
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </Link>
-            <p className="mt-4 text-center text-xs text-white/30">Paiement sécurisé par Whop · Carte bancaire</p>
+            <p className="mt-4 text-center text-xs text-white/30">Paiement sécurisé par <PaymentProviderName /> · Carte bancaire</p>
           </motion.div>
         </div>
       </section>
